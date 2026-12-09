@@ -1,0 +1,2850 @@
+{
+  "name": "Sloth-Kart Modular Frame (WB 64x50 in)",
+  "joints": {
+    "main_low_L_j0": {
+      "position": [
+        -10.5,
+        10.0,
+        0.625
+      ]
+    },
+    "main_low_L_j1": {
+      "position": [
+        42.0,
+        10.0,
+        0.625
+      ],
+      "mode": "bend",
+      "bendRadius": 3.75
+    },
+    "main_low_L_j2": {
+      "position": [
+        54.0,
+        8.0,
+        0.625
+      ],
+      "mode": "bend",
+      "bendRadius": 3.75
+    },
+    "main_low_L_j3": {
+      "position": [
+        70.0,
+        8.0,
+        0.625
+      ]
+    },
+    "main_up_L_j0": {
+      "position": [
+        -10.5,
+        10.0,
+        11.5
+      ]
+    },
+    "main_up_L_j1": {
+      "position": [
+        42.0,
+        10.0,
+        11.5
+      ],
+      "mode": "bend",
+      "bendRadius": 3.75
+    },
+    "main_up_L_j2": {
+      "position": [
+        54.0,
+        8.0,
+        10.0
+      ],
+      "mode": "bend",
+      "bendRadius": 3.75
+    },
+    "main_up_L_j3": {
+      "position": [
+        70.0,
+        8.0,
+        10.0
+      ]
+    },
+    "main_low_R_j0": {
+      "position": [
+        -10.5,
+        -10.0,
+        0.625
+      ]
+    },
+    "main_low_R_j1": {
+      "position": [
+        42.0,
+        -10.0,
+        0.625
+      ],
+      "mode": "bend",
+      "bendRadius": 3.75
+    },
+    "main_low_R_j2": {
+      "position": [
+        54.0,
+        -8.0,
+        0.625
+      ],
+      "mode": "bend",
+      "bendRadius": 3.75
+    },
+    "main_low_R_j3": {
+      "position": [
+        70.0,
+        -8.0,
+        0.625
+      ]
+    },
+    "main_up_R_j0": {
+      "position": [
+        -10.5,
+        -10.0,
+        11.5
+      ]
+    },
+    "main_up_R_j1": {
+      "position": [
+        42.0,
+        -10.0,
+        11.5
+      ],
+      "mode": "bend",
+      "bendRadius": 3.75
+    },
+    "main_up_R_j2": {
+      "position": [
+        54.0,
+        -8.0,
+        10.0
+      ],
+      "mode": "bend",
+      "bendRadius": 3.75
+    },
+    "main_up_R_j3": {
+      "position": [
+        70.0,
+        -8.0,
+        10.0
+      ]
+    },
+    "post_nose_lo_L": {
+      "cope": {
+        "hostTubeId": "main_low_L_s2",
+        "point": [
+          68.0,
+          8.0,
+          0.625
+        ]
+      },
+      "tabs": true
+    },
+    "post_nose_hi_L": {
+      "cope": {
+        "hostTubeId": "main_up_L_s2",
+        "point": [
+          68.0,
+          8.0,
+          10.0
+        ]
+      },
+      "tabs": true
+    },
+    "post_fsusp_lo_L": {
+      "cope": {
+        "hostTubeId": "main_low_L_s2",
+        "point": [
+          58.0,
+          8.0,
+          0.625
+        ]
+      },
+      "tabs": true
+    },
+    "post_fsusp_hi_L": {
+      "cope": {
+        "hostTubeId": "main_up_L_s2",
+        "point": [
+          58.0,
+          8.0,
+          10.0
+        ]
+      },
+      "tabs": true
+    },
+    "post_taper_lo_L": {
+      "cope": {
+        "hostTubeId": "main_low_L_s1",
+        "point": [
+          48.0,
+          9.0,
+          0.625
+        ]
+      },
+      "tabs": true
+    },
+    "post_taper_hi_L": {
+      "cope": {
+        "hostTubeId": "main_up_L_s1",
+        "point": [
+          48.0,
+          9.0,
+          10.75
+        ]
+      },
+      "tabs": true
+    },
+    "post_dash_lo_L": {
+      "cope": {
+        "hostTubeId": "main_low_L_s0",
+        "point": [
+          38.0,
+          10.0,
+          0.625
+        ]
+      },
+      "tabs": true
+    },
+    "post_dash_hi_L": {
+      "cope": {
+        "hostTubeId": "main_up_L_s0",
+        "point": [
+          38.0,
+          10.0,
+          11.5
+        ]
+      },
+      "tabs": true
+    },
+    "post_fw_lo_L": {
+      "cope": {
+        "hostTubeId": "main_low_L_s0",
+        "point": [
+          9.0,
+          10.0,
+          0.625
+        ]
+      },
+      "tabs": true
+    },
+    "post_fw_hi_L": {
+      "cope": {
+        "hostTubeId": "main_up_L_s0",
+        "point": [
+          9.0,
+          10.0,
+          11.5
+        ]
+      },
+      "tabs": true
+    },
+    "post_rsusp_lo_L": {
+      "cope": {
+        "hostTubeId": "main_low_L_s0",
+        "point": [
+          0.0,
+          10.0,
+          0.625
+        ]
+      },
+      "tabs": true
+    },
+    "post_rsusp_hi_L": {
+      "cope": {
+        "hostTubeId": "main_up_L_s0",
+        "point": [
+          0.0,
+          10.0,
+          11.5
+        ]
+      },
+      "tabs": true
+    },
+    "post_tail_lo_L": {
+      "cope": {
+        "hostTubeId": "main_low_L_s0",
+        "point": [
+          -8.5,
+          10.0,
+          0.625
+        ]
+      },
+      "tabs": true
+    },
+    "post_tail_hi_L": {
+      "cope": {
+        "hostTubeId": "main_up_L_s0",
+        "point": [
+          -8.5,
+          10.0,
+          11.5
+        ]
+      },
+      "tabs": true
+    },
+    "diag_fsusp_lo_L": {
+      "cope": {
+        "hostTubeId": "main_low_L_s2",
+        "point": [
+          59.8,
+          8.0,
+          0.625
+        ]
+      }
+    },
+    "diag_fsusp_hi_L": {
+      "cope": {
+        "hostTubeId": "main_up_L_s2",
+        "point": [
+          66.2,
+          8.0,
+          10.0
+        ]
+      }
+    },
+    "diag_cp_r_lo_L": {
+      "cope": {
+        "hostTubeId": "main_low_L_s0",
+        "point": [
+          21.35,
+          10.0,
+          0.625
+        ]
+      }
+    },
+    "diag_cp_r_hi_L": {
+      "cope": {
+        "hostTubeId": "main_up_L_s0",
+        "point": [
+          12.602,
+          10.0,
+          11.5
+        ]
+      }
+    },
+    "diag_cp_f_lo_L": {
+      "cope": {
+        "hostTubeId": "main_low_L_s0",
+        "point": [
+          25.35,
+          10.0,
+          0.625
+        ]
+      }
+    },
+    "diag_cp_f_hi_L": {
+      "cope": {
+        "hostTubeId": "main_up_L_s0",
+        "point": [
+          34.098,
+          10.0,
+          11.5
+        ]
+      }
+    },
+    "diag_rear_a_lo_L": {
+      "cope": {
+        "hostTubeId": "main_low_L_s0",
+        "point": [
+          -6.9,
+          10.0,
+          0.625
+        ]
+      },
+      "tabs": true
+    },
+    "diag_rear_a_hi_L": {
+      "cope": {
+        "hostTubeId": "main_up_L_s0",
+        "point": [
+          -1.8,
+          10.0,
+          11.5
+        ]
+      },
+      "tabs": true
+    },
+    "diag_rear_b_lo_L": {
+      "cope": {
+        "hostTubeId": "main_low_L_s0",
+        "point": [
+          1.8,
+          10.0,
+          0.625
+        ]
+      },
+      "tabs": true
+    },
+    "diag_rear_b_hi_L": {
+      "cope": {
+        "hostTubeId": "main_up_L_s0",
+        "point": [
+          6.9,
+          10.0,
+          11.5
+        ]
+      },
+      "tabs": true
+    },
+    "post_nose_lo_R": {
+      "cope": {
+        "hostTubeId": "main_low_R_s2",
+        "point": [
+          68.0,
+          -8.0,
+          0.625
+        ]
+      },
+      "tabs": true
+    },
+    "post_nose_hi_R": {
+      "cope": {
+        "hostTubeId": "main_up_R_s2",
+        "point": [
+          68.0,
+          -8.0,
+          10.0
+        ]
+      },
+      "tabs": true
+    },
+    "post_fsusp_lo_R": {
+      "cope": {
+        "hostTubeId": "main_low_R_s2",
+        "point": [
+          58.0,
+          -8.0,
+          0.625
+        ]
+      },
+      "tabs": true
+    },
+    "post_fsusp_hi_R": {
+      "cope": {
+        "hostTubeId": "main_up_R_s2",
+        "point": [
+          58.0,
+          -8.0,
+          10.0
+        ]
+      },
+      "tabs": true
+    },
+    "post_taper_lo_R": {
+      "cope": {
+        "hostTubeId": "main_low_R_s1",
+        "point": [
+          48.0,
+          -9.0,
+          0.625
+        ]
+      },
+      "tabs": true
+    },
+    "post_taper_hi_R": {
+      "cope": {
+        "hostTubeId": "main_up_R_s1",
+        "point": [
+          48.0,
+          -9.0,
+          10.75
+        ]
+      },
+      "tabs": true
+    },
+    "post_dash_lo_R": {
+      "cope": {
+        "hostTubeId": "main_low_R_s0",
+        "point": [
+          38.0,
+          -10.0,
+          0.625
+        ]
+      },
+      "tabs": true
+    },
+    "post_dash_hi_R": {
+      "cope": {
+        "hostTubeId": "main_up_R_s0",
+        "point": [
+          38.0,
+          -10.0,
+          11.5
+        ]
+      },
+      "tabs": true
+    },
+    "post_fw_lo_R": {
+      "cope": {
+        "hostTubeId": "main_low_R_s0",
+        "point": [
+          9.0,
+          -10.0,
+          0.625
+        ]
+      },
+      "tabs": true
+    },
+    "post_fw_hi_R": {
+      "cope": {
+        "hostTubeId": "main_up_R_s0",
+        "point": [
+          9.0,
+          -10.0,
+          11.5
+        ]
+      },
+      "tabs": true
+    },
+    "post_rsusp_lo_R": {
+      "cope": {
+        "hostTubeId": "main_low_R_s0",
+        "point": [
+          0.0,
+          -10.0,
+          0.625
+        ]
+      },
+      "tabs": true
+    },
+    "post_rsusp_hi_R": {
+      "cope": {
+        "hostTubeId": "main_up_R_s0",
+        "point": [
+          0.0,
+          -10.0,
+          11.5
+        ]
+      },
+      "tabs": true
+    },
+    "post_tail_lo_R": {
+      "cope": {
+        "hostTubeId": "main_low_R_s0",
+        "point": [
+          -8.5,
+          -10.0,
+          0.625
+        ]
+      },
+      "tabs": true
+    },
+    "post_tail_hi_R": {
+      "cope": {
+        "hostTubeId": "main_up_R_s0",
+        "point": [
+          -8.5,
+          -10.0,
+          11.5
+        ]
+      },
+      "tabs": true
+    },
+    "diag_fsusp_lo_R": {
+      "cope": {
+        "hostTubeId": "main_low_R_s2",
+        "point": [
+          59.8,
+          -8.0,
+          0.625
+        ]
+      }
+    },
+    "diag_fsusp_hi_R": {
+      "cope": {
+        "hostTubeId": "main_up_R_s2",
+        "point": [
+          66.2,
+          -8.0,
+          10.0
+        ]
+      }
+    },
+    "diag_cp_r_lo_R": {
+      "cope": {
+        "hostTubeId": "main_low_R_s0",
+        "point": [
+          21.35,
+          -10.0,
+          0.625
+        ]
+      }
+    },
+    "diag_cp_r_hi_R": {
+      "cope": {
+        "hostTubeId": "main_up_R_s0",
+        "point": [
+          12.602,
+          -10.0,
+          11.5
+        ]
+      }
+    },
+    "diag_cp_f_lo_R": {
+      "cope": {
+        "hostTubeId": "main_low_R_s0",
+        "point": [
+          25.35,
+          -10.0,
+          0.625
+        ]
+      }
+    },
+    "diag_cp_f_hi_R": {
+      "cope": {
+        "hostTubeId": "main_up_R_s0",
+        "point": [
+          34.098,
+          -10.0,
+          11.5
+        ]
+      }
+    },
+    "diag_rear_a_lo_R": {
+      "cope": {
+        "hostTubeId": "main_low_R_s0",
+        "point": [
+          -6.9,
+          -10.0,
+          0.625
+        ]
+      },
+      "tabs": true
+    },
+    "diag_rear_a_hi_R": {
+      "cope": {
+        "hostTubeId": "main_up_R_s0",
+        "point": [
+          -1.8,
+          -10.0,
+          11.5
+        ]
+      },
+      "tabs": true
+    },
+    "diag_rear_b_lo_R": {
+      "cope": {
+        "hostTubeId": "main_low_R_s0",
+        "point": [
+          1.8,
+          -10.0,
+          0.625
+        ]
+      },
+      "tabs": true
+    },
+    "diag_rear_b_hi_R": {
+      "cope": {
+        "hostTubeId": "main_up_R_s0",
+        "point": [
+          6.9,
+          -10.0,
+          11.5
+        ]
+      },
+      "tabs": true
+    },
+    "x_front_rack_L": {
+      "cope": {
+        "hostTubeId": "main_low_L_s2",
+        "point": [
+          60.5,
+          8.0,
+          0.625
+        ]
+      },
+      "tabs": true
+    },
+    "x_front_rack_R": {
+      "cope": {
+        "hostTubeId": "main_low_R_s2",
+        "point": [
+          60.5,
+          -8.0,
+          0.625
+        ]
+      },
+      "tabs": true
+    },
+    "x_cockpit_f_L": {
+      "cope": {
+        "hostTubeId": "main_low_L_s0",
+        "point": [
+          35.5,
+          10.0,
+          0.625
+        ]
+      },
+      "tabs": true
+    },
+    "x_cockpit_f_R": {
+      "cope": {
+        "hostTubeId": "main_low_R_s0",
+        "point": [
+          35.5,
+          -10.0,
+          0.625
+        ]
+      },
+      "tabs": true
+    },
+    "x_cockpit_m_L": {
+      "cope": {
+        "hostTubeId": "main_low_L_s0",
+        "point": [
+          23.35,
+          10.0,
+          0.625
+        ]
+      },
+      "tabs": true
+    },
+    "x_cockpit_m_R": {
+      "cope": {
+        "hostTubeId": "main_low_R_s0",
+        "point": [
+          23.35,
+          -10.0,
+          0.625
+        ]
+      },
+      "tabs": true
+    },
+    "x_firewall_l_L": {
+      "cope": {
+        "hostTubeId": "main_low_L_s0",
+        "point": [
+          11.2,
+          10.0,
+          0.625
+        ]
+      },
+      "tabs": true
+    },
+    "x_firewall_l_R": {
+      "cope": {
+        "hostTubeId": "main_low_R_s0",
+        "point": [
+          11.2,
+          -10.0,
+          0.625
+        ]
+      },
+      "tabs": true
+    },
+    "x_motor_f_L": {
+      "cope": {
+        "hostTubeId": "main_low_L_s0",
+        "point": [
+          6.0,
+          10.0,
+          0.625
+        ]
+      },
+      "tabs": true
+    },
+    "x_motor_f_R": {
+      "cope": {
+        "hostTubeId": "main_low_R_s0",
+        "point": [
+          6.0,
+          -10.0,
+          0.625
+        ]
+      },
+      "tabs": true
+    },
+    "x_motor_r_L": {
+      "cope": {
+        "hostTubeId": "main_low_L_s0",
+        "point": [
+          -6.3,
+          10.0,
+          0.625
+        ]
+      },
+      "tabs": true
+    },
+    "x_motor_r_R": {
+      "cope": {
+        "hostTubeId": "main_low_R_s0",
+        "point": [
+          -6.3,
+          -10.0,
+          0.625
+        ]
+      },
+      "tabs": true
+    },
+    "x_front_up_L": {
+      "cope": {
+        "hostTubeId": "main_up_L_s2",
+        "point": [
+          60.5,
+          8.0,
+          10.0
+        ]
+      },
+      "tabs": true
+    },
+    "x_front_up_R": {
+      "cope": {
+        "hostTubeId": "main_up_R_s2",
+        "point": [
+          60.5,
+          -8.0,
+          10.0
+        ]
+      },
+      "tabs": true
+    },
+    "x_fw_up_L": {
+      "cope": {
+        "hostTubeId": "main_up_L_s0",
+        "point": [
+          6.8,
+          10.0,
+          11.5
+        ]
+      },
+      "tabs": true
+    },
+    "x_fw_up_R": {
+      "cope": {
+        "hostTubeId": "main_up_R_s0",
+        "point": [
+          6.8,
+          -10.0,
+          11.5
+        ]
+      },
+      "tabs": true
+    },
+    "fw_diag_lo": {
+      "cope": {
+        "hostTubeId": "x_firewall_l",
+        "point": [
+          11.2,
+          8.2,
+          0.625
+        ]
+      }
+    },
+    "fw_diag_hi": {
+      "cope": {
+        "hostTubeId": "x_fw_up",
+        "point": [
+          6.8,
+          -8.2,
+          11.5
+        ]
+      }
+    },
+    "seat_rail_ra_L": {
+      "cope": {
+        "hostTubeId": "x_firewall_l",
+        "point": [
+          11.2,
+          6.0,
+          0.625
+        ]
+      },
+      "tabs": true
+    },
+    "seat_rail_rb_L": {
+      "cope": {
+        "hostTubeId": "x_cockpit_m",
+        "point": [
+          23.35,
+          6.0,
+          0.625
+        ]
+      },
+      "tabs": true
+    },
+    "seat_rail_fa_L": {
+      "cope": {
+        "hostTubeId": "x_cockpit_m",
+        "point": [
+          23.35,
+          6.0,
+          0.625
+        ]
+      },
+      "tabs": true
+    },
+    "seat_rail_fb_L": {
+      "cope": {
+        "hostTubeId": "x_cockpit_f",
+        "point": [
+          35.5,
+          6.0,
+          0.625
+        ]
+      },
+      "tabs": true
+    },
+    "seat_pad_base_r_L": {
+      "cope": {
+        "hostTubeId": "seat_rail_r_L",
+        "point": [
+          17.275,
+          6.0,
+          0.625
+        ]
+      },
+      "tabs": true
+    },
+    "seat_pad_top_r_L": {
+      "position": [
+        17.275,
+        6.0,
+        3.375
+      ],
+      "flange": {
+        "name": "Seat Mount Pad RL",
+        "sheet": 41,
+        "bolt": "5/16"
+      },
+      "tabs": true
+    },
+    "seat_pad_base_f_L": {
+      "cope": {
+        "hostTubeId": "seat_rail_f_L",
+        "point": [
+          29.425,
+          6.0,
+          0.625
+        ]
+      },
+      "tabs": true
+    },
+    "seat_pad_top_f_L": {
+      "position": [
+        29.425,
+        6.0,
+        3.375
+      ],
+      "flange": {
+        "name": "Seat Mount Pad FL",
+        "sheet": 41,
+        "bolt": "5/16"
+      },
+      "tabs": true
+    },
+    "seat_rail_ra_R": {
+      "cope": {
+        "hostTubeId": "x_firewall_l",
+        "point": [
+          11.2,
+          -6.0,
+          0.625
+        ]
+      },
+      "tabs": true
+    },
+    "seat_rail_rb_R": {
+      "cope": {
+        "hostTubeId": "x_cockpit_m",
+        "point": [
+          23.35,
+          -6.0,
+          0.625
+        ]
+      },
+      "tabs": true
+    },
+    "seat_rail_fa_R": {
+      "cope": {
+        "hostTubeId": "x_cockpit_m",
+        "point": [
+          23.35,
+          -6.0,
+          0.625
+        ]
+      },
+      "tabs": true
+    },
+    "seat_rail_fb_R": {
+      "cope": {
+        "hostTubeId": "x_cockpit_f",
+        "point": [
+          35.5,
+          -6.0,
+          0.625
+        ]
+      },
+      "tabs": true
+    },
+    "seat_pad_base_r_R": {
+      "cope": {
+        "hostTubeId": "seat_rail_r_R",
+        "point": [
+          17.275,
+          -6.0,
+          0.625
+        ]
+      },
+      "tabs": true
+    },
+    "seat_pad_top_r_R": {
+      "position": [
+        17.275,
+        -6.0,
+        3.375
+      ],
+      "flange": {
+        "name": "Seat Mount Pad RR",
+        "sheet": 41,
+        "bolt": "5/16"
+      },
+      "tabs": true
+    },
+    "seat_pad_base_f_R": {
+      "cope": {
+        "hostTubeId": "seat_rail_f_R",
+        "point": [
+          29.425,
+          -6.0,
+          0.625
+        ]
+      },
+      "tabs": true
+    },
+    "seat_pad_top_f_R": {
+      "position": [
+        29.425,
+        -6.0,
+        3.375
+      ],
+      "flange": {
+        "name": "Seat Mount Pad FR",
+        "sheet": 41,
+        "bolt": "5/16"
+      },
+      "tabs": true
+    },
+    "mot_rail_r_L": {
+      "cope": {
+        "hostTubeId": "x_motor_r",
+        "point": [
+          -6.3,
+          6.5,
+          0.625
+        ]
+      },
+      "tabs": true
+    },
+    "mot_rail_f_L": {
+      "cope": {
+        "hostTubeId": "x_motor_f",
+        "point": [
+          6.0,
+          6.5,
+          0.625
+        ]
+      },
+      "tabs": true
+    },
+    "mot_pad_base_r_L": {
+      "cope": {
+        "hostTubeId": "mot_rail_L",
+        "point": [
+          -4.1,
+          6.5,
+          0.625
+        ]
+      },
+      "tabs": true
+    },
+    "mot_pad_top_r_L": {
+      "position": [
+        -4.1,
+        6.5,
+        3.375
+      ],
+      "flange": {
+        "name": "Motor Adapter Flange RL",
+        "sheet": 41,
+        "bolt": "3/8"
+      },
+      "tabs": true
+    },
+    "mot_pad_base_f_L": {
+      "cope": {
+        "hostTubeId": "mot_rail_L",
+        "point": [
+          3.8,
+          6.5,
+          0.625
+        ]
+      },
+      "tabs": true
+    },
+    "mot_pad_top_f_L": {
+      "position": [
+        3.8,
+        6.5,
+        3.375
+      ],
+      "flange": {
+        "name": "Motor Adapter Flange FL",
+        "sheet": 41,
+        "bolt": "3/8"
+      },
+      "tabs": true
+    },
+    "mot_rail_r_R": {
+      "cope": {
+        "hostTubeId": "x_motor_r",
+        "point": [
+          -6.3,
+          -6.5,
+          0.625
+        ]
+      },
+      "tabs": true
+    },
+    "mot_rail_f_R": {
+      "cope": {
+        "hostTubeId": "x_motor_f",
+        "point": [
+          6.0,
+          -6.5,
+          0.625
+        ]
+      },
+      "tabs": true
+    },
+    "mot_pad_base_r_R": {
+      "cope": {
+        "hostTubeId": "mot_rail_R",
+        "point": [
+          -4.1,
+          -6.5,
+          0.625
+        ]
+      },
+      "tabs": true
+    },
+    "mot_pad_top_r_R": {
+      "position": [
+        -4.1,
+        -6.5,
+        3.375
+      ],
+      "flange": {
+        "name": "Motor Adapter Flange RR",
+        "sheet": 41,
+        "bolt": "3/8"
+      },
+      "tabs": true
+    },
+    "mot_pad_base_f_R": {
+      "cope": {
+        "hostTubeId": "mot_rail_R",
+        "point": [
+          3.8,
+          -6.5,
+          0.625
+        ]
+      },
+      "tabs": true
+    },
+    "mot_pad_top_f_R": {
+      "position": [
+        3.8,
+        -6.5,
+        3.375
+      ],
+      "flange": {
+        "name": "Motor Adapter Flange FR",
+        "sheet": 41,
+        "bolt": "3/8"
+      },
+      "tabs": true
+    },
+    "dash_base_L": {
+      "cope": {
+        "hostTubeId": "main_up_L_s0",
+        "point": [
+          33.8,
+          10.0,
+          11.5
+        ]
+      },
+      "tabs": true
+    },
+    "dash_base_R": {
+      "cope": {
+        "hostTubeId": "main_up_R_s0",
+        "point": [
+          33.8,
+          -10.0,
+          11.5
+        ]
+      },
+      "tabs": true
+    },
+    "dash_hoop_j1": {
+      "position": [
+        33.8,
+        8.5,
+        18.5
+      ],
+      "mode": "bend",
+      "bendRadius": 3.75
+    },
+    "dash_hoop_j2": {
+      "position": [
+        33.8,
+        -8.5,
+        18.5
+      ],
+      "mode": "bend",
+      "bendRadius": 3.75
+    },
+    "steer_col_base": {
+      "cope": {
+        "hostTubeId": "dash_hoop_s1",
+        "point": [
+          33.8,
+          0.0,
+          18.5
+        ]
+      },
+      "tabs": true
+    },
+    "steer_col_flange": {
+      "position": [
+        30.8,
+        0.0,
+        17.5
+      ],
+      "flange": {
+        "name": "Modular Steering Column / DBW Helm Flange",
+        "sheet": 41,
+        "bolt": "5/16"
+      },
+      "tabs": true
+    },
+    "steer_rack_base_L": {
+      "cope": {
+        "hostTubeId": "x_front_rack",
+        "point": [
+          60.5,
+          3.5,
+          0.625
+        ]
+      },
+      "tabs": true
+    },
+    "steer_rack_pad_L": {
+      "position": [
+        60.5,
+        3.5,
+        3.375
+      ],
+      "flange": {
+        "name": "Steering Rack / DBW Actuator Flange L",
+        "sheet": 41,
+        "bolt": "5/16"
+      },
+      "tabs": true
+    },
+    "steer_rack_base_R": {
+      "cope": {
+        "hostTubeId": "x_front_rack",
+        "point": [
+          60.5,
+          -3.5,
+          0.625
+        ]
+      },
+      "tabs": true
+    },
+    "steer_rack_pad_R": {
+      "position": [
+        60.5,
+        -3.5,
+        3.375
+      ],
+      "flange": {
+        "name": "Steering Rack / DBW Actuator Flange R",
+        "sheet": 41,
+        "bolt": "5/16"
+      },
+      "tabs": true
+    },
+    "fsusp_fl_lo_b_L": {
+      "cope": {
+        "hostTubeId": "main_low_L_s2",
+        "point": [
+          64.0,
+          8.0,
+          0.625
+        ]
+      },
+      "tabs": true
+    },
+    "fsusp_fl_lo_L": {
+      "position": [
+        64.0,
+        10.75,
+        0.625
+      ],
+      "flange": {
+        "name": "Front Lower Susp Flange L",
+        "sheet": 41,
+        "bolt": "5/16"
+      },
+      "tabs": true
+    },
+    "fsusp_fl_up_b_L": {
+      "cope": {
+        "hostTubeId": "main_up_L_s2",
+        "point": [
+          64.0,
+          8.0,
+          10.0
+        ]
+      },
+      "tabs": true
+    },
+    "fsusp_fl_up_L": {
+      "position": [
+        64.0,
+        10.75,
+        10.0
+      ],
+      "flange": {
+        "name": "Front Upper Susp / Shock Flange L",
+        "sheet": 41,
+        "bolt": "5/16"
+      },
+      "tabs": true
+    },
+    "rsusp_fl_lo_b_L": {
+      "cope": {
+        "hostTubeId": "main_low_L_s0",
+        "point": [
+          -2.6,
+          10.0,
+          0.625
+        ]
+      },
+      "tabs": true
+    },
+    "rsusp_fl_lo_L": {
+      "position": [
+        -2.6,
+        12.75,
+        0.625
+      ],
+      "flange": {
+        "name": "Rear Lower Susp Flange L",
+        "sheet": 41,
+        "bolt": "5/16"
+      },
+      "tabs": true
+    },
+    "rsusp_fl_up_b_L": {
+      "cope": {
+        "hostTubeId": "main_up_L_s0",
+        "point": [
+          -2.6,
+          10.0,
+          11.5
+        ]
+      },
+      "tabs": true
+    },
+    "rsusp_fl_up_L": {
+      "position": [
+        -2.6,
+        12.75,
+        11.5
+      ],
+      "flange": {
+        "name": "Rear Upper Susp / Shock Flange L",
+        "sheet": 41,
+        "bolt": "5/16"
+      },
+      "tabs": true
+    },
+    "fsusp_fl_lo_b_R": {
+      "cope": {
+        "hostTubeId": "main_low_R_s2",
+        "point": [
+          64.0,
+          -8.0,
+          0.625
+        ]
+      },
+      "tabs": true
+    },
+    "fsusp_fl_lo_R": {
+      "position": [
+        64.0,
+        -10.75,
+        0.625
+      ],
+      "flange": {
+        "name": "Front Lower Susp Flange R",
+        "sheet": 41,
+        "bolt": "5/16"
+      },
+      "tabs": true
+    },
+    "fsusp_fl_up_b_R": {
+      "cope": {
+        "hostTubeId": "main_up_R_s2",
+        "point": [
+          64.0,
+          -8.0,
+          10.0
+        ]
+      },
+      "tabs": true
+    },
+    "fsusp_fl_up_R": {
+      "position": [
+        64.0,
+        -10.75,
+        10.0
+      ],
+      "flange": {
+        "name": "Front Upper Susp / Shock Flange R",
+        "sheet": 41,
+        "bolt": "5/16"
+      },
+      "tabs": true
+    },
+    "rsusp_fl_lo_b_R": {
+      "cope": {
+        "hostTubeId": "main_low_R_s0",
+        "point": [
+          -2.6,
+          -10.0,
+          0.625
+        ]
+      },
+      "tabs": true
+    },
+    "rsusp_fl_lo_R": {
+      "position": [
+        -2.6,
+        -12.75,
+        0.625
+      ],
+      "flange": {
+        "name": "Rear Lower Susp Flange R",
+        "sheet": 41,
+        "bolt": "5/16"
+      },
+      "tabs": true
+    },
+    "rsusp_fl_up_b_R": {
+      "cope": {
+        "hostTubeId": "main_up_R_s0",
+        "point": [
+          -2.6,
+          -10.0,
+          11.5
+        ]
+      },
+      "tabs": true
+    },
+    "rsusp_fl_up_R": {
+      "position": [
+        -2.6,
+        -12.75,
+        11.5
+      ],
+      "flange": {
+        "name": "Rear Upper Susp / Shock Flange R",
+        "sheet": 41,
+        "bolt": "5/16"
+      },
+      "tabs": true
+    },
+    "pod_lo_r_L": {
+      "cope": {
+        "hostTubeId": "main_low_L_s0",
+        "point": [
+          13.5,
+          10.0,
+          0.625
+        ]
+      },
+      "tabs": true
+    },
+    "pod_lo_f_L": {
+      "cope": {
+        "hostTubeId": "main_low_L_s0",
+        "point": [
+          40.0,
+          10.0,
+          0.625
+        ]
+      },
+      "tabs": true
+    },
+    "pod_lo_L_j1": {
+      "position": [
+        17.5,
+        18.0,
+        0.625
+      ],
+      "mode": "bend",
+      "bendRadius": 3.0
+    },
+    "pod_lo_L_j2": {
+      "position": [
+        36.0,
+        18.0,
+        0.625
+      ],
+      "mode": "bend",
+      "bendRadius": 3.0
+    },
+    "pod_up_r_L": {
+      "cope": {
+        "hostTubeId": "main_up_L_s0",
+        "point": [
+          13.5,
+          10.0,
+          11.5
+        ]
+      },
+      "tabs": true
+    },
+    "pod_up_f_L": {
+      "cope": {
+        "hostTubeId": "main_up_L_s0",
+        "point": [
+          40.0,
+          10.0,
+          11.5
+        ]
+      },
+      "tabs": true
+    },
+    "pod_up_L_j1": {
+      "position": [
+        17.5,
+        18.0,
+        9.0
+      ],
+      "mode": "bend",
+      "bendRadius": 3.0
+    },
+    "pod_up_L_j2": {
+      "position": [
+        36.0,
+        18.0,
+        9.0
+      ],
+      "mode": "bend",
+      "bendRadius": 3.0
+    },
+    "pod_v_lo_r_L": {
+      "cope": {
+        "hostTubeId": "pod_lo_L_s1",
+        "point": [
+          22.125,
+          18.0,
+          0.625
+        ]
+      },
+      "tabs": true
+    },
+    "pod_v_hi_r_L": {
+      "cope": {
+        "hostTubeId": "pod_up_L_s1",
+        "point": [
+          22.125,
+          18.0,
+          9.0
+        ]
+      },
+      "tabs": true
+    },
+    "pod_v_lo_f_L": {
+      "cope": {
+        "hostTubeId": "pod_lo_L_s1",
+        "point": [
+          31.375,
+          18.0,
+          0.625
+        ]
+      },
+      "tabs": true
+    },
+    "pod_v_hi_f_L": {
+      "cope": {
+        "hostTubeId": "pod_up_L_s1",
+        "point": [
+          31.375,
+          18.0,
+          9.0
+        ]
+      },
+      "tabs": true
+    },
+    "pod_tie_in_L": {
+      "cope": {
+        "hostTubeId": "main_low_L_s0",
+        "point": [
+          26.75,
+          10.0,
+          0.625
+        ]
+      },
+      "tabs": true
+    },
+    "pod_tie_out_L": {
+      "cope": {
+        "hostTubeId": "pod_lo_L_s1",
+        "point": [
+          26.75,
+          18.0,
+          0.625
+        ]
+      },
+      "tabs": true
+    },
+    "pod_lo_r_R": {
+      "cope": {
+        "hostTubeId": "main_low_R_s0",
+        "point": [
+          13.5,
+          -10.0,
+          0.625
+        ]
+      },
+      "tabs": true
+    },
+    "pod_lo_f_R": {
+      "cope": {
+        "hostTubeId": "main_low_R_s0",
+        "point": [
+          40.0,
+          -10.0,
+          0.625
+        ]
+      },
+      "tabs": true
+    },
+    "pod_lo_R_j1": {
+      "position": [
+        17.5,
+        -18.0,
+        0.625
+      ],
+      "mode": "bend",
+      "bendRadius": 3.0
+    },
+    "pod_lo_R_j2": {
+      "position": [
+        36.0,
+        -18.0,
+        0.625
+      ],
+      "mode": "bend",
+      "bendRadius": 3.0
+    },
+    "pod_up_r_R": {
+      "cope": {
+        "hostTubeId": "main_up_R_s0",
+        "point": [
+          13.5,
+          -10.0,
+          11.5
+        ]
+      },
+      "tabs": true
+    },
+    "pod_up_f_R": {
+      "cope": {
+        "hostTubeId": "main_up_R_s0",
+        "point": [
+          40.0,
+          -10.0,
+          11.5
+        ]
+      },
+      "tabs": true
+    },
+    "pod_up_R_j1": {
+      "position": [
+        17.5,
+        -18.0,
+        9.0
+      ],
+      "mode": "bend",
+      "bendRadius": 3.0
+    },
+    "pod_up_R_j2": {
+      "position": [
+        36.0,
+        -18.0,
+        9.0
+      ],
+      "mode": "bend",
+      "bendRadius": 3.0
+    },
+    "pod_v_lo_r_R": {
+      "cope": {
+        "hostTubeId": "pod_lo_R_s1",
+        "point": [
+          22.125,
+          -18.0,
+          0.625
+        ]
+      },
+      "tabs": true
+    },
+    "pod_v_hi_r_R": {
+      "cope": {
+        "hostTubeId": "pod_up_R_s1",
+        "point": [
+          22.125,
+          -18.0,
+          9.0
+        ]
+      },
+      "tabs": true
+    },
+    "pod_v_lo_f_R": {
+      "cope": {
+        "hostTubeId": "pod_lo_R_s1",
+        "point": [
+          31.375,
+          -18.0,
+          0.625
+        ]
+      },
+      "tabs": true
+    },
+    "pod_v_hi_f_R": {
+      "cope": {
+        "hostTubeId": "pod_up_R_s1",
+        "point": [
+          31.375,
+          -18.0,
+          9.0
+        ]
+      },
+      "tabs": true
+    },
+    "pod_tie_in_R": {
+      "cope": {
+        "hostTubeId": "main_low_R_s0",
+        "point": [
+          26.75,
+          -10.0,
+          0.625
+        ]
+      },
+      "tabs": true
+    },
+    "pod_tie_out_R": {
+      "cope": {
+        "hostTubeId": "pod_lo_R_s1",
+        "point": [
+          26.75,
+          -18.0,
+          0.625
+        ]
+      },
+      "tabs": true
+    },
+    "cage_main_stub_b_L": {
+      "cope": {
+        "hostTubeId": "main_up_L_s0",
+        "point": [
+          10.0,
+          10.0,
+          11.5
+        ]
+      },
+      "tabs": true
+    },
+    "cage_main_flange_L": {
+      "position": [
+        10.0,
+        10.0,
+        14.5
+      ],
+      "flange": {
+        "name": "Roll Cage Main Flange L",
+        "sheet": 41,
+        "bolt": "5/16",
+        "plane": "cage_main_stub_L"
+      },
+      "tabs": true
+    },
+    "cage_apillar_stub_b_L": {
+      "cope": {
+        "hostTubeId": "main_up_L_s0",
+        "point": [
+          38.0,
+          10.0,
+          11.5
+        ]
+      },
+      "tabs": true
+    },
+    "cage_apillar_flange_L": {
+      "position": [
+        38.0,
+        10.0,
+        14.5
+      ],
+      "flange": {
+        "name": "Roll Cage A-Pillar Flange L",
+        "sheet": 41,
+        "bolt": "5/16",
+        "plane": "cage_apillar_stub_L"
+      },
+      "tabs": true
+    },
+    "cage_rear_stub_b_L": {
+      "cope": {
+        "hostTubeId": "main_up_L_s0",
+        "point": [
+          -8.0,
+          10.0,
+          11.5
+        ]
+      },
+      "tabs": true
+    },
+    "cage_rear_flange_L": {
+      "position": [
+        -8.0,
+        10.0,
+        14.5
+      ],
+      "flange": {
+        "name": "Roll Cage Rear Flange L",
+        "sheet": 41,
+        "bolt": "5/16",
+        "plane": "cage_rear_stub_L"
+      }
+    },
+    "cage_main_stub_b_R": {
+      "cope": {
+        "hostTubeId": "main_up_R_s0",
+        "point": [
+          10.0,
+          -10.0,
+          11.5
+        ]
+      },
+      "tabs": true
+    },
+    "cage_main_flange_R": {
+      "position": [
+        10.0,
+        -10.0,
+        14.5
+      ],
+      "flange": {
+        "name": "Roll Cage Main Flange R",
+        "sheet": 41,
+        "bolt": "5/16",
+        "plane": "cage_main_stub_R"
+      },
+      "tabs": true
+    },
+    "cage_apillar_stub_b_R": {
+      "cope": {
+        "hostTubeId": "main_up_R_s0",
+        "point": [
+          38.0,
+          -10.0,
+          11.5
+        ]
+      },
+      "tabs": true
+    },
+    "cage_apillar_flange_R": {
+      "position": [
+        38.0,
+        -10.0,
+        14.5
+      ],
+      "flange": {
+        "name": "Roll Cage A-Pillar Flange R",
+        "sheet": 41,
+        "bolt": "5/16",
+        "plane": "cage_apillar_stub_R"
+      },
+      "tabs": true
+    },
+    "cage_rear_stub_b_R": {
+      "cope": {
+        "hostTubeId": "main_up_R_s0",
+        "point": [
+          -8.0,
+          -10.0,
+          11.5
+        ]
+      },
+      "tabs": true
+    },
+    "cage_rear_flange_R": {
+      "position": [
+        -8.0,
+        -10.0,
+        14.5
+      ],
+      "flange": {
+        "name": "Roll Cage Rear Flange R",
+        "sheet": 41,
+        "bolt": "5/16",
+        "plane": "cage_rear_stub_R"
+      }
+    },
+    "cage_hoop_j1": {
+      "position": [
+        7.0,
+        8.5,
+        37.5
+      ],
+      "mode": "bend",
+      "bendRadius": 3.75
+    },
+    "cage_hoop_j2": {
+      "position": [
+        7.0,
+        -8.5,
+        37.5
+      ],
+      "mode": "bend",
+      "bendRadius": 3.75
+    },
+    "cage_harness_L": {
+      "cope": {
+        "hostTubeId": "cage_hoop_s0",
+        "point": [
+          9.217,
+          9.609,
+          20.5
+        ]
+      },
+      "tabs": true
+    },
+    "cage_harness_R": {
+      "cope": {
+        "hostTubeId": "cage_hoop_s2",
+        "point": [
+          9.217,
+          -9.609,
+          20.5
+        ]
+      },
+      "tabs": true
+    },
+    "cage_diag_hi": {
+      "cope": {
+        "hostTubeId": "cage_hoop_s1",
+        "point": [
+          7.0,
+          3.7,
+          37.5
+        ]
+      },
+      "tabs": true
+    },
+    "cage_diag_lo": {
+      "cope": {
+        "hostTubeId": "cage_harness_bar",
+        "point": [
+          9.217,
+          -5.409,
+          20.5
+        ]
+      },
+      "tabs": true
+    },
+    "cage_roof_aft_L": {
+      "cope": {
+        "hostTubeId": "cage_hoop_s0",
+        "point": [
+          7.561,
+          8.78,
+          33.2
+        ]
+      },
+      "tabs": true
+    },
+    "cage_apillar_L_j1": {
+      "position": [
+        29.0,
+        8.78,
+        31.5
+      ],
+      "mode": "bend",
+      "bendRadius": 3.75
+    },
+    "cage_down_top_L": {
+      "cope": {
+        "hostTubeId": "cage_hoop_s0",
+        "point": [
+          8.017,
+          9.009,
+          29.7
+        ]
+      }
+    },
+    "cage_roof_aft_R": {
+      "cope": {
+        "hostTubeId": "cage_hoop_s2",
+        "point": [
+          7.561,
+          -8.78,
+          33.2
+        ]
+      },
+      "tabs": true
+    },
+    "cage_apillar_R_j1": {
+      "position": [
+        29.0,
+        -8.78,
+        31.5
+      ],
+      "mode": "bend",
+      "bendRadius": 3.75
+    },
+    "cage_down_top_R": {
+      "cope": {
+        "hostTubeId": "cage_hoop_s2",
+        "point": [
+          8.017,
+          -9.009,
+          29.7
+        ]
+      }
+    },
+    "cage_brow_L": {
+      "cope": {
+        "hostTubeId": "cage_apillar_L_s1",
+        "point": [
+          20.853,
+          8.78,
+          32.146
+        ]
+      },
+      "tabs": true
+    },
+    "cage_brow_R": {
+      "cope": {
+        "hostTubeId": "cage_apillar_R_s1",
+        "point": [
+          20.853,
+          -8.78,
+          32.146
+        ]
+      },
+      "tabs": true
+    }
+  },
+  "tubes": {
+    "main_low_L_s0": {
+      "name": "Lower Main Rail L seg 1",
+      "start": "main_low_L_j0",
+      "end": "main_low_L_j1",
+      "profile": 278,
+      "weldment": "Main Chassis"
+    },
+    "main_low_L_s1": {
+      "name": "Lower Main Rail L seg 2",
+      "start": "main_low_L_j1",
+      "end": "main_low_L_j2",
+      "profile": 278,
+      "weldment": "Main Chassis"
+    },
+    "main_low_L_s2": {
+      "name": "Lower Main Rail L seg 3",
+      "start": "main_low_L_j2",
+      "end": "main_low_L_j3",
+      "profile": 278,
+      "weldment": "Main Chassis"
+    },
+    "main_up_L_s0": {
+      "name": "Upper Beltline Rail L seg 1",
+      "start": "main_up_L_j0",
+      "end": "main_up_L_j1",
+      "profile": 278,
+      "weldment": "Main Chassis"
+    },
+    "main_up_L_s1": {
+      "name": "Upper Beltline Rail L seg 2",
+      "start": "main_up_L_j1",
+      "end": "main_up_L_j2",
+      "profile": 278,
+      "weldment": "Main Chassis"
+    },
+    "main_up_L_s2": {
+      "name": "Upper Beltline Rail L seg 3",
+      "start": "main_up_L_j2",
+      "end": "main_up_L_j3",
+      "profile": 278,
+      "weldment": "Main Chassis"
+    },
+    "main_low_R_s0": {
+      "name": "Lower Main Rail R seg 1",
+      "start": "main_low_R_j0",
+      "end": "main_low_R_j1",
+      "profile": 278,
+      "weldment": "Main Chassis"
+    },
+    "main_low_R_s1": {
+      "name": "Lower Main Rail R seg 2",
+      "start": "main_low_R_j1",
+      "end": "main_low_R_j2",
+      "profile": 278,
+      "weldment": "Main Chassis"
+    },
+    "main_low_R_s2": {
+      "name": "Lower Main Rail R seg 3",
+      "start": "main_low_R_j2",
+      "end": "main_low_R_j3",
+      "profile": 278,
+      "weldment": "Main Chassis"
+    },
+    "main_up_R_s0": {
+      "name": "Upper Beltline Rail R seg 1",
+      "start": "main_up_R_j0",
+      "end": "main_up_R_j1",
+      "profile": 278,
+      "weldment": "Main Chassis"
+    },
+    "main_up_R_s1": {
+      "name": "Upper Beltline Rail R seg 2",
+      "start": "main_up_R_j1",
+      "end": "main_up_R_j2",
+      "profile": 278,
+      "weldment": "Main Chassis"
+    },
+    "main_up_R_s2": {
+      "name": "Upper Beltline Rail R seg 3",
+      "start": "main_up_R_j2",
+      "end": "main_up_R_j3",
+      "profile": 278,
+      "weldment": "Main Chassis"
+    },
+    "nose_low_x": {
+      "name": "Nose Lower Crossmember",
+      "start": "main_low_L_j3",
+      "end": "main_low_R_j3",
+      "profile": 278,
+      "weldment": "Main Chassis"
+    },
+    "nose_up_x": {
+      "name": "Nose Upper Crossmember",
+      "start": "main_up_L_j3",
+      "end": "main_up_R_j3",
+      "profile": 278,
+      "weldment": "Main Chassis"
+    },
+    "tail_low_x": {
+      "name": "Tail Lower Crossmember",
+      "start": "main_low_L_j0",
+      "end": "main_low_R_j0",
+      "profile": 278,
+      "weldment": "Main Chassis"
+    },
+    "tail_up_x": {
+      "name": "Tail Upper Crossmember",
+      "start": "main_up_L_j0",
+      "end": "main_up_R_j0",
+      "profile": 278,
+      "weldment": "Main Chassis"
+    },
+    "post_nose_L": {
+      "name": "Nose Upright L",
+      "start": "post_nose_lo_L",
+      "end": "post_nose_hi_L",
+      "profile": 306,
+      "weldment": "Main Chassis"
+    },
+    "post_fsusp_L": {
+      "name": "Front Susp Upright L",
+      "start": "post_fsusp_lo_L",
+      "end": "post_fsusp_hi_L",
+      "profile": 306,
+      "weldment": "Main Chassis"
+    },
+    "post_taper_L": {
+      "name": "Footwell Taper Upright L",
+      "start": "post_taper_lo_L",
+      "end": "post_taper_hi_L",
+      "profile": 306,
+      "weldment": "Main Chassis"
+    },
+    "post_dash_L": {
+      "name": "Dash Bulkhead Upright L",
+      "start": "post_dash_lo_L",
+      "end": "post_dash_hi_L",
+      "profile": 306,
+      "weldment": "Main Chassis"
+    },
+    "post_fw_L": {
+      "name": "Firewall Upright L",
+      "start": "post_fw_lo_L",
+      "end": "post_fw_hi_L",
+      "profile": 306,
+      "weldment": "Main Chassis"
+    },
+    "post_rsusp_L": {
+      "name": "Rear Susp Upright L",
+      "start": "post_rsusp_lo_L",
+      "end": "post_rsusp_hi_L",
+      "profile": 306,
+      "weldment": "Main Chassis"
+    },
+    "post_tail_L": {
+      "name": "Tail Upright L",
+      "start": "post_tail_lo_L",
+      "end": "post_tail_hi_L",
+      "profile": 306,
+      "weldment": "Main Chassis"
+    },
+    "diag_fsusp_L": {
+      "name": "Front Bay Side Diagonal L",
+      "start": "diag_fsusp_lo_L",
+      "end": "diag_fsusp_hi_L",
+      "profile": 306,
+      "weldment": "Main Chassis"
+    },
+    "diag_cockpit_r_L": {
+      "name": "Cockpit Side V-Brace Rear L",
+      "start": "diag_cp_r_lo_L",
+      "end": "diag_cp_r_hi_L",
+      "profile": 306,
+      "weldment": "Main Chassis"
+    },
+    "diag_cockpit_f_L": {
+      "name": "Cockpit Side V-Brace Front L",
+      "start": "diag_cp_f_lo_L",
+      "end": "diag_cp_f_hi_L",
+      "profile": 306,
+      "weldment": "Main Chassis"
+    },
+    "diag_rear_a_L": {
+      "name": "Rear Tail Bay Diagonal L",
+      "start": "diag_rear_a_lo_L",
+      "end": "diag_rear_a_hi_L",
+      "profile": 306,
+      "weldment": "Main Chassis"
+    },
+    "diag_rear_b_L": {
+      "name": "Motor Bay Side Diagonal L",
+      "start": "diag_rear_b_lo_L",
+      "end": "diag_rear_b_hi_L",
+      "profile": 306,
+      "weldment": "Main Chassis"
+    },
+    "post_nose_R": {
+      "name": "Nose Upright R",
+      "start": "post_nose_lo_R",
+      "end": "post_nose_hi_R",
+      "profile": 306,
+      "weldment": "Main Chassis"
+    },
+    "post_fsusp_R": {
+      "name": "Front Susp Upright R",
+      "start": "post_fsusp_lo_R",
+      "end": "post_fsusp_hi_R",
+      "profile": 306,
+      "weldment": "Main Chassis"
+    },
+    "post_taper_R": {
+      "name": "Footwell Taper Upright R",
+      "start": "post_taper_lo_R",
+      "end": "post_taper_hi_R",
+      "profile": 306,
+      "weldment": "Main Chassis"
+    },
+    "post_dash_R": {
+      "name": "Dash Bulkhead Upright R",
+      "start": "post_dash_lo_R",
+      "end": "post_dash_hi_R",
+      "profile": 306,
+      "weldment": "Main Chassis"
+    },
+    "post_fw_R": {
+      "name": "Firewall Upright R",
+      "start": "post_fw_lo_R",
+      "end": "post_fw_hi_R",
+      "profile": 306,
+      "weldment": "Main Chassis"
+    },
+    "post_rsusp_R": {
+      "name": "Rear Susp Upright R",
+      "start": "post_rsusp_lo_R",
+      "end": "post_rsusp_hi_R",
+      "profile": 306,
+      "weldment": "Main Chassis"
+    },
+    "post_tail_R": {
+      "name": "Tail Upright R",
+      "start": "post_tail_lo_R",
+      "end": "post_tail_hi_R",
+      "profile": 306,
+      "weldment": "Main Chassis"
+    },
+    "diag_fsusp_R": {
+      "name": "Front Bay Side Diagonal R",
+      "start": "diag_fsusp_lo_R",
+      "end": "diag_fsusp_hi_R",
+      "profile": 306,
+      "weldment": "Main Chassis"
+    },
+    "diag_cockpit_r_R": {
+      "name": "Cockpit Side V-Brace Rear R",
+      "start": "diag_cp_r_lo_R",
+      "end": "diag_cp_r_hi_R",
+      "profile": 306,
+      "weldment": "Main Chassis"
+    },
+    "diag_cockpit_f_R": {
+      "name": "Cockpit Side V-Brace Front R",
+      "start": "diag_cp_f_lo_R",
+      "end": "diag_cp_f_hi_R",
+      "profile": 306,
+      "weldment": "Main Chassis"
+    },
+    "diag_rear_a_R": {
+      "name": "Rear Tail Bay Diagonal R",
+      "start": "diag_rear_a_lo_R",
+      "end": "diag_rear_a_hi_R",
+      "profile": 306,
+      "weldment": "Main Chassis"
+    },
+    "diag_rear_b_R": {
+      "name": "Motor Bay Side Diagonal R",
+      "start": "diag_rear_b_lo_R",
+      "end": "diag_rear_b_hi_R",
+      "profile": 306,
+      "weldment": "Main Chassis"
+    },
+    "x_front_rack": {
+      "name": "Front Steering/Susp Lower Crossmember",
+      "start": "x_front_rack_L",
+      "end": "x_front_rack_R",
+      "profile": 306,
+      "weldment": "Main Chassis"
+    },
+    "x_cockpit_f": {
+      "name": "Cockpit Front Floor Crossmember",
+      "start": "x_cockpit_f_L",
+      "end": "x_cockpit_f_R",
+      "profile": 306,
+      "weldment": "Main Chassis"
+    },
+    "x_cockpit_m": {
+      "name": "Cockpit Mid Floor Crossmember",
+      "start": "x_cockpit_m_L",
+      "end": "x_cockpit_m_R",
+      "profile": 306,
+      "weldment": "Main Chassis"
+    },
+    "x_firewall_l": {
+      "name": "Firewall Floor Crossmember",
+      "start": "x_firewall_l_L",
+      "end": "x_firewall_l_R",
+      "profile": 306,
+      "weldment": "Main Chassis"
+    },
+    "x_motor_f": {
+      "name": "Motor Bay Front Crossmember",
+      "start": "x_motor_f_L",
+      "end": "x_motor_f_R",
+      "profile": 306,
+      "weldment": "Main Chassis"
+    },
+    "x_motor_r": {
+      "name": "Motor Bay Rear Crossmember",
+      "start": "x_motor_r_L",
+      "end": "x_motor_r_R",
+      "profile": 306,
+      "weldment": "Main Chassis"
+    },
+    "x_front_up": {
+      "name": "Front Bulkhead Upper Crossmember",
+      "start": "x_front_up_L",
+      "end": "x_front_up_R",
+      "profile": 306,
+      "weldment": "Main Chassis"
+    },
+    "x_fw_up": {
+      "name": "Firewall Upper Crossmember",
+      "start": "x_fw_up_L",
+      "end": "x_fw_up_R",
+      "profile": 306,
+      "weldment": "Main Chassis"
+    },
+    "fw_diag": {
+      "name": "Firewall Torsional Diagonal",
+      "start": "fw_diag_lo",
+      "end": "fw_diag_hi",
+      "profile": 306,
+      "weldment": "Main Chassis"
+    },
+    "seat_rail_r_L": {
+      "name": "Seat Sub-Rail Rear L",
+      "start": "seat_rail_ra_L",
+      "end": "seat_rail_rb_L",
+      "profile": 306,
+      "weldment": "Main Chassis"
+    },
+    "seat_rail_f_L": {
+      "name": "Seat Sub-Rail Front L",
+      "start": "seat_rail_fa_L",
+      "end": "seat_rail_fb_L",
+      "profile": 306,
+      "weldment": "Main Chassis"
+    },
+    "seat_stub_r_L": {
+      "name": "Seat Mount Stub RL",
+      "start": "seat_pad_base_r_L",
+      "end": "seat_pad_top_r_L",
+      "profile": 306,
+      "weldment": "Main Chassis"
+    },
+    "seat_stub_f_L": {
+      "name": "Seat Mount Stub FL",
+      "start": "seat_pad_base_f_L",
+      "end": "seat_pad_top_f_L",
+      "profile": 306,
+      "weldment": "Main Chassis"
+    },
+    "seat_rail_r_R": {
+      "name": "Seat Sub-Rail Rear R",
+      "start": "seat_rail_ra_R",
+      "end": "seat_rail_rb_R",
+      "profile": 306,
+      "weldment": "Main Chassis"
+    },
+    "seat_rail_f_R": {
+      "name": "Seat Sub-Rail Front R",
+      "start": "seat_rail_fa_R",
+      "end": "seat_rail_fb_R",
+      "profile": 306,
+      "weldment": "Main Chassis"
+    },
+    "seat_stub_r_R": {
+      "name": "Seat Mount Stub RR",
+      "start": "seat_pad_base_r_R",
+      "end": "seat_pad_top_r_R",
+      "profile": 306,
+      "weldment": "Main Chassis"
+    },
+    "seat_stub_f_R": {
+      "name": "Seat Mount Stub FR",
+      "start": "seat_pad_base_f_R",
+      "end": "seat_pad_top_f_R",
+      "profile": 306,
+      "weldment": "Main Chassis"
+    },
+    "mot_rail_L": {
+      "name": "Motor Bay Sub-Rail L",
+      "start": "mot_rail_r_L",
+      "end": "mot_rail_f_L",
+      "profile": 306,
+      "weldment": "Main Chassis"
+    },
+    "mot_stub_r_L": {
+      "name": "Motor Mount Stub RL",
+      "start": "mot_pad_base_r_L",
+      "end": "mot_pad_top_r_L",
+      "profile": 306,
+      "weldment": "Main Chassis"
+    },
+    "mot_stub_f_L": {
+      "name": "Motor Mount Stub FL",
+      "start": "mot_pad_base_f_L",
+      "end": "mot_pad_top_f_L",
+      "profile": 306,
+      "weldment": "Main Chassis"
+    },
+    "mot_rail_R": {
+      "name": "Motor Bay Sub-Rail R",
+      "start": "mot_rail_r_R",
+      "end": "mot_rail_f_R",
+      "profile": 306,
+      "weldment": "Main Chassis"
+    },
+    "mot_stub_r_R": {
+      "name": "Motor Mount Stub RR",
+      "start": "mot_pad_base_r_R",
+      "end": "mot_pad_top_r_R",
+      "profile": 306,
+      "weldment": "Main Chassis"
+    },
+    "mot_stub_f_R": {
+      "name": "Motor Mount Stub FR",
+      "start": "mot_pad_base_f_R",
+      "end": "mot_pad_top_f_R",
+      "profile": 306,
+      "weldment": "Main Chassis"
+    },
+    "dash_hoop_s0": {
+      "name": "Dash Steering Hoop seg 1",
+      "start": "dash_base_L",
+      "end": "dash_hoop_j1",
+      "profile": 278,
+      "weldment": "Main Chassis"
+    },
+    "dash_hoop_s1": {
+      "name": "Dash Steering Hoop seg 2",
+      "start": "dash_hoop_j1",
+      "end": "dash_hoop_j2",
+      "profile": 278,
+      "weldment": "Main Chassis"
+    },
+    "dash_hoop_s2": {
+      "name": "Dash Steering Hoop seg 3",
+      "start": "dash_hoop_j2",
+      "end": "dash_base_R",
+      "profile": 278,
+      "weldment": "Main Chassis"
+    },
+    "steer_col_stub": {
+      "name": "Steering Column / DBW Mount Stub",
+      "start": "steer_col_base",
+      "end": "steer_col_flange",
+      "profile": 306,
+      "weldment": "Main Chassis"
+    },
+    "steer_rack_stub_L": {
+      "name": "Steering Rack Stub L",
+      "start": "steer_rack_base_L",
+      "end": "steer_rack_pad_L",
+      "profile": 306,
+      "weldment": "Main Chassis"
+    },
+    "steer_rack_stub_R": {
+      "name": "Steering Rack Stub R",
+      "start": "steer_rack_base_R",
+      "end": "steer_rack_pad_R",
+      "profile": 306,
+      "weldment": "Main Chassis"
+    },
+    "fsusp_stub_lo_L": {
+      "name": "Front Lower Susp Stub L",
+      "start": "fsusp_fl_lo_b_L",
+      "end": "fsusp_fl_lo_L",
+      "profile": 306,
+      "weldment": "Main Chassis"
+    },
+    "fsusp_stub_up_L": {
+      "name": "Front Upper Susp Stub L",
+      "start": "fsusp_fl_up_b_L",
+      "end": "fsusp_fl_up_L",
+      "profile": 306,
+      "weldment": "Main Chassis"
+    },
+    "rsusp_stub_lo_L": {
+      "name": "Rear Lower Susp Stub L",
+      "start": "rsusp_fl_lo_b_L",
+      "end": "rsusp_fl_lo_L",
+      "profile": 306,
+      "weldment": "Main Chassis"
+    },
+    "rsusp_stub_up_L": {
+      "name": "Rear Upper Susp Stub L",
+      "start": "rsusp_fl_up_b_L",
+      "end": "rsusp_fl_up_L",
+      "profile": 306,
+      "weldment": "Main Chassis"
+    },
+    "fsusp_stub_lo_R": {
+      "name": "Front Lower Susp Stub R",
+      "start": "fsusp_fl_lo_b_R",
+      "end": "fsusp_fl_lo_R",
+      "profile": 306,
+      "weldment": "Main Chassis"
+    },
+    "fsusp_stub_up_R": {
+      "name": "Front Upper Susp Stub R",
+      "start": "fsusp_fl_up_b_R",
+      "end": "fsusp_fl_up_R",
+      "profile": 306,
+      "weldment": "Main Chassis"
+    },
+    "rsusp_stub_lo_R": {
+      "name": "Rear Lower Susp Stub R",
+      "start": "rsusp_fl_lo_b_R",
+      "end": "rsusp_fl_lo_R",
+      "profile": 306,
+      "weldment": "Main Chassis"
+    },
+    "rsusp_stub_up_R": {
+      "name": "Rear Upper Susp Stub R",
+      "start": "rsusp_fl_up_b_R",
+      "end": "rsusp_fl_up_R",
+      "profile": 306,
+      "weldment": "Main Chassis"
+    },
+    "pod_lo_L_s0": {
+      "name": "Lower Battery Sidepod Rail L seg 1",
+      "start": "pod_lo_r_L",
+      "end": "pod_lo_L_j1",
+      "profile": 306,
+      "weldment": "Main Chassis"
+    },
+    "pod_lo_L_s1": {
+      "name": "Lower Battery Sidepod Rail L seg 2",
+      "start": "pod_lo_L_j1",
+      "end": "pod_lo_L_j2",
+      "profile": 306,
+      "weldment": "Main Chassis"
+    },
+    "pod_lo_L_s2": {
+      "name": "Lower Battery Sidepod Rail L seg 3",
+      "start": "pod_lo_L_j2",
+      "end": "pod_lo_f_L",
+      "profile": 306,
+      "weldment": "Main Chassis"
+    },
+    "pod_up_L_s0": {
+      "name": "Upper Battery Sidepod Rail L seg 1",
+      "start": "pod_up_r_L",
+      "end": "pod_up_L_j1",
+      "profile": 306,
+      "weldment": "Main Chassis"
+    },
+    "pod_up_L_s1": {
+      "name": "Upper Battery Sidepod Rail L seg 2",
+      "start": "pod_up_L_j1",
+      "end": "pod_up_L_j2",
+      "profile": 306,
+      "weldment": "Main Chassis"
+    },
+    "pod_up_L_s2": {
+      "name": "Upper Battery Sidepod Rail L seg 3",
+      "start": "pod_up_L_j2",
+      "end": "pod_up_f_L",
+      "profile": 306,
+      "weldment": "Main Chassis"
+    },
+    "pod_post_r_L": {
+      "name": "Sidepod Post RL",
+      "start": "pod_v_lo_r_L",
+      "end": "pod_v_hi_r_L",
+      "profile": 306,
+      "weldment": "Main Chassis"
+    },
+    "pod_post_f_L": {
+      "name": "Sidepod Post FL",
+      "start": "pod_v_lo_f_L",
+      "end": "pod_v_hi_f_L",
+      "profile": 306,
+      "weldment": "Main Chassis"
+    },
+    "pod_tie_L": {
+      "name": "Battery Pod Floor Support L",
+      "start": "pod_tie_in_L",
+      "end": "pod_tie_out_L",
+      "profile": 306,
+      "weldment": "Main Chassis"
+    },
+    "pod_lo_R_s0": {
+      "name": "Lower Battery Sidepod Rail R seg 1",
+      "start": "pod_lo_r_R",
+      "end": "pod_lo_R_j1",
+      "profile": 306,
+      "weldment": "Main Chassis"
+    },
+    "pod_lo_R_s1": {
+      "name": "Lower Battery Sidepod Rail R seg 2",
+      "start": "pod_lo_R_j1",
+      "end": "pod_lo_R_j2",
+      "profile": 306,
+      "weldment": "Main Chassis"
+    },
+    "pod_lo_R_s2": {
+      "name": "Lower Battery Sidepod Rail R seg 3",
+      "start": "pod_lo_R_j2",
+      "end": "pod_lo_f_R",
+      "profile": 306,
+      "weldment": "Main Chassis"
+    },
+    "pod_up_R_s0": {
+      "name": "Upper Battery Sidepod Rail R seg 1",
+      "start": "pod_up_r_R",
+      "end": "pod_up_R_j1",
+      "profile": 306,
+      "weldment": "Main Chassis"
+    },
+    "pod_up_R_s1": {
+      "name": "Upper Battery Sidepod Rail R seg 2",
+      "start": "pod_up_R_j1",
+      "end": "pod_up_R_j2",
+      "profile": 306,
+      "weldment": "Main Chassis"
+    },
+    "pod_up_R_s2": {
+      "name": "Upper Battery Sidepod Rail R seg 3",
+      "start": "pod_up_R_j2",
+      "end": "pod_up_f_R",
+      "profile": 306,
+      "weldment": "Main Chassis"
+    },
+    "pod_post_r_R": {
+      "name": "Sidepod Post RR",
+      "start": "pod_v_lo_r_R",
+      "end": "pod_v_hi_r_R",
+      "profile": 306,
+      "weldment": "Main Chassis"
+    },
+    "pod_post_f_R": {
+      "name": "Sidepod Post FR",
+      "start": "pod_v_lo_f_R",
+      "end": "pod_v_hi_f_R",
+      "profile": 306,
+      "weldment": "Main Chassis"
+    },
+    "pod_tie_R": {
+      "name": "Battery Pod Floor Support R",
+      "start": "pod_tie_in_R",
+      "end": "pod_tie_out_R",
+      "profile": 306,
+      "weldment": "Main Chassis"
+    },
+    "cage_main_stub_L": {
+      "name": "Cage Main Mount Stub L",
+      "start": "cage_main_stub_b_L",
+      "end": "cage_main_flange_L",
+      "profile": 278,
+      "weldment": "Main Chassis"
+    },
+    "cage_apillar_stub_L": {
+      "name": "Cage A-Pillar Stub L",
+      "start": "cage_apillar_stub_b_L",
+      "end": "cage_apillar_flange_L",
+      "profile": 278,
+      "weldment": "Main Chassis"
+    },
+    "cage_rear_stub_L": {
+      "name": "Cage Rear Mount Stub L",
+      "start": "cage_rear_stub_b_L",
+      "end": "cage_rear_flange_L",
+      "profile": 278,
+      "weldment": "Main Chassis"
+    },
+    "cage_main_stub_R": {
+      "name": "Cage Main Mount Stub R",
+      "start": "cage_main_stub_b_R",
+      "end": "cage_main_flange_R",
+      "profile": 278,
+      "weldment": "Main Chassis"
+    },
+    "cage_apillar_stub_R": {
+      "name": "Cage A-Pillar Stub R",
+      "start": "cage_apillar_stub_b_R",
+      "end": "cage_apillar_flange_R",
+      "profile": 278,
+      "weldment": "Main Chassis"
+    },
+    "cage_rear_stub_R": {
+      "name": "Cage Rear Mount Stub R",
+      "start": "cage_rear_stub_b_R",
+      "end": "cage_rear_flange_R",
+      "profile": 278,
+      "weldment": "Main Chassis"
+    },
+    "cage_hoop_s0": {
+      "name": "Main Roll Hoop seg 1",
+      "start": "cage_main_flange_L",
+      "end": "cage_hoop_j1",
+      "profile": 278,
+      "weldment": "Removable Roll Cage"
+    },
+    "cage_hoop_s1": {
+      "name": "Main Roll Hoop seg 2",
+      "start": "cage_hoop_j1",
+      "end": "cage_hoop_j2",
+      "profile": 278,
+      "weldment": "Removable Roll Cage"
+    },
+    "cage_hoop_s2": {
+      "name": "Main Roll Hoop seg 3",
+      "start": "cage_hoop_j2",
+      "end": "cage_main_flange_R",
+      "profile": 278,
+      "weldment": "Removable Roll Cage"
+    },
+    "cage_harness_bar": {
+      "name": "Harness / Upper Seat Stay Bar",
+      "start": "cage_harness_L",
+      "end": "cage_harness_R",
+      "profile": 306,
+      "weldment": "Removable Roll Cage"
+    },
+    "cage_main_diag": {
+      "name": "Main Hoop Rollover Diagonal",
+      "start": "cage_diag_hi",
+      "end": "cage_diag_lo",
+      "profile": 306,
+      "weldment": "Removable Roll Cage"
+    },
+    "cage_apillar_L_s0": {
+      "name": "A-Pillar & Roof Rail L seg 1",
+      "start": "cage_apillar_flange_L",
+      "end": "cage_apillar_L_j1",
+      "profile": 278,
+      "weldment": "Removable Roll Cage"
+    },
+    "cage_apillar_L_s1": {
+      "name": "A-Pillar & Roof Rail L seg 2",
+      "start": "cage_apillar_L_j1",
+      "end": "cage_roof_aft_L",
+      "profile": 278,
+      "weldment": "Removable Roll Cage"
+    },
+    "cage_downbar_L": {
+      "name": "Rear Cage Downbar L",
+      "start": "cage_rear_flange_L",
+      "end": "cage_down_top_L",
+      "profile": 278,
+      "weldment": "Removable Roll Cage"
+    },
+    "cage_apillar_R_s0": {
+      "name": "A-Pillar & Roof Rail R seg 1",
+      "start": "cage_apillar_flange_R",
+      "end": "cage_apillar_R_j1",
+      "profile": 278,
+      "weldment": "Removable Roll Cage"
+    },
+    "cage_apillar_R_s1": {
+      "name": "A-Pillar & Roof Rail R seg 2",
+      "start": "cage_apillar_R_j1",
+      "end": "cage_roof_aft_R",
+      "profile": 278,
+      "weldment": "Removable Roll Cage"
+    },
+    "cage_downbar_R": {
+      "name": "Rear Cage Downbar R",
+      "start": "cage_rear_flange_R",
+      "end": "cage_down_top_R",
+      "profile": 278,
+      "weldment": "Removable Roll Cage"
+    },
+    "cage_brow_bar": {
+      "name": "Roof Header Crossbar",
+      "start": "cage_brow_L",
+      "end": "cage_brow_R",
+      "profile": 306,
+      "weldment": "Removable Roll Cage"
+    }
+  }
+}

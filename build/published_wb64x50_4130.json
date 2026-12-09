@@ -1,0 +1,27 @@
+{
+  "id": "0e8f3f3a-c4a1-40a8-8cec-5fdeef938d66",
+  "revision": 4,
+  "updatedAt": "2026-12-09T00:13:44.565Z",
+  "formatVersion": 1,
+  "editorUrl": "https://app.oshcut.com/tube-designer/?design=0e8f3f3a-c4a1-40a8-8cec-5fdeef938d66",
+  "reviewUrl": "https://app.oshcut.com/api/tube-designer/designs/0e8f3f3a-c4a1-40a8-8cec-5fdeef938d66/review",
+  "filled": [
+    "joints.{post_nose_lo_L,post_nose_hi_L,post_fsusp_lo_L,post_fsusp_hi_L,post_taper_lo_L +123 more}.tabs: width 0.375, clearance 0.015",
+    "joints.{seat_pad_top_r_L,seat_pad_top_f_L,seat_pad_top_r_R,seat_pad_top_f_R,steer_col_flange +16 more}.flange.holeDiameter: 0.344\" (clearance for 5/16-18)",
+    "joints.{mot_pad_top_r_L,mot_pad_top_f_L,mot_pad_top_r_R,mot_pad_top_f_R}.flange.holeDiameter: 0.406\" (clearance for 3/8-16)",
+    "joints.{dash_base_L,dash_base_R,cage_main_stub_b_L,cage_main_flange_L,cage_apillar_stub_b_L +9 more}.tabs: width 0.5, clearance 0.015",
+    "joints.{seat_pad_top_r_L,seat_pad_top_f_L,seat_pad_top_r_R,seat_pad_top_f_R,steer_col_flange +10 more}.flange: size 3.5\", bolt circle 2.4375\" (through the hole centers) fitted to the tube: 0.7505\" washers 0.156\" clear of a 0.188\" weld, 0.156\" of the edge",
+    "joints.{mot_pad_top_r_L,mot_pad_top_f_L,mot_pad_top_r_R,mot_pad_top_f_R}.flange: size 3.75\", bolt circle 2.5625\" (through the hole centers) fitted to the tube: 0.8745\" washers 0.156\" clear of a 0.188\" weld, 0.156\" of the edge",
+    "joints.{cage_main_flange_L,cage_main_flange_R}.flange: size 3.875\", bolt circle 2.75\" (through the hole centers) fitted to the tube: 0.7505\" washers 0.157\" clear of a 0.188\" weld, 0.187\" of the edge",
+    "joints.{cage_apillar_flange_L,cage_apillar_flange_R}.flange: size 4.125\", bolt circle 3\" (through the hole centers) fitted to the tube: 0.7505\" washers 0.131\" clear of a 0.188\" weld, 0.187\" of the edge",
+    "joints.{cage_rear_flange_L,cage_rear_flange_R}.flange: size 4.75\", bolt circle 3.625\" (through the hole centers) fitted to the tube: 0.7505\" washers 0.144\" clear of a 0.188\" weld, 0.187\" of the edge"
+  ],
+  "review": {
+    "ok": true,
+    "counts": {
+      "error": 0,
+      "warning": 0,
+      "info": 0
+    }
+  }
+}

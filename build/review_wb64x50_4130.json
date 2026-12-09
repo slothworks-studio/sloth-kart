@@ -1,0 +1,161 @@
+{
+  "name": "Sloth-Kart Modular Frame (WB 64x50 in)",
+  "ok": true,
+  "counts": {
+    "error": 0,
+    "warning": 0,
+    "info": 0
+  },
+  "bounds": {
+    "min": [
+      -11.125,
+      -18.5,
+      -1.125
+    ],
+    "max": [
+      70.625,
+      18.5,
+      38.125
+    ],
+    "size": [
+      81.75,
+      37,
+      39.25
+    ]
+  },
+  "totalWeight": 125.51,
+  "totalStockLength": 1404.399,
+  "issues": [],
+  "weldments": [
+    {
+      "name": "Main Chassis",
+      "count": 1,
+      "weight": 101.368,
+      "size": [
+        81.75,
+        37,
+        20.345
+      ],
+      "kitCount": 44
+    },
+    {
+      "name": "Removable Roll Cage",
+      "count": 1,
+      "weight": 24.142,
+      "size": [
+        50.438,
+        24.75,
+        23.625
+      ],
+      "kitCount": 13
+    }
+  ],
+  "bolted": [
+    {
+      "sides": [
+        {
+          "weldment": "Main Chassis",
+          "flange": "Roll Cage Main Flange L (Cage Main Mount Stub L)",
+          "partId": "flange:cage_main_flange_L:cage_main_stub_L"
+        },
+        {
+          "weldment": "Removable Roll Cage",
+          "flange": "Roll Cage Main Flange L (Main Roll Hoop seg 1)",
+          "partId": "flange:cage_main_flange_L:cage_hoop_s0"
+        }
+      ],
+      "jointId": "cage_main_flange_L",
+      "holes": 4,
+      "offset": 0
+    },
+    {
+      "sides": [
+        {
+          "weldment": "Main Chassis",
+          "flange": "Roll Cage A-Pillar Flange L (Cage A-Pillar Stub L)",
+          "partId": "flange:cage_apillar_flange_L:cage_apillar_stub_L"
+        },
+        {
+          "weldment": "Removable Roll Cage",
+          "flange": "Roll Cage A-Pillar Flange L (A-Pillar & Roof Rail L seg 1)",
+          "partId": "flange:cage_apillar_flange_L:cage_apillar_L_s0"
+        }
+      ],
+      "jointId": "cage_apillar_flange_L",
+      "holes": 4,
+      "offset": 0
+    },
+    {
+      "sides": [
+        {
+          "weldment": "Main Chassis",
+          "flange": "Roll Cage Rear Flange L (Cage Rear Mount Stub L)",
+          "partId": "flange:cage_rear_flange_L:cage_rear_stub_L"
+        },
+        {
+          "weldment": "Removable Roll Cage",
+          "flange": "Roll Cage Rear Flange L (Rear Cage Downbar L)",
+          "partId": "flange:cage_rear_flange_L:cage_downbar_L"
+        }
+      ],
+      "jointId": "cage_rear_flange_L",
+      "holes": 4,
+      "offset": 0
+    },
+    {
+      "sides": [
+        {
+          "weldment": "Main Chassis",
+          "flange": "Roll Cage Main Flange R (Cage Main Mount Stub R)",
+          "partId": "flange:cage_main_flange_R:cage_main_stub_R"
+        },
+        {
+          "weldment": "Removable Roll Cage",
+          "flange": "Roll Cage Main Flange R (Main Roll Hoop seg 3)",
+          "partId": "flange:cage_main_flange_R:cage_hoop_s2"
+        }
+      ],
+      "jointId": "cage_main_flange_R",
+      "holes": 4,
+      "offset": 0
+    },
+    {
+      "sides": [
+        {
+          "weldment": "Main Chassis",
+          "flange": "Roll Cage A-Pillar Flange R (Cage A-Pillar Stub R)",
+          "partId": "flange:cage_apillar_flange_R:cage_apillar_stub_R"
+        },
+        {
+          "weldment": "Removable Roll Cage",
+          "flange": "Roll Cage A-Pillar Flange R (A-Pillar & Roof Rail R seg 1)",
+          "partId": "flange:cage_apillar_flange_R:cage_apillar_R_s0"
+        }
+      ],
+      "jointId": "cage_apillar_flange_R",
+      "holes": 4,
+      "offset": 0
+    },
+    {
+      "sides": [
+        {
+          "weldment": "Main Chassis",
+          "flange": "Roll Cage Rear Flange R (Cage Rear Mount Stub R)",
+          "partId": "flange:cage_rear_flange_R:cage_rear_stub_R"
+        },
+        {
+          "weldment": "Removable Roll Cage",
+          "flange": "Roll Cage Rear Flange R (Rear Cage Downbar R)",
+          "partId": "flange:cage_rear_flange_R:cage_downbar_R"
+        }
+      ],
+      "jointId": "cage_rear_flange_R",
+      "holes": 4,
+      "offset": 0
+    }
+  ],
+  "partCount": 91,
+  "flangeCount": 31,
+  "coverCount": 0,
+  "bomCount": 56
+}
