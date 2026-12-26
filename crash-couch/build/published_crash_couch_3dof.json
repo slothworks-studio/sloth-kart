@@ -1,0 +1,30 @@
+{
+  "id": "5d2da8b5-54e0-4f7f-bf10-61445a8d71c8",
+  "revision": 1,
+  "updatedAt": "2026-12-26T16:18:13.966Z",
+  "formatVersion": 3,
+  "editorUrl": "https://app.oshcut.com/tube-designer/?design=5d2da8b5-54e0-4f7f-bf10-61445a8d71c8",
+  "reviewUrl": "https://app.oshcut.com/api/tube-designer/designs/5d2da8b5-54e0-4f7f-bf10-61445a8d71c8/review",
+  "filled": [
+    "joints.{foot_top_0,foot_bot_0,foot_top_1,foot_bot_1,foot_top_2 +71 more}.tabs: width 0.375, clearance 0.015",
+    "joints.{foot_bot_0,foot_bot_1,foot_bot_2,foot_bot_3,foot_bot_4 +14 more}.flange.holeDiameter: 0.406\" (clearance for 3/8-16)",
+    "joints.{base_beam_f_L,base_beam_r_L,base_beam_f_R,base_beam_r_R,yaw_x_L +33 more}.tabs: width 0.5625, clearance 0.015",
+    "joints.{servo1_flange,servo2_flange}.flange.holeDiameter: 0.531\" (clearance for 1/2-13)",
+    "joints.{step_oleg_b_f_L,step_oleg_b_f_R,carm_body_fl_L,carm_body_fl_R,shell_up_fl_L +9 more}.flange.holeDiameter: 0.344\" (clearance for 5/16-18)",
+    "joints.{foot_bot_0,foot_bot_1,foot_bot_2,foot_bot_3,foot_bot_4 +3 more}.flange: size 3.75\", bolt circle 2.625\" (through the hole centers) fitted to the tube: 0.8745\" washers 0.125\" clear of a 0.25\" weld, 0.125\" of the edge",
+    "joints.{servo1_flange,servo2_flange}.flange: size 4.75\", bolt circle 3.375\" (through the hole centers) fitted to the tube: 1.1245\" washers 0.125\" clear of a 0.25\" weld, 0.125\" of the edge",
+    "joints.{yaw_flange_r_L,yaw_flange_f_L,yaw_flange_r_R,yaw_flange_f_R,gimb_lo_flange,servo3_roll_flange}.flange: size 4.25\", bolt circle 3.125\" (through the hole centers) fitted to the tube: 0.8745\" washers 0.125\" clear of a 0.25\" weld, 0.125\" of the edge",
+    "joints.{step_oleg_b_f_L,step_oleg_b_f_R,carm_body_fl_L,carm_body_fl_R,shell_up_fl_L +3 more}.flange: size 3.5\", bolt circle 2.4375\" (through the hole centers) fitted to the tube: 0.7505\" washers 0.156\" clear of a 0.188\" weld, 0.156\" of the edge",
+    "joints.{qseat_fl_lo_L,qseat_fl_hi_L,qseat_fl_lo_R,qseat_fl_hi_R,ffb_dd_flange}.flange: size 3.75\", bolt circle 2.5625\" (through the hole centers) fitted to the tube: 0.8745\" washers 0.156\" clear of a 0.188\" weld, 0.156\" of the edge",
+    "joints.{uhk_flange_L,pod_side_fl_L,uhk_flange_R,pod_side_fl_R}.flange: size 3.5\", bolt circle 2.4375\" (through the hole centers) fitted to the tube: 0.7505\" washers 0.155\" clear of a 0.188\" weld, 0.156\" of the edge",
+    "joints.{whl_flange_L,whl_flange_R}.flange: size 3.625\", bolt circle 2.5625\" (through the hole centers) fitted to the tube: 0.7505\" washers 0.169\" clear of a 0.188\" weld, 0.156\" of the edge"
+  ],
+  "review": {
+    "ok": true,
+    "counts": {
+      "error": 0,
+      "warning": 0,
+      "info": 0
+    }
+  }
+}

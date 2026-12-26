@@ -1,0 +1,34 @@
+{
+  "uhk60_hotas_left_plate.dxf": {
+    "part_type": "sheetMetal",
+    "material": "Steel, A36 / A1011, HR P&O",
+    "size": "7.500 in x 12.500 in",
+    "bend_count": 0,
+    "manufacturable": true,
+    "findings": []
+  },
+  "uhk60_hotas_right_plate.dxf": {
+    "part_type": "sheetMetal",
+    "material": "Steel, A36 / A1011, HR P&O",
+    "size": "8.250 in x 13.500 in",
+    "bend_count": 0,
+    "manufacturable": true,
+    "findings": []
+  },
+  "ffb_wheel_deck_plate.dxf": {
+    "part_type": "sheetMetal",
+    "material": "Steel, A36 / A1011, HR P&O",
+    "size": "8.500 in x 8.500 in",
+    "bend_count": 0,
+    "manufacturable": true,
+    "findings": []
+  },
+  "servo_130mm_adapter_plate.dxf": {
+    "part_type": "sheetMetal",
+    "material": "Steel, A36 / A1011, HR P&O",
+    "size": "8.000 in x 8.000 in",
+    "bend_count": 0,
+    "manufacturable": true,
+    "findings": []
+  }
+}

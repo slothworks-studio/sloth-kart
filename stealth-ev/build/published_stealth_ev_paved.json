@@ -1,0 +1,27 @@
+{
+  "id": "888da9a2-a622-433a-8e4f-42796b8e4690",
+  "revision": 2,
+  "updatedAt": "2026-12-26T16:34:55.868Z",
+  "formatVersion": 3,
+  "editorUrl": "https://app.oshcut.com/tube-designer/?design=888da9a2-a622-433a-8e4f-42796b8e4690",
+  "reviewUrl": "https://app.oshcut.com/api/tube-designer/designs/888da9a2-a622-433a-8e4f-42796b8e4690/review",
+  "filled": [
+    "joints.{rdeck_f_L,rdeck_f_R,cowl_x_L,cowl_x_R,spod_lo_ri_L +27 more}.tabs: width 0.5, clearance 0.015",
+    "joints.{upst_tail_u_lo_L,upst_tail_u_hi_L,upst_rsusp_u_lo_L,upst_rsusp_u_hi_L,upst_fw_u_lo_L +109 more}.tabs: width 0.375, clearance 0.015",
+    "joints.{fshock_fl_L,faarm_lo_fl_L,faarm_up_fl_L,rshock_fl_L,raarm_lo_fl_L +15 more}.flange.holeDiameter: 0.406\" (clearance for 3/8-16)",
+    "joints.{steer_cowl_fl,ev_rack_fl_L,ev_rack_fl_R,can_f_fl_L,can_r_fl_L +2 more}.flange.holeDiameter: 0.344\" (clearance for 5/16-18)",
+    "joints.{fshock_fl_L,faarm_lo_fl_L,faarm_up_fl_L,rshock_fl_L,raarm_lo_fl_L +15 more}.flange: size 3.75\", bolt circle 2.5625\" (through the hole centers) fitted to the tube: 0.8745\" washers 0.156\" clear of a 0.188\" weld, 0.156\" of the edge",
+    "joints.steer_cowl_fl.flange: size 3.5\", bolt circle 2.4375\" (through the hole centers) fitted to the tube: 0.7505\" washers 0.155\" clear of a 0.188\" weld, 0.156\" of the edge",
+    "joints.{ev_rack_fl_L,ev_rack_fl_R}.flange: size 3.5\", bolt circle 2.4375\" (through the hole centers) fitted to the tube: 0.7505\" washers 0.156\" clear of a 0.188\" weld, 0.156\" of the edge",
+    "joints.{can_f_fl_L,can_f_fl_R}.flange: size 4.625\", bolt circle 3.5625\" (through the hole centers) fitted to the tube: 0.7505\" washers 0.153\" clear of a 0.188\" weld, 0.156\" of the edge",
+    "joints.{can_r_fl_L,can_r_fl_R}.flange: size 5\", bolt circle 3.875\" (through the hole centers) fitted to the tube: 0.7505\" washers 0.139\" clear of a 0.188\" weld, 0.187\" of the edge"
+  ],
+  "review": {
+    "ok": true,
+    "counts": {
+      "error": 0,
+      "warning": 0,
+      "info": 4
+    }
+  }
+}

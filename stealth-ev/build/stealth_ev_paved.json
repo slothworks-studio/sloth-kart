@@ -1,0 +1,2762 @@
+{
+  "name": "SlothWorks Stealth EV \u2014 Paved Variant (WB 78x56 in)",
+  "joints": {
+    "lo_tail_L": {
+      "position": [
+        -13.0,
+        10.0,
+        0.625
+      ]
+    },
+    "up_tail_L": {
+      "position": [
+        -13.0,
+        10.0,
+        14.5
+      ]
+    },
+    "lo_fw_L": {
+      "position": [
+        10.5,
+        11.0,
+        0.625
+      ]
+    },
+    "up_fw_L": {
+      "position": [
+        10.5,
+        11.0,
+        12.5
+      ]
+    },
+    "lo_dash_L": {
+      "position": [
+        55.0,
+        11.0,
+        0.625
+      ]
+    },
+    "up_dash_L": {
+      "position": [
+        55.0,
+        11.0,
+        12.5
+      ]
+    },
+    "lo_fsusp_r_L": {
+      "position": [
+        70.0,
+        8.5,
+        0.625
+      ]
+    },
+    "up_fsusp_r_L": {
+      "position": [
+        70.0,
+        8.5,
+        10.5
+      ]
+    },
+    "lo_fsusp_f_L": {
+      "position": [
+        84.0,
+        8.5,
+        0.625
+      ]
+    },
+    "up_fsusp_f_L": {
+      "position": [
+        84.0,
+        8.5,
+        10.5
+      ]
+    },
+    "lo_nose_L": {
+      "position": [
+        93.0,
+        4.5,
+        2.125
+      ]
+    },
+    "up_nose_L": {
+      "position": [
+        93.0,
+        4.5,
+        5.5
+      ]
+    },
+    "lo_tail_R": {
+      "position": [
+        -13.0,
+        -10.0,
+        0.625
+      ]
+    },
+    "up_tail_R": {
+      "position": [
+        -13.0,
+        -10.0,
+        14.5
+      ]
+    },
+    "lo_fw_R": {
+      "position": [
+        10.5,
+        -11.0,
+        0.625
+      ]
+    },
+    "up_fw_R": {
+      "position": [
+        10.5,
+        -11.0,
+        12.5
+      ]
+    },
+    "lo_dash_R": {
+      "position": [
+        55.0,
+        -11.0,
+        0.625
+      ]
+    },
+    "up_dash_R": {
+      "position": [
+        55.0,
+        -11.0,
+        12.5
+      ]
+    },
+    "lo_fsusp_r_R": {
+      "position": [
+        70.0,
+        -8.5,
+        0.625
+      ]
+    },
+    "up_fsusp_r_R": {
+      "position": [
+        70.0,
+        -8.5,
+        10.5
+      ]
+    },
+    "lo_fsusp_f_R": {
+      "position": [
+        84.0,
+        -8.5,
+        0.625
+      ]
+    },
+    "up_fsusp_f_R": {
+      "position": [
+        84.0,
+        -8.5,
+        10.5
+      ]
+    },
+    "lo_nose_R": {
+      "position": [
+        93.0,
+        -4.5,
+        2.125
+      ]
+    },
+    "up_nose_R": {
+      "position": [
+        93.0,
+        -4.5,
+        5.5
+      ]
+    },
+    "hood_rear_L": {
+      "cope": {
+        "hostTubeId": "up_fsusp_f_nose_L",
+        "distance": 1.5
+      }
+    },
+    "hood_rear_R": {
+      "cope": {
+        "hostTubeId": "up_fsusp_f_nose_R",
+        "distance": 1.5
+      }
+    },
+    "fskid_L": {
+      "cope": {
+        "hostTubeId": "lo_fsusp_r_fsusp_f_L",
+        "distance": 12.2
+      }
+    },
+    "fskid_R": {
+      "cope": {
+        "hostTubeId": "lo_fsusp_r_fsusp_f_R",
+        "distance": 12.2
+      }
+    },
+    "rdeck_f_L": {
+      "cope": {
+        "hostTubeId": "up_tail_fw_L",
+        "u": 0.86
+      },
+      "tabs": true
+    },
+    "rdeck_f_R": {
+      "cope": {
+        "hostTubeId": "up_tail_fw_R",
+        "u": 0.86
+      },
+      "tabs": true
+    },
+    "upst_tail_u_lo_L": {
+      "cope": {
+        "hostTubeId": "lo_tail_fw_L",
+        "u": 0.12
+      },
+      "tabs": true
+    },
+    "upst_tail_u_hi_L": {
+      "cope": {
+        "hostTubeId": "up_tail_fw_L",
+        "u": 0.12
+      },
+      "tabs": true
+    },
+    "upst_rsusp_u_lo_L": {
+      "cope": {
+        "hostTubeId": "lo_tail_fw_L",
+        "u": 0.55
+      },
+      "tabs": true
+    },
+    "upst_rsusp_u_hi_L": {
+      "cope": {
+        "hostTubeId": "up_tail_fw_L",
+        "u": 0.55
+      },
+      "tabs": true
+    },
+    "upst_fw_u_lo_L": {
+      "cope": {
+        "hostTubeId": "lo_tail_fw_L",
+        "u": 0.9
+      },
+      "tabs": true
+    },
+    "upst_fw_u_hi_L": {
+      "cope": {
+        "hostTubeId": "up_tail_fw_L",
+        "u": 0.9
+      },
+      "tabs": true
+    },
+    "upst_dash_u_lo_L": {
+      "cope": {
+        "hostTubeId": "lo_fw_dash_L",
+        "u": 0.92
+      },
+      "tabs": true
+    },
+    "upst_dash_u_hi_L": {
+      "cope": {
+        "hostTubeId": "up_fw_dash_L",
+        "u": 0.92
+      },
+      "tabs": true
+    },
+    "upst_fsusp_r_lo_L": {
+      "cope": {
+        "hostTubeId": "lo_fsusp_r_fsusp_f_L",
+        "u": 0.16
+      },
+      "tabs": true
+    },
+    "upst_fsusp_r_hi_L": {
+      "cope": {
+        "hostTubeId": "up_fsusp_r_fsusp_f_L",
+        "u": 0.16
+      },
+      "tabs": true
+    },
+    "upst_fsusp_f_lo_L": {
+      "cope": {
+        "hostTubeId": "lo_fsusp_r_fsusp_f_L",
+        "u": 0.78
+      },
+      "tabs": true
+    },
+    "upst_fsusp_f_hi_L": {
+      "cope": {
+        "hostTubeId": "up_fsusp_r_fsusp_f_L",
+        "u": 0.78
+      },
+      "tabs": true
+    },
+    "cp_v1_lo_L": {
+      "cope": {
+        "hostTubeId": "lo_fw_dash_L",
+        "point": [
+          30.75,
+          11.0,
+          0.625
+        ]
+      }
+    },
+    "cp_v1_hi_L": {
+      "cope": {
+        "hostTubeId": "up_fw_dash_L",
+        "point": [
+          21.25,
+          11.0,
+          12.5
+        ]
+      }
+    },
+    "cp_v2_lo_L": {
+      "cope": {
+        "hostTubeId": "lo_fw_dash_L",
+        "point": [
+          34.75,
+          11.0,
+          0.625
+        ]
+      }
+    },
+    "cp_v2_hi_L": {
+      "cope": {
+        "hostTubeId": "up_fw_dash_L",
+        "point": [
+          44.25,
+          11.0,
+          12.5
+        ]
+      }
+    },
+    "fdiag_lo_L": {
+      "cope": {
+        "hostTubeId": "lo_fsusp_r_fsusp_f_L",
+        "u": 0.3
+      },
+      "tabs": true
+    },
+    "fdiag_hi_L": {
+      "cope": {
+        "hostTubeId": "up_fsusp_r_fsusp_f_L",
+        "u": 0.66
+      },
+      "tabs": true
+    },
+    "rdiag_lo_L": {
+      "cope": {
+        "hostTubeId": "lo_tail_fw_L",
+        "u": 0.24
+      },
+      "tabs": true
+    },
+    "rdiag_hi_L": {
+      "cope": {
+        "hostTubeId": "up_tail_fw_L",
+        "u": 0.46
+      },
+      "tabs": true
+    },
+    "upst_tail_u_lo_R": {
+      "cope": {
+        "hostTubeId": "lo_tail_fw_R",
+        "u": 0.12
+      },
+      "tabs": true
+    },
+    "upst_tail_u_hi_R": {
+      "cope": {
+        "hostTubeId": "up_tail_fw_R",
+        "u": 0.12
+      },
+      "tabs": true
+    },
+    "upst_rsusp_u_lo_R": {
+      "cope": {
+        "hostTubeId": "lo_tail_fw_R",
+        "u": 0.55
+      },
+      "tabs": true
+    },
+    "upst_rsusp_u_hi_R": {
+      "cope": {
+        "hostTubeId": "up_tail_fw_R",
+        "u": 0.55
+      },
+      "tabs": true
+    },
+    "upst_fw_u_lo_R": {
+      "cope": {
+        "hostTubeId": "lo_tail_fw_R",
+        "u": 0.9
+      },
+      "tabs": true
+    },
+    "upst_fw_u_hi_R": {
+      "cope": {
+        "hostTubeId": "up_tail_fw_R",
+        "u": 0.9
+      },
+      "tabs": true
+    },
+    "upst_dash_u_lo_R": {
+      "cope": {
+        "hostTubeId": "lo_fw_dash_R",
+        "u": 0.92
+      },
+      "tabs": true
+    },
+    "upst_dash_u_hi_R": {
+      "cope": {
+        "hostTubeId": "up_fw_dash_R",
+        "u": 0.92
+      },
+      "tabs": true
+    },
+    "upst_fsusp_r_lo_R": {
+      "cope": {
+        "hostTubeId": "lo_fsusp_r_fsusp_f_R",
+        "u": 0.16
+      },
+      "tabs": true
+    },
+    "upst_fsusp_r_hi_R": {
+      "cope": {
+        "hostTubeId": "up_fsusp_r_fsusp_f_R",
+        "u": 0.16
+      },
+      "tabs": true
+    },
+    "upst_fsusp_f_lo_R": {
+      "cope": {
+        "hostTubeId": "lo_fsusp_r_fsusp_f_R",
+        "u": 0.78
+      },
+      "tabs": true
+    },
+    "upst_fsusp_f_hi_R": {
+      "cope": {
+        "hostTubeId": "up_fsusp_r_fsusp_f_R",
+        "u": 0.78
+      },
+      "tabs": true
+    },
+    "cp_v1_lo_R": {
+      "cope": {
+        "hostTubeId": "lo_fw_dash_R",
+        "point": [
+          30.75,
+          -11.0,
+          0.625
+        ]
+      }
+    },
+    "cp_v1_hi_R": {
+      "cope": {
+        "hostTubeId": "up_fw_dash_R",
+        "point": [
+          21.25,
+          -11.0,
+          12.5
+        ]
+      }
+    },
+    "cp_v2_lo_R": {
+      "cope": {
+        "hostTubeId": "lo_fw_dash_R",
+        "point": [
+          34.75,
+          -11.0,
+          0.625
+        ]
+      }
+    },
+    "cp_v2_hi_R": {
+      "cope": {
+        "hostTubeId": "up_fw_dash_R",
+        "point": [
+          44.25,
+          -11.0,
+          12.5
+        ]
+      }
+    },
+    "fdiag_lo_R": {
+      "cope": {
+        "hostTubeId": "lo_fsusp_r_fsusp_f_R",
+        "u": 0.3
+      },
+      "tabs": true
+    },
+    "fdiag_hi_R": {
+      "cope": {
+        "hostTubeId": "up_fsusp_r_fsusp_f_R",
+        "u": 0.66
+      },
+      "tabs": true
+    },
+    "rdiag_lo_R": {
+      "cope": {
+        "hostTubeId": "lo_tail_fw_R",
+        "u": 0.24
+      },
+      "tabs": true
+    },
+    "rdiag_hi_R": {
+      "cope": {
+        "hostTubeId": "up_tail_fw_R",
+        "u": 0.46
+      },
+      "tabs": true
+    },
+    "ftower_r_L": {
+      "cope": {
+        "hostTubeId": "up_fsusp_r_fsusp_f_L",
+        "u": 0.32
+      },
+      "tabs": true
+    },
+    "ftower_f_L": {
+      "cope": {
+        "hostTubeId": "up_fsusp_r_fsusp_f_L",
+        "u": 0.86
+      },
+      "tabs": true
+    },
+    "ftower_peak_L": {
+      "position": [
+        78.0,
+        7.7,
+        18.2
+      ]
+    },
+    "fshock_b_L": {
+      "cope": {
+        "hostTubeId": "ftower_leg_r_L",
+        "u": 0.72
+      },
+      "tabs": true
+    },
+    "fshock_fl_L": {
+      "position": [
+        77.014,
+        11.0,
+        16.044
+      ],
+      "flange": {
+        "name": "Front Coilover Top Mount Flange L",
+        "sheet": 41,
+        "bolt": "3/8"
+      },
+      "tabs": true
+    },
+    "faarm_lo_b_L": {
+      "cope": {
+        "hostTubeId": "lo_fsusp_r_fsusp_f_L",
+        "point": [
+          78.0,
+          8.5,
+          0.625
+        ]
+      },
+      "tabs": true
+    },
+    "faarm_lo_fl_L": {
+      "position": [
+        78.0,
+        11.25,
+        0.625
+      ],
+      "flange": {
+        "name": "Front Lower A-Arm Clevis Flange L",
+        "sheet": 41,
+        "bolt": "3/8"
+      },
+      "tabs": true
+    },
+    "faarm_up_b_L": {
+      "cope": {
+        "hostTubeId": "up_fsusp_r_fsusp_f_L",
+        "point": [
+          78.0,
+          8.5,
+          10.5
+        ]
+      },
+      "tabs": true
+    },
+    "faarm_up_fl_L": {
+      "position": [
+        78.0,
+        11.25,
+        10.5
+      ],
+      "flange": {
+        "name": "Front Upper A-Arm Clevis Flange L",
+        "sheet": 41,
+        "bolt": "3/8"
+      },
+      "tabs": true
+    },
+    "rtower_r_L": {
+      "cope": {
+        "hostTubeId": "up_tail_fw_L",
+        "u": 0.36
+      }
+    },
+    "rtower_f_L": {
+      "cope": {
+        "hostTubeId": "up_tail_fw_L",
+        "u": 0.7
+      }
+    },
+    "rtower_peak_L": {
+      "position": [
+        -0.4,
+        9.5,
+        18.2
+      ]
+    },
+    "rshock_b_L": {
+      "cope": {
+        "hostTubeId": "rtower_leg_r_L",
+        "u": 0.72
+      },
+      "tabs": true
+    },
+    "rshock_fl_L": {
+      "position": [
+        -1.559,
+        12.8,
+        16.962
+      ],
+      "flange": {
+        "name": "Rear Coilover Top Mount Flange L",
+        "sheet": 41,
+        "bolt": "3/8"
+      },
+      "tabs": true
+    },
+    "raarm_lo_b_L": {
+      "cope": {
+        "hostTubeId": "lo_tail_fw_L",
+        "u": 0.44
+      },
+      "tabs": true
+    },
+    "raarm_lo_fl_L": {
+      "position": [
+        -2.66,
+        13.19,
+        0.625
+      ],
+      "flange": {
+        "name": "Rear Lower A-Arm Clevis Flange L",
+        "sheet": 41,
+        "bolt": "3/8"
+      },
+      "tabs": true
+    },
+    "raarm_up_b_L": {
+      "cope": {
+        "hostTubeId": "up_tail_fw_L",
+        "u": 0.44
+      },
+      "tabs": true
+    },
+    "raarm_up_fl_L": {
+      "position": [
+        -2.66,
+        13.19,
+        13.62
+      ],
+      "flange": {
+        "name": "Rear Upper A-Arm Clevis Flange L",
+        "sheet": 41,
+        "bolt": "3/8"
+      },
+      "tabs": true
+    },
+    "ftower_r_R": {
+      "cope": {
+        "hostTubeId": "up_fsusp_r_fsusp_f_R",
+        "u": 0.32
+      },
+      "tabs": true
+    },
+    "ftower_f_R": {
+      "cope": {
+        "hostTubeId": "up_fsusp_r_fsusp_f_R",
+        "u": 0.86
+      },
+      "tabs": true
+    },
+    "ftower_peak_R": {
+      "position": [
+        78.0,
+        -7.7,
+        18.2
+      ]
+    },
+    "fshock_b_R": {
+      "cope": {
+        "hostTubeId": "ftower_leg_r_R",
+        "u": 0.72
+      },
+      "tabs": true
+    },
+    "fshock_fl_R": {
+      "position": [
+        77.014,
+        -11.0,
+        16.044
+      ],
+      "flange": {
+        "name": "Front Coilover Top Mount Flange R",
+        "sheet": 41,
+        "bolt": "3/8"
+      },
+      "tabs": true
+    },
+    "faarm_lo_b_R": {
+      "cope": {
+        "hostTubeId": "lo_fsusp_r_fsusp_f_R",
+        "point": [
+          78.0,
+          -8.5,
+          0.625
+        ]
+      },
+      "tabs": true
+    },
+    "faarm_lo_fl_R": {
+      "position": [
+        78.0,
+        -11.25,
+        0.625
+      ],
+      "flange": {
+        "name": "Front Lower A-Arm Clevis Flange R",
+        "sheet": 41,
+        "bolt": "3/8"
+      },
+      "tabs": true
+    },
+    "faarm_up_b_R": {
+      "cope": {
+        "hostTubeId": "up_fsusp_r_fsusp_f_R",
+        "point": [
+          78.0,
+          -8.5,
+          10.5
+        ]
+      },
+      "tabs": true
+    },
+    "faarm_up_fl_R": {
+      "position": [
+        78.0,
+        -11.25,
+        10.5
+      ],
+      "flange": {
+        "name": "Front Upper A-Arm Clevis Flange R",
+        "sheet": 41,
+        "bolt": "3/8"
+      },
+      "tabs": true
+    },
+    "rtower_r_R": {
+      "cope": {
+        "hostTubeId": "up_tail_fw_R",
+        "u": 0.36
+      }
+    },
+    "rtower_f_R": {
+      "cope": {
+        "hostTubeId": "up_tail_fw_R",
+        "u": 0.7
+      }
+    },
+    "rtower_peak_R": {
+      "position": [
+        -0.4,
+        -9.5,
+        18.2
+      ]
+    },
+    "rshock_b_R": {
+      "cope": {
+        "hostTubeId": "rtower_leg_r_R",
+        "u": 0.72
+      },
+      "tabs": true
+    },
+    "rshock_fl_R": {
+      "position": [
+        -1.559,
+        -12.8,
+        16.962
+      ],
+      "flange": {
+        "name": "Rear Coilover Top Mount Flange R",
+        "sheet": 41,
+        "bolt": "3/8"
+      },
+      "tabs": true
+    },
+    "raarm_lo_b_R": {
+      "cope": {
+        "hostTubeId": "lo_tail_fw_R",
+        "u": 0.44
+      },
+      "tabs": true
+    },
+    "raarm_lo_fl_R": {
+      "position": [
+        -2.66,
+        -13.19,
+        0.625
+      ],
+      "flange": {
+        "name": "Rear Lower A-Arm Clevis Flange R",
+        "sheet": 41,
+        "bolt": "3/8"
+      },
+      "tabs": true
+    },
+    "raarm_up_b_R": {
+      "cope": {
+        "hostTubeId": "up_tail_fw_R",
+        "u": 0.44
+      },
+      "tabs": true
+    },
+    "raarm_up_fl_R": {
+      "position": [
+        -2.66,
+        -13.19,
+        13.62
+      ],
+      "flange": {
+        "name": "Rear Upper A-Arm Clevis Flange R",
+        "sheet": 41,
+        "bolt": "3/8"
+      },
+      "tabs": true
+    },
+    "ftower_tie_L": {
+      "cope": {
+        "hostTubeId": "ftower_leg_f_L",
+        "u": 0.72
+      },
+      "tabs": true
+    },
+    "ftower_tie_R": {
+      "cope": {
+        "hostTubeId": "ftower_leg_f_R",
+        "u": 0.72
+      },
+      "tabs": true
+    },
+    "rtower_tie_L": {
+      "cope": {
+        "hostTubeId": "rtower_leg_f_L",
+        "u": 0.72
+      },
+      "tabs": true
+    },
+    "rtower_tie_R": {
+      "cope": {
+        "hostTubeId": "rtower_leg_f_R",
+        "u": 0.72
+      },
+      "tabs": true
+    },
+    "fx_steer_L": {
+      "cope": {
+        "hostTubeId": "lo_fsusp_r_fsusp_f_L",
+        "u": 0.35
+      },
+      "tabs": true
+    },
+    "fx_steer_R": {
+      "cope": {
+        "hostTubeId": "lo_fsusp_r_fsusp_f_R",
+        "u": 0.35
+      },
+      "tabs": true
+    },
+    "fx_seat_f_L": {
+      "cope": {
+        "hostTubeId": "lo_fw_dash_L",
+        "u": 0.49438
+      },
+      "tabs": true
+    },
+    "fx_seat_f_R": {
+      "cope": {
+        "hostTubeId": "lo_fw_dash_R",
+        "u": 0.49438
+      },
+      "tabs": true
+    },
+    "fx_seat_m_L": {
+      "cope": {
+        "hostTubeId": "lo_fw_dash_L",
+        "u": 0.29213
+      },
+      "tabs": true
+    },
+    "fx_seat_m_R": {
+      "cope": {
+        "hostTubeId": "lo_fw_dash_R",
+        "u": 0.29213
+      },
+      "tabs": true
+    },
+    "fx_seat_r_L": {
+      "cope": {
+        "hostTubeId": "lo_fw_dash_L",
+        "u": 0.08989
+      },
+      "tabs": true
+    },
+    "fx_seat_r_R": {
+      "cope": {
+        "hostTubeId": "lo_fw_dash_R",
+        "u": 0.08989
+      },
+      "tabs": true
+    },
+    "fx_mot_f_L": {
+      "cope": {
+        "hostTubeId": "lo_tail_fw_L",
+        "u": 0.76
+      },
+      "tabs": true
+    },
+    "fx_mot_f_R": {
+      "cope": {
+        "hostTubeId": "lo_tail_fw_R",
+        "u": 0.76
+      },
+      "tabs": true
+    },
+    "fx_mot_r_L": {
+      "cope": {
+        "hostTubeId": "lo_tail_fw_L",
+        "u": 0.22
+      },
+      "tabs": true
+    },
+    "fx_mot_r_R": {
+      "cope": {
+        "hostTubeId": "lo_tail_fw_R",
+        "u": 0.22
+      },
+      "tabs": true
+    },
+    "qseat_r_a_L": {
+      "cope": {
+        "hostTubeId": "fx_seat_r",
+        "point": [
+          14.5,
+          6.0,
+          0.625
+        ]
+      },
+      "tabs": true
+    },
+    "qseat_r_b_L": {
+      "cope": {
+        "hostTubeId": "fx_seat_m",
+        "point": [
+          23.5,
+          6.0,
+          0.625
+        ]
+      },
+      "tabs": true
+    },
+    "qseat_f_a_L": {
+      "cope": {
+        "hostTubeId": "fx_seat_m",
+        "point": [
+          23.5,
+          6.0,
+          0.625
+        ]
+      },
+      "tabs": true
+    },
+    "qseat_f_b_L": {
+      "cope": {
+        "hostTubeId": "fx_seat_f",
+        "point": [
+          32.5,
+          6.0,
+          0.625
+        ]
+      },
+      "tabs": true
+    },
+    "qseat_st_b_r_L": {
+      "cope": {
+        "hostTubeId": "qseat_rail_r_L",
+        "point": [
+          17.0,
+          6.0,
+          0.625
+        ]
+      },
+      "tabs": true
+    },
+    "qseat_fl_r_L": {
+      "position": [
+        17.0,
+        6.0,
+        3.375
+      ],
+      "flange": {
+        "name": "Quick-Swap Crash-Couch Seat Flange RL",
+        "sheet": 41,
+        "bolt": "3/8"
+      },
+      "tabs": true
+    },
+    "qseat_st_b_f_L": {
+      "cope": {
+        "hostTubeId": "qseat_rail_f_L",
+        "point": [
+          30.0,
+          6.0,
+          0.625
+        ]
+      },
+      "tabs": true
+    },
+    "qseat_fl_f_L": {
+      "position": [
+        30.0,
+        6.0,
+        3.375
+      ],
+      "flange": {
+        "name": "Quick-Swap Crash-Couch Seat Flange FL",
+        "sheet": 41,
+        "bolt": "3/8"
+      },
+      "tabs": true
+    },
+    "qseat_r_a_R": {
+      "cope": {
+        "hostTubeId": "fx_seat_r",
+        "point": [
+          14.5,
+          -6.0,
+          0.625
+        ]
+      },
+      "tabs": true
+    },
+    "qseat_r_b_R": {
+      "cope": {
+        "hostTubeId": "fx_seat_m",
+        "point": [
+          23.5,
+          -6.0,
+          0.625
+        ]
+      },
+      "tabs": true
+    },
+    "qseat_f_a_R": {
+      "cope": {
+        "hostTubeId": "fx_seat_m",
+        "point": [
+          23.5,
+          -6.0,
+          0.625
+        ]
+      },
+      "tabs": true
+    },
+    "qseat_f_b_R": {
+      "cope": {
+        "hostTubeId": "fx_seat_f",
+        "point": [
+          32.5,
+          -6.0,
+          0.625
+        ]
+      },
+      "tabs": true
+    },
+    "qseat_st_b_r_R": {
+      "cope": {
+        "hostTubeId": "qseat_rail_r_R",
+        "point": [
+          17.0,
+          -6.0,
+          0.625
+        ]
+      },
+      "tabs": true
+    },
+    "qseat_fl_r_R": {
+      "position": [
+        17.0,
+        -6.0,
+        3.375
+      ],
+      "flange": {
+        "name": "Quick-Swap Crash-Couch Seat Flange RR",
+        "sheet": 41,
+        "bolt": "3/8"
+      },
+      "tabs": true
+    },
+    "qseat_st_b_f_R": {
+      "cope": {
+        "hostTubeId": "qseat_rail_f_R",
+        "point": [
+          30.0,
+          -6.0,
+          0.625
+        ]
+      },
+      "tabs": true
+    },
+    "qseat_fl_f_R": {
+      "position": [
+        30.0,
+        -6.0,
+        3.375
+      ],
+      "flange": {
+        "name": "Quick-Swap Crash-Couch Seat Flange FR",
+        "sheet": 41,
+        "bolt": "3/8"
+      },
+      "tabs": true
+    },
+    "evmot_r_L": {
+      "cope": {
+        "hostTubeId": "fx_mot_r",
+        "point": [
+          -7.83,
+          6.5,
+          0.625
+        ]
+      },
+      "tabs": true
+    },
+    "evmot_f_L": {
+      "cope": {
+        "hostTubeId": "fx_mot_f",
+        "point": [
+          4.86,
+          6.5,
+          0.625
+        ]
+      },
+      "tabs": true
+    },
+    "evmot_st_b_r_L": {
+      "cope": {
+        "hostTubeId": "evmot_rail_L",
+        "u": 0.22
+      },
+      "tabs": true
+    },
+    "evmot_fl_r_L": {
+      "position": [
+        -5.038,
+        6.5,
+        3.375
+      ],
+      "flange": {
+        "name": "EV Motor / Gearbox Adapter Flange RL",
+        "sheet": 41,
+        "bolt": "3/8"
+      },
+      "tabs": true
+    },
+    "evmot_st_b_f_L": {
+      "cope": {
+        "hostTubeId": "evmot_rail_L",
+        "u": 0.78
+      },
+      "tabs": true
+    },
+    "evmot_fl_f_L": {
+      "position": [
+        2.068,
+        6.5,
+        3.375
+      ],
+      "flange": {
+        "name": "EV Motor / Gearbox Adapter Flange FL",
+        "sheet": 41,
+        "bolt": "3/8"
+      },
+      "tabs": true
+    },
+    "evmot_r_R": {
+      "cope": {
+        "hostTubeId": "fx_mot_r",
+        "point": [
+          -7.83,
+          -6.5,
+          0.625
+        ]
+      },
+      "tabs": true
+    },
+    "evmot_f_R": {
+      "cope": {
+        "hostTubeId": "fx_mot_f",
+        "point": [
+          4.86,
+          -6.5,
+          0.625
+        ]
+      },
+      "tabs": true
+    },
+    "evmot_st_b_r_R": {
+      "cope": {
+        "hostTubeId": "evmot_rail_R",
+        "u": 0.22
+      },
+      "tabs": true
+    },
+    "evmot_fl_r_R": {
+      "position": [
+        -5.038,
+        -6.5,
+        3.375
+      ],
+      "flange": {
+        "name": "EV Motor / Gearbox Adapter Flange RR",
+        "sheet": 41,
+        "bolt": "3/8"
+      },
+      "tabs": true
+    },
+    "evmot_st_b_f_R": {
+      "cope": {
+        "hostTubeId": "evmot_rail_R",
+        "u": 0.78
+      },
+      "tabs": true
+    },
+    "evmot_fl_f_R": {
+      "position": [
+        2.068,
+        -6.5,
+        3.375
+      ],
+      "flange": {
+        "name": "EV Motor / Gearbox Adapter Flange FR",
+        "sheet": 41,
+        "bolt": "3/8"
+      },
+      "tabs": true
+    },
+    "cowl_x_L": {
+      "cope": {
+        "hostTubeId": "up_fw_dash_L",
+        "u": 0.88
+      },
+      "tabs": true
+    },
+    "cowl_x_R": {
+      "cope": {
+        "hostTubeId": "up_fw_dash_R",
+        "u": 0.88
+      },
+      "tabs": true
+    },
+    "steer_cowl_b": {
+      "cope": {
+        "hostTubeId": "cowl_cross",
+        "u": 0.5
+      },
+      "tabs": true
+    },
+    "steer_cowl_fl": {
+      "position": [
+        46.66,
+        0.0,
+        15.5
+      ],
+      "flange": {
+        "name": "Modular Steering Column / DBW Helm Flange",
+        "sheet": 41,
+        "bolt": "5/16"
+      },
+      "tabs": true
+    },
+    "ev_rack_b_L": {
+      "cope": {
+        "hostTubeId": "fx_steer",
+        "point": [
+          74.9,
+          3.5,
+          0.625
+        ]
+      },
+      "tabs": true
+    },
+    "ev_rack_fl_L": {
+      "position": [
+        74.9,
+        3.5,
+        3.375
+      ],
+      "flange": {
+        "name": "Steering Rack / DBW Actuator Flange L",
+        "sheet": 41,
+        "bolt": "5/16"
+      },
+      "tabs": true
+    },
+    "ev_rack_b_R": {
+      "cope": {
+        "hostTubeId": "fx_steer",
+        "point": [
+          74.9,
+          -3.5,
+          0.625
+        ]
+      },
+      "tabs": true
+    },
+    "ev_rack_fl_R": {
+      "position": [
+        74.9,
+        -3.5,
+        3.375
+      ],
+      "flange": {
+        "name": "Steering Rack / DBW Actuator Flange R",
+        "sheet": 41,
+        "bolt": "5/16"
+      },
+      "tabs": true
+    },
+    "spod_lo_ri_L": {
+      "cope": {
+        "hostTubeId": "lo_fw_dash_L",
+        "point": [
+          14.0,
+          11.0,
+          0.625
+        ]
+      },
+      "tabs": true
+    },
+    "spod_lo_fi_L": {
+      "cope": {
+        "hostTubeId": "lo_fw_dash_L",
+        "point": [
+          50.5,
+          11.0,
+          0.625
+        ]
+      },
+      "tabs": true
+    },
+    "spod_lo_ro_L": {
+      "position": [
+        18.5,
+        20.5,
+        0.625
+      ]
+    },
+    "spod_lo_fo_L": {
+      "position": [
+        46.0,
+        20.5,
+        0.625
+      ]
+    },
+    "spod_up_ri_L": {
+      "cope": {
+        "hostTubeId": "up_fw_dash_L",
+        "point": [
+          14.0,
+          11.0,
+          12.5
+        ]
+      },
+      "tabs": true
+    },
+    "spod_up_fi_L": {
+      "cope": {
+        "hostTubeId": "up_fw_dash_L",
+        "point": [
+          50.5,
+          11.0,
+          12.5
+        ]
+      },
+      "tabs": true
+    },
+    "spod_up_ro_L": {
+      "position": [
+        18.5,
+        20.5,
+        9.0
+      ]
+    },
+    "spod_up_fo_L": {
+      "position": [
+        46.0,
+        20.5,
+        9.0
+      ]
+    },
+    "spod_vr_lo_L": {
+      "cope": {
+        "hostTubeId": "spod_lo_o_L",
+        "u": 0.14
+      },
+      "tabs": true
+    },
+    "spod_vr_hi_L": {
+      "cope": {
+        "hostTubeId": "spod_up_o_L",
+        "u": 0.14
+      },
+      "tabs": true
+    },
+    "spod_vf_lo_L": {
+      "cope": {
+        "hostTubeId": "spod_lo_o_L",
+        "u": 0.86
+      },
+      "tabs": true
+    },
+    "spod_vf_hi_L": {
+      "cope": {
+        "hostTubeId": "spod_up_o_L",
+        "u": 0.86
+      },
+      "tabs": true
+    },
+    "spod_tie_i_L": {
+      "cope": {
+        "hostTubeId": "lo_fw_dash_L",
+        "point": [
+          32.25,
+          11.0,
+          0.625
+        ]
+      },
+      "tabs": true
+    },
+    "spod_tie_o_L": {
+      "cope": {
+        "hostTubeId": "spod_lo_o_L",
+        "u": 0.5
+      },
+      "tabs": true
+    },
+    "spod_lo_ri_R": {
+      "cope": {
+        "hostTubeId": "lo_fw_dash_R",
+        "point": [
+          14.0,
+          -11.0,
+          0.625
+        ]
+      },
+      "tabs": true
+    },
+    "spod_lo_fi_R": {
+      "cope": {
+        "hostTubeId": "lo_fw_dash_R",
+        "point": [
+          50.5,
+          -11.0,
+          0.625
+        ]
+      },
+      "tabs": true
+    },
+    "spod_lo_ro_R": {
+      "position": [
+        18.5,
+        -20.5,
+        0.625
+      ]
+    },
+    "spod_lo_fo_R": {
+      "position": [
+        46.0,
+        -20.5,
+        0.625
+      ]
+    },
+    "spod_up_ri_R": {
+      "cope": {
+        "hostTubeId": "up_fw_dash_R",
+        "point": [
+          14.0,
+          -11.0,
+          12.5
+        ]
+      },
+      "tabs": true
+    },
+    "spod_up_fi_R": {
+      "cope": {
+        "hostTubeId": "up_fw_dash_R",
+        "point": [
+          50.5,
+          -11.0,
+          12.5
+        ]
+      },
+      "tabs": true
+    },
+    "spod_up_ro_R": {
+      "position": [
+        18.5,
+        -20.5,
+        9.0
+      ]
+    },
+    "spod_up_fo_R": {
+      "position": [
+        46.0,
+        -20.5,
+        9.0
+      ]
+    },
+    "spod_vr_lo_R": {
+      "cope": {
+        "hostTubeId": "spod_lo_o_R",
+        "u": 0.14
+      },
+      "tabs": true
+    },
+    "spod_vr_hi_R": {
+      "cope": {
+        "hostTubeId": "spod_up_o_R",
+        "u": 0.14
+      },
+      "tabs": true
+    },
+    "spod_vf_lo_R": {
+      "cope": {
+        "hostTubeId": "spod_lo_o_R",
+        "u": 0.86
+      },
+      "tabs": true
+    },
+    "spod_vf_hi_R": {
+      "cope": {
+        "hostTubeId": "spod_up_o_R",
+        "u": 0.86
+      },
+      "tabs": true
+    },
+    "spod_tie_i_R": {
+      "cope": {
+        "hostTubeId": "lo_fw_dash_R",
+        "point": [
+          32.25,
+          -11.0,
+          0.625
+        ]
+      },
+      "tabs": true
+    },
+    "spod_tie_o_R": {
+      "cope": {
+        "hostTubeId": "spod_lo_o_R",
+        "u": 0.5
+      },
+      "tabs": true
+    },
+    "can_f_stub_b_L": {
+      "cope": {
+        "hostTubeId": "up_fw_dash_L",
+        "point": [
+          53.5,
+          11.0,
+          12.5
+        ]
+      },
+      "tabs": true
+    },
+    "can_f_fl_L": {
+      "position": [
+        53.5,
+        11.0,
+        15.0
+      ],
+      "flange": {
+        "name": "Canopy Front Cowl Flange L",
+        "sheet": 41,
+        "bolt": "5/16",
+        "plane": "can_f_stub_L"
+      }
+    },
+    "can_r_stub_b_L": {
+      "cope": {
+        "hostTubeId": "up_tail_fw_L",
+        "u": 0.17
+      },
+      "tabs": true
+    },
+    "can_r_fl_L": {
+      "position": [
+        -9.005,
+        10.17,
+        17.0
+      ],
+      "flange": {
+        "name": "Canopy Rear Hinge Flange L",
+        "sheet": 41,
+        "bolt": "5/16",
+        "plane": "can_r_stub_L"
+      }
+    },
+    "can_f_stub_b_R": {
+      "cope": {
+        "hostTubeId": "up_fw_dash_R",
+        "point": [
+          53.5,
+          -11.0,
+          12.5
+        ]
+      },
+      "tabs": true
+    },
+    "can_f_fl_R": {
+      "position": [
+        53.5,
+        -11.0,
+        15.0
+      ],
+      "flange": {
+        "name": "Canopy Front Cowl Flange R",
+        "sheet": 41,
+        "bolt": "5/16",
+        "plane": "can_f_stub_R"
+      }
+    },
+    "can_r_stub_b_R": {
+      "cope": {
+        "hostTubeId": "up_tail_fw_R",
+        "u": 0.17
+      },
+      "tabs": true
+    },
+    "can_r_fl_R": {
+      "position": [
+        -9.005,
+        -10.17,
+        17.0
+      ],
+      "flange": {
+        "name": "Canopy Rear Hinge Flange R",
+        "sheet": 41,
+        "bolt": "5/16",
+        "plane": "can_r_stub_R"
+      }
+    },
+    "canopy_arch_L_j1": {
+      "position": [
+        34.0,
+        7.2,
+        34.5
+      ],
+      "mode": "bend",
+      "bendRadius": 3.75
+    },
+    "canopy_arch_L_j2": {
+      "position": [
+        15.5,
+        7.2,
+        36.5
+      ],
+      "mode": "bend",
+      "bendRadius": 3.75
+    },
+    "canopy_arch_R_j1": {
+      "position": [
+        34.0,
+        -7.2,
+        34.5
+      ],
+      "mode": "bend",
+      "bendRadius": 3.75
+    },
+    "canopy_arch_R_j2": {
+      "position": [
+        15.5,
+        -7.2,
+        36.5
+      ],
+      "mode": "bend",
+      "bendRadius": 3.75
+    },
+    "can_brow_L": {
+      "cope": {
+        "hostTubeId": "canopy_arch_L_s1",
+        "u": 0.22
+      },
+      "tabs": true
+    },
+    "can_brow_R": {
+      "cope": {
+        "hostTubeId": "canopy_arch_R_s1",
+        "u": 0.22
+      },
+      "tabs": true
+    },
+    "can_crown_L": {
+      "cope": {
+        "hostTubeId": "canopy_arch_L_s1",
+        "u": 0.78
+      },
+      "tabs": true
+    },
+    "can_crown_R": {
+      "cope": {
+        "hostTubeId": "canopy_arch_R_s1",
+        "u": 0.78
+      },
+      "tabs": true
+    },
+    "can_fb1_L": {
+      "cope": {
+        "hostTubeId": "canopy_arch_L_s2",
+        "u": 0.25
+      },
+      "tabs": true
+    },
+    "can_fb1_R": {
+      "cope": {
+        "hostTubeId": "canopy_arch_R_s2",
+        "u": 0.25
+      },
+      "tabs": true
+    },
+    "can_fb2_L": {
+      "cope": {
+        "hostTubeId": "canopy_arch_L_s2",
+        "u": 0.78
+      },
+      "tabs": true
+    },
+    "can_fb2_R": {
+      "cope": {
+        "hostTubeId": "canopy_arch_R_s2",
+        "u": 0.78
+      },
+      "tabs": true
+    }
+  },
+  "tubes": {
+    "lo_tail_fw_L": {
+      "name": "Lower Spine tail-fw L",
+      "start": "lo_tail_L",
+      "end": "lo_fw_L",
+      "profile": 278,
+      "weldment": "Stealth EV Chassis"
+    },
+    "up_tail_fw_L": {
+      "name": "Upper Spine tail-fw L",
+      "start": "up_tail_L",
+      "end": "up_fw_L",
+      "profile": 278,
+      "weldment": "Stealth EV Chassis"
+    },
+    "lo_fw_dash_L": {
+      "name": "Lower Spine fw-dash L",
+      "start": "lo_fw_L",
+      "end": "lo_dash_L",
+      "profile": 278,
+      "weldment": "Stealth EV Chassis"
+    },
+    "up_fw_dash_L": {
+      "name": "Upper Spine fw-dash L",
+      "start": "up_fw_L",
+      "end": "up_dash_L",
+      "profile": 278,
+      "weldment": "Stealth EV Chassis"
+    },
+    "lo_dash_fsusp_r_L": {
+      "name": "Lower Spine dash-fsusp_r L",
+      "start": "lo_dash_L",
+      "end": "lo_fsusp_r_L",
+      "profile": 278,
+      "weldment": "Stealth EV Chassis"
+    },
+    "up_dash_fsusp_r_L": {
+      "name": "Upper Spine dash-fsusp_r L",
+      "start": "up_dash_L",
+      "end": "up_fsusp_r_L",
+      "profile": 278,
+      "weldment": "Stealth EV Chassis"
+    },
+    "lo_fsusp_r_fsusp_f_L": {
+      "name": "Lower Spine fsusp_r-fsusp_f L",
+      "start": "lo_fsusp_r_L",
+      "end": "lo_fsusp_f_L",
+      "profile": 278,
+      "weldment": "Stealth EV Chassis"
+    },
+    "up_fsusp_r_fsusp_f_L": {
+      "name": "Upper Spine fsusp_r-fsusp_f L",
+      "start": "up_fsusp_r_L",
+      "end": "up_fsusp_f_L",
+      "profile": 278,
+      "weldment": "Stealth EV Chassis"
+    },
+    "lo_fsusp_f_nose_L": {
+      "name": "Lower Spine fsusp_f-nose L",
+      "start": "lo_fsusp_f_L",
+      "end": "lo_nose_L",
+      "profile": 278,
+      "weldment": "Stealth EV Chassis"
+    },
+    "up_fsusp_f_nose_L": {
+      "name": "Upper Spine fsusp_f-nose L",
+      "start": "up_fsusp_f_L",
+      "end": "up_nose_L",
+      "profile": 278,
+      "weldment": "Stealth EV Chassis"
+    },
+    "lo_tail_fw_R": {
+      "name": "Lower Spine tail-fw R",
+      "start": "lo_tail_R",
+      "end": "lo_fw_R",
+      "profile": 278,
+      "weldment": "Stealth EV Chassis"
+    },
+    "up_tail_fw_R": {
+      "name": "Upper Spine tail-fw R",
+      "start": "up_tail_R",
+      "end": "up_fw_R",
+      "profile": 278,
+      "weldment": "Stealth EV Chassis"
+    },
+    "lo_fw_dash_R": {
+      "name": "Lower Spine fw-dash R",
+      "start": "lo_fw_R",
+      "end": "lo_dash_R",
+      "profile": 278,
+      "weldment": "Stealth EV Chassis"
+    },
+    "up_fw_dash_R": {
+      "name": "Upper Spine fw-dash R",
+      "start": "up_fw_R",
+      "end": "up_dash_R",
+      "profile": 278,
+      "weldment": "Stealth EV Chassis"
+    },
+    "lo_dash_fsusp_r_R": {
+      "name": "Lower Spine dash-fsusp_r R",
+      "start": "lo_dash_R",
+      "end": "lo_fsusp_r_R",
+      "profile": 278,
+      "weldment": "Stealth EV Chassis"
+    },
+    "up_dash_fsusp_r_R": {
+      "name": "Upper Spine dash-fsusp_r R",
+      "start": "up_dash_R",
+      "end": "up_fsusp_r_R",
+      "profile": 278,
+      "weldment": "Stealth EV Chassis"
+    },
+    "lo_fsusp_r_fsusp_f_R": {
+      "name": "Lower Spine fsusp_r-fsusp_f R",
+      "start": "lo_fsusp_r_R",
+      "end": "lo_fsusp_f_R",
+      "profile": 278,
+      "weldment": "Stealth EV Chassis"
+    },
+    "up_fsusp_r_fsusp_f_R": {
+      "name": "Upper Spine fsusp_r-fsusp_f R",
+      "start": "up_fsusp_r_R",
+      "end": "up_fsusp_f_R",
+      "profile": 278,
+      "weldment": "Stealth EV Chassis"
+    },
+    "lo_fsusp_f_nose_R": {
+      "name": "Lower Spine fsusp_f-nose R",
+      "start": "lo_fsusp_f_R",
+      "end": "lo_nose_R",
+      "profile": 278,
+      "weldment": "Stealth EV Chassis"
+    },
+    "up_fsusp_f_nose_R": {
+      "name": "Upper Spine fsusp_f-nose R",
+      "start": "up_fsusp_f_R",
+      "end": "up_nose_R",
+      "profile": 278,
+      "weldment": "Stealth EV Chassis"
+    },
+    "nose_lo_x": {
+      "name": "Stealth Nose Lower Edge",
+      "start": "lo_nose_L",
+      "end": "lo_nose_R",
+      "profile": 278,
+      "weldment": "Stealth EV Chassis"
+    },
+    "nose_up_x": {
+      "name": "Stealth Nose Upper Edge",
+      "start": "up_nose_L",
+      "end": "up_nose_R",
+      "profile": 278,
+      "weldment": "Stealth EV Chassis"
+    },
+    "tail_lo_x": {
+      "name": "Kamm-Tail Lower Crossmember",
+      "start": "lo_tail_L",
+      "end": "lo_tail_R",
+      "profile": 278,
+      "weldment": "Stealth EV Chassis"
+    },
+    "tail_up_x": {
+      "name": "Kamm-Tail Upper Crossmember",
+      "start": "up_tail_L",
+      "end": "up_tail_R",
+      "profile": 278,
+      "weldment": "Stealth EV Chassis"
+    },
+    "hood_rear_x": {
+      "name": "Stealth Hood Rear Crossbar",
+      "start": "hood_rear_L",
+      "end": "hood_rear_R",
+      "profile": 278,
+      "weldment": "Stealth EV Chassis"
+    },
+    "fskid_x": {
+      "name": "Front Bulkhead Lower Crossmember",
+      "start": "fskid_L",
+      "end": "fskid_R",
+      "profile": 278,
+      "weldment": "Stealth EV Chassis"
+    },
+    "rdeck_f_x": {
+      "name": "Rear Motor Deck Front Crossbar",
+      "start": "rdeck_f_L",
+      "end": "rdeck_f_R",
+      "profile": 278,
+      "weldment": "Stealth EV Chassis"
+    },
+    "upst_tail_u_L": {
+      "name": "Bulkhead Upright tail_u L",
+      "start": "upst_tail_u_lo_L",
+      "end": "upst_tail_u_hi_L",
+      "profile": 306,
+      "weldment": "Stealth EV Chassis"
+    },
+    "upst_rsusp_u_L": {
+      "name": "Bulkhead Upright rsusp_u L",
+      "start": "upst_rsusp_u_lo_L",
+      "end": "upst_rsusp_u_hi_L",
+      "profile": 306,
+      "weldment": "Stealth EV Chassis"
+    },
+    "upst_fw_u_L": {
+      "name": "Bulkhead Upright fw_u L",
+      "start": "upst_fw_u_lo_L",
+      "end": "upst_fw_u_hi_L",
+      "profile": 306,
+      "weldment": "Stealth EV Chassis"
+    },
+    "upst_dash_u_L": {
+      "name": "Bulkhead Upright dash_u L",
+      "start": "upst_dash_u_lo_L",
+      "end": "upst_dash_u_hi_L",
+      "profile": 306,
+      "weldment": "Stealth EV Chassis"
+    },
+    "upst_fsusp_r_L": {
+      "name": "Bulkhead Upright fsusp_r L",
+      "start": "upst_fsusp_r_lo_L",
+      "end": "upst_fsusp_r_hi_L",
+      "profile": 306,
+      "weldment": "Stealth EV Chassis"
+    },
+    "upst_fsusp_f_L": {
+      "name": "Bulkhead Upright fsusp_f L",
+      "start": "upst_fsusp_f_lo_L",
+      "end": "upst_fsusp_f_hi_L",
+      "profile": 306,
+      "weldment": "Stealth EV Chassis"
+    },
+    "cp_v1_L": {
+      "name": "Cockpit Side V-Brace Rear L",
+      "start": "cp_v1_lo_L",
+      "end": "cp_v1_hi_L",
+      "profile": 306,
+      "weldment": "Stealth EV Chassis"
+    },
+    "cp_v2_L": {
+      "name": "Cockpit Side V-Brace Front L",
+      "start": "cp_v2_lo_L",
+      "end": "cp_v2_hi_L",
+      "profile": 306,
+      "weldment": "Stealth EV Chassis"
+    },
+    "fdiag_L": {
+      "name": "Front Susp Bay Diagonal L",
+      "start": "fdiag_lo_L",
+      "end": "fdiag_hi_L",
+      "profile": 306,
+      "weldment": "Stealth EV Chassis"
+    },
+    "rdiag_L": {
+      "name": "Rear Susp Bay Diagonal L",
+      "start": "rdiag_lo_L",
+      "end": "rdiag_hi_L",
+      "profile": 306,
+      "weldment": "Stealth EV Chassis"
+    },
+    "upst_tail_u_R": {
+      "name": "Bulkhead Upright tail_u R",
+      "start": "upst_tail_u_lo_R",
+      "end": "upst_tail_u_hi_R",
+      "profile": 306,
+      "weldment": "Stealth EV Chassis"
+    },
+    "upst_rsusp_u_R": {
+      "name": "Bulkhead Upright rsusp_u R",
+      "start": "upst_rsusp_u_lo_R",
+      "end": "upst_rsusp_u_hi_R",
+      "profile": 306,
+      "weldment": "Stealth EV Chassis"
+    },
+    "upst_fw_u_R": {
+      "name": "Bulkhead Upright fw_u R",
+      "start": "upst_fw_u_lo_R",
+      "end": "upst_fw_u_hi_R",
+      "profile": 306,
+      "weldment": "Stealth EV Chassis"
+    },
+    "upst_dash_u_R": {
+      "name": "Bulkhead Upright dash_u R",
+      "start": "upst_dash_u_lo_R",
+      "end": "upst_dash_u_hi_R",
+      "profile": 306,
+      "weldment": "Stealth EV Chassis"
+    },
+    "upst_fsusp_r_R": {
+      "name": "Bulkhead Upright fsusp_r R",
+      "start": "upst_fsusp_r_lo_R",
+      "end": "upst_fsusp_r_hi_R",
+      "profile": 306,
+      "weldment": "Stealth EV Chassis"
+    },
+    "upst_fsusp_f_R": {
+      "name": "Bulkhead Upright fsusp_f R",
+      "start": "upst_fsusp_f_lo_R",
+      "end": "upst_fsusp_f_hi_R",
+      "profile": 306,
+      "weldment": "Stealth EV Chassis"
+    },
+    "cp_v1_R": {
+      "name": "Cockpit Side V-Brace Rear R",
+      "start": "cp_v1_lo_R",
+      "end": "cp_v1_hi_R",
+      "profile": 306,
+      "weldment": "Stealth EV Chassis"
+    },
+    "cp_v2_R": {
+      "name": "Cockpit Side V-Brace Front R",
+      "start": "cp_v2_lo_R",
+      "end": "cp_v2_hi_R",
+      "profile": 306,
+      "weldment": "Stealth EV Chassis"
+    },
+    "fdiag_R": {
+      "name": "Front Susp Bay Diagonal R",
+      "start": "fdiag_lo_R",
+      "end": "fdiag_hi_R",
+      "profile": 306,
+      "weldment": "Stealth EV Chassis"
+    },
+    "rdiag_R": {
+      "name": "Rear Susp Bay Diagonal R",
+      "start": "rdiag_lo_R",
+      "end": "rdiag_hi_R",
+      "profile": 306,
+      "weldment": "Stealth EV Chassis"
+    },
+    "ftower_leg_r_L": {
+      "name": "Front Shock Tower Rear Leg L",
+      "start": "ftower_r_L",
+      "end": "ftower_peak_L",
+      "profile": 306,
+      "weldment": "Stealth EV Chassis"
+    },
+    "ftower_leg_f_L": {
+      "name": "Front Shock Tower Front Leg L",
+      "start": "ftower_f_L",
+      "end": "ftower_peak_L",
+      "profile": 306,
+      "weldment": "Stealth EV Chassis"
+    },
+    "fshock_stub_L": {
+      "name": "Front Shock Mount Stub L",
+      "start": "fshock_b_L",
+      "end": "fshock_fl_L",
+      "profile": 306,
+      "weldment": "Stealth EV Chassis"
+    },
+    "faarm_lo_stub_L": {
+      "name": "Front Lower A-Arm Stub L",
+      "start": "faarm_lo_b_L",
+      "end": "faarm_lo_fl_L",
+      "profile": 306,
+      "weldment": "Stealth EV Chassis"
+    },
+    "faarm_up_stub_L": {
+      "name": "Front Upper A-Arm Stub L",
+      "start": "faarm_up_b_L",
+      "end": "faarm_up_fl_L",
+      "profile": 306,
+      "weldment": "Stealth EV Chassis"
+    },
+    "rtower_leg_r_L": {
+      "name": "Rear Shock Tower Rear Leg L",
+      "start": "rtower_r_L",
+      "end": "rtower_peak_L",
+      "profile": 306,
+      "weldment": "Stealth EV Chassis"
+    },
+    "rtower_leg_f_L": {
+      "name": "Rear Shock Tower Front Leg L",
+      "start": "rtower_f_L",
+      "end": "rtower_peak_L",
+      "profile": 306,
+      "weldment": "Stealth EV Chassis"
+    },
+    "rshock_stub_L": {
+      "name": "Rear Shock Mount Stub L",
+      "start": "rshock_b_L",
+      "end": "rshock_fl_L",
+      "profile": 306,
+      "weldment": "Stealth EV Chassis"
+    },
+    "raarm_lo_stub_L": {
+      "name": "Rear Lower A-Arm Stub L",
+      "start": "raarm_lo_b_L",
+      "end": "raarm_lo_fl_L",
+      "profile": 306,
+      "weldment": "Stealth EV Chassis"
+    },
+    "raarm_up_stub_L": {
+      "name": "Rear Upper A-Arm Stub L",
+      "start": "raarm_up_b_L",
+      "end": "raarm_up_fl_L",
+      "profile": 306,
+      "weldment": "Stealth EV Chassis"
+    },
+    "ftower_leg_r_R": {
+      "name": "Front Shock Tower Rear Leg R",
+      "start": "ftower_r_R",
+      "end": "ftower_peak_R",
+      "profile": 306,
+      "weldment": "Stealth EV Chassis"
+    },
+    "ftower_leg_f_R": {
+      "name": "Front Shock Tower Front Leg R",
+      "start": "ftower_f_R",
+      "end": "ftower_peak_R",
+      "profile": 306,
+      "weldment": "Stealth EV Chassis"
+    },
+    "fshock_stub_R": {
+      "name": "Front Shock Mount Stub R",
+      "start": "fshock_b_R",
+      "end": "fshock_fl_R",
+      "profile": 306,
+      "weldment": "Stealth EV Chassis"
+    },
+    "faarm_lo_stub_R": {
+      "name": "Front Lower A-Arm Stub R",
+      "start": "faarm_lo_b_R",
+      "end": "faarm_lo_fl_R",
+      "profile": 306,
+      "weldment": "Stealth EV Chassis"
+    },
+    "faarm_up_stub_R": {
+      "name": "Front Upper A-Arm Stub R",
+      "start": "faarm_up_b_R",
+      "end": "faarm_up_fl_R",
+      "profile": 306,
+      "weldment": "Stealth EV Chassis"
+    },
+    "rtower_leg_r_R": {
+      "name": "Rear Shock Tower Rear Leg R",
+      "start": "rtower_r_R",
+      "end": "rtower_peak_R",
+      "profile": 306,
+      "weldment": "Stealth EV Chassis"
+    },
+    "rtower_leg_f_R": {
+      "name": "Rear Shock Tower Front Leg R",
+      "start": "rtower_f_R",
+      "end": "rtower_peak_R",
+      "profile": 306,
+      "weldment": "Stealth EV Chassis"
+    },
+    "rshock_stub_R": {
+      "name": "Rear Shock Mount Stub R",
+      "start": "rshock_b_R",
+      "end": "rshock_fl_R",
+      "profile": 306,
+      "weldment": "Stealth EV Chassis"
+    },
+    "raarm_lo_stub_R": {
+      "name": "Rear Lower A-Arm Stub R",
+      "start": "raarm_lo_b_R",
+      "end": "raarm_lo_fl_R",
+      "profile": 306,
+      "weldment": "Stealth EV Chassis"
+    },
+    "raarm_up_stub_R": {
+      "name": "Rear Upper A-Arm Stub R",
+      "start": "raarm_up_b_R",
+      "end": "raarm_up_fl_R",
+      "profile": 306,
+      "weldment": "Stealth EV Chassis"
+    },
+    "ftower_tie": {
+      "name": "Front Shock Tower Strut Brace",
+      "start": "ftower_tie_L",
+      "end": "ftower_tie_R",
+      "profile": 306,
+      "weldment": "Stealth EV Chassis"
+    },
+    "rtower_tie": {
+      "name": "Rear Shock Tower Strut Brace",
+      "start": "rtower_tie_L",
+      "end": "rtower_tie_R",
+      "profile": 306,
+      "weldment": "Stealth EV Chassis"
+    },
+    "fx_steer": {
+      "name": "Front Steering Rack Lower Crossmember",
+      "start": "fx_steer_L",
+      "end": "fx_steer_R",
+      "profile": 306,
+      "weldment": "Stealth EV Chassis"
+    },
+    "fx_seat_f": {
+      "name": "Seat Subframe Front Crossmember",
+      "start": "fx_seat_f_L",
+      "end": "fx_seat_f_R",
+      "profile": 306,
+      "weldment": "Stealth EV Chassis"
+    },
+    "fx_seat_m": {
+      "name": "Seat Subframe Mid Crossmember",
+      "start": "fx_seat_m_L",
+      "end": "fx_seat_m_R",
+      "profile": 306,
+      "weldment": "Stealth EV Chassis"
+    },
+    "fx_seat_r": {
+      "name": "Seat Subframe Rear Crossmember",
+      "start": "fx_seat_r_L",
+      "end": "fx_seat_r_R",
+      "profile": 306,
+      "weldment": "Stealth EV Chassis"
+    },
+    "fx_mot_f": {
+      "name": "EV Motor Bay Front Crossmember",
+      "start": "fx_mot_f_L",
+      "end": "fx_mot_f_R",
+      "profile": 306,
+      "weldment": "Stealth EV Chassis"
+    },
+    "fx_mot_r": {
+      "name": "EV Motor Bay Rear Crossmember",
+      "start": "fx_mot_r_L",
+      "end": "fx_mot_r_R",
+      "profile": 306,
+      "weldment": "Stealth EV Chassis"
+    },
+    "qseat_rail_r_L": {
+      "name": "Quick-Swap Seat Rail Rear L",
+      "start": "qseat_r_a_L",
+      "end": "qseat_r_b_L",
+      "profile": 306,
+      "weldment": "Stealth EV Chassis"
+    },
+    "qseat_rail_f_L": {
+      "name": "Quick-Swap Seat Rail Front L",
+      "start": "qseat_f_a_L",
+      "end": "qseat_f_b_L",
+      "profile": 306,
+      "weldment": "Stealth EV Chassis"
+    },
+    "qseat_stub_r_L": {
+      "name": "Quick-Swap Seat Stub RL",
+      "start": "qseat_st_b_r_L",
+      "end": "qseat_fl_r_L",
+      "profile": 306,
+      "weldment": "Stealth EV Chassis"
+    },
+    "qseat_stub_f_L": {
+      "name": "Quick-Swap Seat Stub FL",
+      "start": "qseat_st_b_f_L",
+      "end": "qseat_fl_f_L",
+      "profile": 306,
+      "weldment": "Stealth EV Chassis"
+    },
+    "qseat_rail_r_R": {
+      "name": "Quick-Swap Seat Rail Rear R",
+      "start": "qseat_r_a_R",
+      "end": "qseat_r_b_R",
+      "profile": 306,
+      "weldment": "Stealth EV Chassis"
+    },
+    "qseat_rail_f_R": {
+      "name": "Quick-Swap Seat Rail Front R",
+      "start": "qseat_f_a_R",
+      "end": "qseat_f_b_R",
+      "profile": 306,
+      "weldment": "Stealth EV Chassis"
+    },
+    "qseat_stub_r_R": {
+      "name": "Quick-Swap Seat Stub RR",
+      "start": "qseat_st_b_r_R",
+      "end": "qseat_fl_r_R",
+      "profile": 306,
+      "weldment": "Stealth EV Chassis"
+    },
+    "qseat_stub_f_R": {
+      "name": "Quick-Swap Seat Stub FR",
+      "start": "qseat_st_b_f_R",
+      "end": "qseat_fl_f_R",
+      "profile": 306,
+      "weldment": "Stealth EV Chassis"
+    },
+    "evmot_rail_L": {
+      "name": "EV Motor Sub-Rail L",
+      "start": "evmot_r_L",
+      "end": "evmot_f_L",
+      "profile": 306,
+      "weldment": "Stealth EV Chassis"
+    },
+    "evmot_stub_r_L": {
+      "name": "EV Motor Mount Stub RL",
+      "start": "evmot_st_b_r_L",
+      "end": "evmot_fl_r_L",
+      "profile": 306,
+      "weldment": "Stealth EV Chassis"
+    },
+    "evmot_stub_f_L": {
+      "name": "EV Motor Mount Stub FL",
+      "start": "evmot_st_b_f_L",
+      "end": "evmot_fl_f_L",
+      "profile": 306,
+      "weldment": "Stealth EV Chassis"
+    },
+    "evmot_rail_R": {
+      "name": "EV Motor Sub-Rail R",
+      "start": "evmot_r_R",
+      "end": "evmot_f_R",
+      "profile": 306,
+      "weldment": "Stealth EV Chassis"
+    },
+    "evmot_stub_r_R": {
+      "name": "EV Motor Mount Stub RR",
+      "start": "evmot_st_b_r_R",
+      "end": "evmot_fl_r_R",
+      "profile": 306,
+      "weldment": "Stealth EV Chassis"
+    },
+    "evmot_stub_f_R": {
+      "name": "EV Motor Mount Stub FR",
+      "start": "evmot_st_b_f_R",
+      "end": "evmot_fl_f_R",
+      "profile": 306,
+      "weldment": "Stealth EV Chassis"
+    },
+    "cowl_cross": {
+      "name": "Stealth Dash Cowl Crossbar",
+      "start": "cowl_x_L",
+      "end": "cowl_x_R",
+      "profile": 278,
+      "weldment": "Stealth EV Chassis"
+    },
+    "steer_cowl_stub": {
+      "name": "Steering Column / DBW Stub",
+      "start": "steer_cowl_b",
+      "end": "steer_cowl_fl",
+      "profile": 306,
+      "weldment": "Stealth EV Chassis"
+    },
+    "ev_rack_stub_L": {
+      "name": "Steering Rack Stub L",
+      "start": "ev_rack_b_L",
+      "end": "ev_rack_fl_L",
+      "profile": 306,
+      "weldment": "Stealth EV Chassis"
+    },
+    "ev_rack_stub_R": {
+      "name": "Steering Rack Stub R",
+      "start": "ev_rack_b_R",
+      "end": "ev_rack_fl_R",
+      "profile": 306,
+      "weldment": "Stealth EV Chassis"
+    },
+    "spod_lo_r_L": {
+      "name": "Stealth Sidepod Lower Rear L",
+      "start": "spod_lo_ri_L",
+      "end": "spod_lo_ro_L",
+      "profile": 278,
+      "weldment": "Stealth EV Chassis"
+    },
+    "spod_lo_o_L": {
+      "name": "Stealth Sidepod Lower Skirt L",
+      "start": "spod_lo_ro_L",
+      "end": "spod_lo_fo_L",
+      "profile": 278,
+      "weldment": "Stealth EV Chassis"
+    },
+    "spod_lo_f_L": {
+      "name": "Stealth Sidepod Lower Front L",
+      "start": "spod_lo_fo_L",
+      "end": "spod_lo_fi_L",
+      "profile": 278,
+      "weldment": "Stealth EV Chassis"
+    },
+    "spod_up_r_L": {
+      "name": "Stealth Sidepod Upper Rear L",
+      "start": "spod_up_ri_L",
+      "end": "spod_up_ro_L",
+      "profile": 278,
+      "weldment": "Stealth EV Chassis"
+    },
+    "spod_up_o_L": {
+      "name": "Stealth Sidepod Upper Chine L",
+      "start": "spod_up_ro_L",
+      "end": "spod_up_fo_L",
+      "profile": 278,
+      "weldment": "Stealth EV Chassis"
+    },
+    "spod_up_f_L": {
+      "name": "Stealth Sidepod Upper Front L",
+      "start": "spod_up_fo_L",
+      "end": "spod_up_fi_L",
+      "profile": 278,
+      "weldment": "Stealth EV Chassis"
+    },
+    "spod_post_r_L": {
+      "name": "Sidepod Outer Post Rear L",
+      "start": "spod_vr_lo_L",
+      "end": "spod_vr_hi_L",
+      "profile": 278,
+      "weldment": "Stealth EV Chassis"
+    },
+    "spod_post_f_L": {
+      "name": "Sidepod Outer Post Front L",
+      "start": "spod_vf_lo_L",
+      "end": "spod_vf_hi_L",
+      "profile": 278,
+      "weldment": "Stealth EV Chassis"
+    },
+    "spod_tie_L": {
+      "name": "EV Battery Tray Floor Support L",
+      "start": "spod_tie_i_L",
+      "end": "spod_tie_o_L",
+      "profile": 306,
+      "weldment": "Stealth EV Chassis"
+    },
+    "spod_lo_r_R": {
+      "name": "Stealth Sidepod Lower Rear R",
+      "start": "spod_lo_ri_R",
+      "end": "spod_lo_ro_R",
+      "profile": 278,
+      "weldment": "Stealth EV Chassis"
+    },
+    "spod_lo_o_R": {
+      "name": "Stealth Sidepod Lower Skirt R",
+      "start": "spod_lo_ro_R",
+      "end": "spod_lo_fo_R",
+      "profile": 278,
+      "weldment": "Stealth EV Chassis"
+    },
+    "spod_lo_f_R": {
+      "name": "Stealth Sidepod Lower Front R",
+      "start": "spod_lo_fo_R",
+      "end": "spod_lo_fi_R",
+      "profile": 278,
+      "weldment": "Stealth EV Chassis"
+    },
+    "spod_up_r_R": {
+      "name": "Stealth Sidepod Upper Rear R",
+      "start": "spod_up_ri_R",
+      "end": "spod_up_ro_R",
+      "profile": 278,
+      "weldment": "Stealth EV Chassis"
+    },
+    "spod_up_o_R": {
+      "name": "Stealth Sidepod Upper Chine R",
+      "start": "spod_up_ro_R",
+      "end": "spod_up_fo_R",
+      "profile": 278,
+      "weldment": "Stealth EV Chassis"
+    },
+    "spod_up_f_R": {
+      "name": "Stealth Sidepod Upper Front R",
+      "start": "spod_up_fo_R",
+      "end": "spod_up_fi_R",
+      "profile": 278,
+      "weldment": "Stealth EV Chassis"
+    },
+    "spod_post_r_R": {
+      "name": "Sidepod Outer Post Rear R",
+      "start": "spod_vr_lo_R",
+      "end": "spod_vr_hi_R",
+      "profile": 278,
+      "weldment": "Stealth EV Chassis"
+    },
+    "spod_post_f_R": {
+      "name": "Sidepod Outer Post Front R",
+      "start": "spod_vf_lo_R",
+      "end": "spod_vf_hi_R",
+      "profile": 278,
+      "weldment": "Stealth EV Chassis"
+    },
+    "spod_tie_R": {
+      "name": "EV Battery Tray Floor Support R",
+      "start": "spod_tie_i_R",
+      "end": "spod_tie_o_R",
+      "profile": 306,
+      "weldment": "Stealth EV Chassis"
+    },
+    "can_f_stub_L": {
+      "name": "Canopy Front Mount Stub L",
+      "start": "can_f_stub_b_L",
+      "end": "can_f_fl_L",
+      "profile": 278,
+      "weldment": "Stealth EV Chassis"
+    },
+    "can_r_stub_L": {
+      "name": "Canopy Rear Hinge Stub L",
+      "start": "can_r_stub_b_L",
+      "end": "can_r_fl_L",
+      "profile": 278,
+      "weldment": "Stealth EV Chassis"
+    },
+    "can_f_stub_R": {
+      "name": "Canopy Front Mount Stub R",
+      "start": "can_f_stub_b_R",
+      "end": "can_f_fl_R",
+      "profile": 278,
+      "weldment": "Stealth EV Chassis"
+    },
+    "can_r_stub_R": {
+      "name": "Canopy Rear Hinge Stub R",
+      "start": "can_r_stub_b_R",
+      "end": "can_r_fl_R",
+      "profile": 278,
+      "weldment": "Stealth EV Chassis"
+    },
+    "canopy_arch_L_s0": {
+      "name": "Fighter Canopy Spine L seg 1",
+      "start": "can_f_fl_L",
+      "end": "canopy_arch_L_j1",
+      "profile": 278,
+      "weldment": "Full Fighter-Jet Canopy"
+    },
+    "canopy_arch_L_s1": {
+      "name": "Fighter Canopy Spine L seg 2",
+      "start": "canopy_arch_L_j1",
+      "end": "canopy_arch_L_j2",
+      "profile": 278,
+      "weldment": "Full Fighter-Jet Canopy"
+    },
+    "canopy_arch_L_s2": {
+      "name": "Fighter Canopy Spine L seg 3",
+      "start": "canopy_arch_L_j2",
+      "end": "can_r_fl_L",
+      "profile": 278,
+      "weldment": "Full Fighter-Jet Canopy"
+    },
+    "canopy_arch_R_s0": {
+      "name": "Fighter Canopy Spine R seg 1",
+      "start": "can_f_fl_R",
+      "end": "canopy_arch_R_j1",
+      "profile": 278,
+      "weldment": "Full Fighter-Jet Canopy"
+    },
+    "canopy_arch_R_s1": {
+      "name": "Fighter Canopy Spine R seg 2",
+      "start": "canopy_arch_R_j1",
+      "end": "canopy_arch_R_j2",
+      "profile": 278,
+      "weldment": "Full Fighter-Jet Canopy"
+    },
+    "canopy_arch_R_s2": {
+      "name": "Fighter Canopy Spine R seg 3",
+      "start": "canopy_arch_R_j2",
+      "end": "can_r_fl_R",
+      "profile": 278,
+      "weldment": "Full Fighter-Jet Canopy"
+    },
+    "can_brow_x": {
+      "name": "Canopy Windshield Brow Bar",
+      "start": "can_brow_L",
+      "end": "can_brow_R",
+      "profile": 278,
+      "weldment": "Full Fighter-Jet Canopy"
+    },
+    "can_crown_x": {
+      "name": "Canopy Roll Crown Crossbar",
+      "start": "can_crown_L",
+      "end": "can_crown_R",
+      "profile": 278,
+      "weldment": "Full Fighter-Jet Canopy"
+    },
+    "can_fb1_x": {
+      "name": "Fastback Upper Spine Bar",
+      "start": "can_fb1_L",
+      "end": "can_fb1_R",
+      "profile": 278,
+      "weldment": "Full Fighter-Jet Canopy"
+    },
+    "can_fb2_x": {
+      "name": "Fastback Lower Spine Bar",
+      "start": "can_fb2_L",
+      "end": "can_fb2_R",
+      "profile": 278,
+      "weldment": "Full Fighter-Jet Canopy"
+    }
+  },
+  "covers": {
+    "stealth_pod_deck_L": {
+      "name": "Stealth Sidepod Top Deck L",
+      "tubeIds": [
+        "up_fw_dash_L",
+        "spod_up_r_L",
+        "spod_up_o_L",
+        "spod_up_f_L"
+      ],
+      "sheet": 3,
+      "side": "positive",
+      "jointMargin": 0.125
+    },
+    "stealth_pod_skirt_L": {
+      "name": "Stealth Sidepod Outer Skirt L",
+      "tubeIds": [
+        "spod_lo_o_L",
+        "spod_post_r_L",
+        "spod_up_o_L",
+        "spod_post_f_L"
+      ],
+      "sheet": 3,
+      "side": "positive",
+      "jointMargin": 0.125
+    },
+    "stealth_pod_deck_R": {
+      "name": "Stealth Sidepod Top Deck R",
+      "tubeIds": [
+        "up_fw_dash_R",
+        "spod_up_r_R",
+        "spod_up_o_R",
+        "spod_up_f_R"
+      ],
+      "sheet": 3,
+      "side": "positive",
+      "jointMargin": 0.125
+    },
+    "stealth_pod_skirt_R": {
+      "name": "Stealth Sidepod Outer Skirt R",
+      "tubeIds": [
+        "spod_lo_o_R",
+        "spod_post_r_R",
+        "spod_up_o_R",
+        "spod_post_f_R"
+      ],
+      "sheet": 3,
+      "side": "negative",
+      "jointMargin": 0.125
+    },
+    "stealth_nose_hood": {
+      "name": "Stealth Faceted Nose Hood",
+      "tubeIds": [
+        "up_fsusp_f_nose_L",
+        "nose_up_x",
+        "up_fsusp_f_nose_R",
+        "hood_rear_x"
+      ],
+      "sheet": 3,
+      "side": "positive",
+      "jointMargin": 0.125
+    },
+    "stealth_rear_deck": {
+      "name": "Stealth Kamm-Tail Rear Deck",
+      "tubeIds": [
+        "up_tail_fw_L",
+        "tail_up_x",
+        "up_tail_fw_R",
+        "rdeck_f_x"
+      ],
+      "sheet": 3,
+      "side": "center",
+      "jointMargin": 0.125
+    },
+    "stealth_belly_pan": {
+      "name": "Stealth Underbody Belly Skid Pan",
+      "tubeIds": [
+        "lo_tail_fw_L",
+        "lo_fw_dash_L",
+        "lo_dash_fsusp_r_L",
+        "lo_fsusp_r_fsusp_f_L",
+        "fskid_x",
+        "lo_fsusp_r_fsusp_f_R",
+        "lo_dash_fsusp_r_R",
+        "lo_fw_dash_R",
+        "lo_tail_fw_R",
+        "tail_lo_x"
+      ],
+      "sheet": 39,
+      "side": "negative",
+      "jointMargin": 0.125
+    },
+    "stealth_canopy_roof": {
+      "name": "Stealth Canopy Roof Panel",
+      "tubeIds": [
+        "canopy_arch_L_s1",
+        "can_brow_x",
+        "canopy_arch_R_s1",
+        "can_crown_x"
+      ],
+      "sheet": 3,
+      "side": "positive",
+      "jointMargin": 0.125
+    },
+    "stealth_fastback_panel": {
+      "name": "Stealth Fastback Rear Canopy Spine",
+      "tubeIds": [
+        "canopy_arch_L_s2",
+        "can_fb1_x",
+        "canopy_arch_R_s2",
+        "can_fb2_x"
+      ],
+      "sheet": 3,
+      "side": "positive",
+      "jointMargin": 0.125
+    }
+  }
+}

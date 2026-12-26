@@ -1,0 +1,263 @@
+{
+  "name": "SlothWorks 3-DOF Expanse Crash Couch (H=76in, Ingress=14deg)",
+  "ok": true,
+  "counts": {
+    "error": 0,
+    "warning": 0,
+    "info": 0
+  },
+  "bounds": {
+    "min": [
+      -34.487,
+      -24.048,
+      0
+    ],
+    "max": [
+      24.138,
+      24.048,
+      74.75
+    ],
+    "size": [
+      58.625,
+      48.096,
+      74.75
+    ]
+  },
+  "totalWeight": 185.504,
+  "totalStockLength": 1255.28,
+  "issues": [],
+  "weldments": [
+    {
+      "name": "Yaw Turntable Base",
+      "count": 1,
+      "weight": 73.674,
+      "size": [
+        48.096,
+        48.096,
+        10.5
+      ],
+      "kitCount": 28
+    },
+    {
+      "name": "Extended C-Arm Pitch Spine",
+      "count": 1,
+      "weight": 73.629,
+      "size": [
+        43.487,
+        21.003,
+        64.25
+      ],
+      "kitCount": 21
+    },
+    {
+      "name": "Roll Gimbal & Seat Carriage",
+      "count": 1,
+      "weight": 33.236,
+      "size": [
+        33.476,
+        33.315,
+        54.705
+      ],
+      "kitCount": 28
+    },
+    {
+      "name": "Removable FFB Wheel Bridge",
+      "count": 1,
+      "weight": 4.965,
+      "size": [
+        3.983,
+        30.625,
+        10.135
+      ],
+      "kitCount": 5
+    }
+  ],
+  "bolted": [
+    {
+      "sides": [
+        {
+          "weldment": "Yaw Turntable Base",
+          "flange": "Yaw Turntable Carrier Flange RL (Yaw Turntable Post RL)",
+          "partId": "flange:yaw_flange_r_L:yaw_post_r_L"
+        },
+        {
+          "weldment": "Extended C-Arm Pitch Spine",
+          "flange": "Yaw Turntable Carrier Flange RL (C-Arm Yaw Mating Stub RL)",
+          "partId": "flange:yaw_flange_r_L:carm_yaw_stub_r_L"
+        }
+      ],
+      "jointId": "yaw_flange_r_L",
+      "holes": 4,
+      "offset": 0
+    },
+    {
+      "sides": [
+        {
+          "weldment": "Yaw Turntable Base",
+          "flange": "Yaw Turntable Carrier Flange FL (Yaw Turntable Post FL)",
+          "partId": "flange:yaw_flange_f_L:yaw_post_f_L"
+        },
+        {
+          "weldment": "Extended C-Arm Pitch Spine",
+          "flange": "Yaw Turntable Carrier Flange FL (C-Arm Yaw Mating Stub FL)",
+          "partId": "flange:yaw_flange_f_L:carm_yaw_stub_f_L"
+        }
+      ],
+      "jointId": "yaw_flange_f_L",
+      "holes": 4,
+      "offset": 0
+    },
+    {
+      "sides": [
+        {
+          "weldment": "Yaw Turntable Base",
+          "flange": "Yaw Turntable Carrier Flange RR (Yaw Turntable Post RR)",
+          "partId": "flange:yaw_flange_r_R:yaw_post_r_R"
+        },
+        {
+          "weldment": "Extended C-Arm Pitch Spine",
+          "flange": "Yaw Turntable Carrier Flange RR (C-Arm Yaw Mating Stub RR)",
+          "partId": "flange:yaw_flange_r_R:carm_yaw_stub_r_R"
+        }
+      ],
+      "jointId": "yaw_flange_r_R",
+      "holes": 4,
+      "offset": 0
+    },
+    {
+      "sides": [
+        {
+          "weldment": "Yaw Turntable Base",
+          "flange": "Yaw Turntable Carrier Flange FR (Yaw Turntable Post FR)",
+          "partId": "flange:yaw_flange_f_R:yaw_post_f_R"
+        },
+        {
+          "weldment": "Extended C-Arm Pitch Spine",
+          "flange": "Yaw Turntable Carrier Flange FR (C-Arm Yaw Mating Stub FR)",
+          "partId": "flange:yaw_flange_f_R:carm_yaw_stub_f_R"
+        }
+      ],
+      "jointId": "yaw_flange_f_R",
+      "holes": 4,
+      "offset": 0
+    },
+    {
+      "sides": [
+        {
+          "weldment": "Extended C-Arm Pitch Spine",
+          "flange": "Axis 3 Lower Roll Bearing Flange (Lower Gimbal Bearing Stub (C-Arm))",
+          "partId": "flange:gimb_lo_flange:gimb_lo_carm_stub"
+        },
+        {
+          "weldment": "Roll Gimbal & Seat Carriage",
+          "flange": "Axis 3 Lower Roll Bearing Flange (Central Hollow Roll Gimbal Spine)",
+          "partId": "flange:gimb_lo_flange:gimbal_spine"
+        }
+      ],
+      "jointId": "gimb_lo_flange",
+      "holes": 4,
+      "offset": 0
+    },
+    {
+      "sides": [
+        {
+          "weldment": "Extended C-Arm Pitch Spine",
+          "flange": "Servo #3 Upper Roll Drive Flange (Hollow Wiring Bore) (Servo #3 Roll Drive Stub (C-Arm))",
+          "partId": "flange:servo3_roll_flange:gimb_hi_carm_stub"
+        },
+        {
+          "weldment": "Roll Gimbal & Seat Carriage",
+          "flange": "Servo #3 Upper Roll Drive Flange (Hollow Wiring Bore) (Central Hollow Roll Gimbal Spine)",
+          "partId": "flange:servo3_roll_flange:gimbal_spine"
+        }
+      ],
+      "jointId": "servo3_roll_flange",
+      "holes": 4,
+      "offset": 0
+    },
+    {
+      "sides": [
+        {
+          "weldment": "Roll Gimbal & Seat Carriage",
+          "flange": "FFB Wheel Bridge Mount Flange L (FFB Wheel Mount Stub L)",
+          "partId": "flange:whl_flange_L:whl_stub_L"
+        },
+        {
+          "weldment": "Removable FFB Wheel Bridge",
+          "flange": "FFB Wheel Bridge Mount Flange L (Removable FFB Wheel Bridge seg 1)",
+          "partId": "flange:whl_flange_L:ffb_bridge_s0"
+        }
+      ],
+      "jointId": "whl_flange_L",
+      "holes": 4,
+      "offset": 0
+    },
+    {
+      "sides": [
+        {
+          "weldment": "Roll Gimbal & Seat Carriage",
+          "flange": "FFB Wheel Bridge Mount Flange R (FFB Wheel Mount Stub R)",
+          "partId": "flange:whl_flange_R:whl_stub_R"
+        },
+        {
+          "weldment": "Removable FFB Wheel Bridge",
+          "flange": "FFB Wheel Bridge Mount Flange R (Removable FFB Wheel Bridge seg 3)",
+          "partId": "flange:whl_flange_R:ffb_bridge_s2"
+        }
+      ],
+      "jointId": "whl_flange_R",
+      "holes": 4,
+      "offset": 0
+    }
+  ],
+  "covers": [
+    {
+      "name": "Ingress Step Tread Plate L",
+      "area": 98.337,
+      "size": [
+        8.76,
+        11.26
+      ],
+      "weight": 3.351,
+      "materialCode": "ST-A36-HRPO",
+      "thickness": 0.12
+    },
+    {
+      "name": "Ingress Step Tread Plate R",
+      "area": 98.337,
+      "size": [
+        8.76,
+        11.26
+      ],
+      "weight": 3.351,
+      "materialCode": "ST-A36-HRPO",
+      "thickness": 0.12
+    },
+    {
+      "name": "C-Arm Mid Faceted Stealth Shroud",
+      "area": 130.135,
+      "size": [
+        8.814,
+        14.85
+      ],
+      "weight": 2.772,
+      "materialCode": "ST-A36-HRPO",
+      "thickness": 0.075
+    },
+    {
+      "name": "C-Arm Upper Faceted Stealth Shroud",
+      "area": 146.487,
+      "size": [
+        9.915,
+        14.85
+      ],
+      "weight": 3.12,
+      "materialCode": "ST-A36-HRPO",
+      "thickness": 0.075
+    }
+  ],
+  "partCount": 97,
+  "flangeCount": 43,
+  "coverCount": 4,
+  "bomCount": 76
+}

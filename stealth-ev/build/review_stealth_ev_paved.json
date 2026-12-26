@@ -1,0 +1,293 @@
+{
+  "name": "SlothWorks Stealth EV \u2014 Paved Variant (WB 78x56 in)",
+  "ok": true,
+  "counts": {
+    "error": 0,
+    "warning": 0,
+    "info": 4
+  },
+  "bounds": {
+    "min": [
+      -13.625,
+      -21.185,
+      -1.25
+    ],
+    "max": [
+      93.625,
+      21.185,
+      36.979
+    ],
+    "size": [
+      107.25,
+      42.37,
+      38.229
+    ]
+  },
+  "totalWeight": 221.899,
+  "totalStockLength": 1606.966,
+  "issues": [
+    {
+      "severity": "info",
+      "code": "butt.through",
+      "message": "Sharp corner (128.0 deg turn): butt joint with \"Front Shock Tower Front Leg L\" running through.",
+      "tubeIds": [
+        "ftower_leg_r_L",
+        "ftower_leg_f_L"
+      ],
+      "jointIds": [
+        "ftower_peak_L"
+      ],
+      "data": {
+        "turn": 127.99,
+        "throughTubeId": "ftower_leg_f_L"
+      }
+    },
+    {
+      "severity": "info",
+      "code": "butt.through",
+      "message": "Sharp corner (101.1 deg turn): butt joint with \"Rear Shock Tower Front Leg L\" running through.",
+      "tubeIds": [
+        "rtower_leg_r_L",
+        "rtower_leg_f_L"
+      ],
+      "jointIds": [
+        "rtower_peak_L"
+      ],
+      "data": {
+        "turn": 101.068,
+        "throughTubeId": "rtower_leg_f_L"
+      }
+    },
+    {
+      "severity": "info",
+      "code": "butt.through",
+      "message": "Sharp corner (128.0 deg turn): butt joint with \"Front Shock Tower Front Leg R\" running through.",
+      "tubeIds": [
+        "ftower_leg_r_R",
+        "ftower_leg_f_R"
+      ],
+      "jointIds": [
+        "ftower_peak_R"
+      ],
+      "data": {
+        "turn": 127.99,
+        "throughTubeId": "ftower_leg_f_R"
+      }
+    },
+    {
+      "severity": "info",
+      "code": "butt.through",
+      "message": "Sharp corner (101.1 deg turn): butt joint with \"Rear Shock Tower Front Leg R\" running through.",
+      "tubeIds": [
+        "rtower_leg_r_R",
+        "rtower_leg_f_R"
+      ],
+      "jointIds": [
+        "rtower_peak_R"
+      ],
+      "data": {
+        "turn": 101.068,
+        "throughTubeId": "rtower_leg_f_R"
+      }
+    }
+  ],
+  "weldments": [
+    {
+      "name": "Stealth EV Chassis",
+      "count": 1,
+      "weight": 191.936,
+      "size": [
+        107.25,
+        42.37,
+        20.087
+      ],
+      "kitCount": 83
+    },
+    {
+      "name": "Full Fighter-Jet Canopy",
+      "count": 1,
+      "weight": 29.963,
+      "size": [
+        67.318,
+        26.625,
+        21.979
+      ],
+      "kitCount": 9
+    }
+  ],
+  "bolted": [
+    {
+      "sides": [
+        {
+          "weldment": "Stealth EV Chassis",
+          "flange": "Canopy Front Cowl Flange L (Canopy Front Mount Stub L)",
+          "partId": "flange:can_f_fl_L:can_f_stub_L"
+        },
+        {
+          "weldment": "Full Fighter-Jet Canopy",
+          "flange": "Canopy Front Cowl Flange L (Fighter Canopy Spine L seg 1)",
+          "partId": "flange:can_f_fl_L:canopy_arch_L_s0"
+        }
+      ],
+      "jointId": "can_f_fl_L",
+      "holes": 4,
+      "offset": 0
+    },
+    {
+      "sides": [
+        {
+          "weldment": "Stealth EV Chassis",
+          "flange": "Canopy Rear Hinge Flange L (Canopy Rear Hinge Stub L)",
+          "partId": "flange:can_r_fl_L:can_r_stub_L"
+        },
+        {
+          "weldment": "Full Fighter-Jet Canopy",
+          "flange": "Canopy Rear Hinge Flange L (Fighter Canopy Spine L seg 3)",
+          "partId": "flange:can_r_fl_L:canopy_arch_L_s2"
+        }
+      ],
+      "jointId": "can_r_fl_L",
+      "holes": 4,
+      "offset": 0
+    },
+    {
+      "sides": [
+        {
+          "weldment": "Stealth EV Chassis",
+          "flange": "Canopy Front Cowl Flange R (Canopy Front Mount Stub R)",
+          "partId": "flange:can_f_fl_R:can_f_stub_R"
+        },
+        {
+          "weldment": "Full Fighter-Jet Canopy",
+          "flange": "Canopy Front Cowl Flange R (Fighter Canopy Spine R seg 1)",
+          "partId": "flange:can_f_fl_R:canopy_arch_R_s0"
+        }
+      ],
+      "jointId": "can_f_fl_R",
+      "holes": 4,
+      "offset": 0
+    },
+    {
+      "sides": [
+        {
+          "weldment": "Stealth EV Chassis",
+          "flange": "Canopy Rear Hinge Flange R (Canopy Rear Hinge Stub R)",
+          "partId": "flange:can_r_fl_R:can_r_stub_R"
+        },
+        {
+          "weldment": "Full Fighter-Jet Canopy",
+          "flange": "Canopy Rear Hinge Flange R (Fighter Canopy Spine R seg 3)",
+          "partId": "flange:can_r_fl_R:canopy_arch_R_s2"
+        }
+      ],
+      "jointId": "can_r_fl_R",
+      "holes": 4,
+      "offset": 0
+    }
+  ],
+  "covers": [
+    {
+      "name": "Stealth Sidepod Top Deck L",
+      "area": 318.134,
+      "size": [
+        10.004,
+        35.833
+      ],
+      "weight": 5.421,
+      "materialCode": "ST-A36-HRPO",
+      "thickness": 0.06
+    },
+    {
+      "name": "Stealth Sidepod Outer Skirt L",
+      "area": 161.814,
+      "size": [
+        8.255,
+        19.68
+      ],
+      "weight": 2.757,
+      "materialCode": "ST-A36-HRPO",
+      "thickness": 0.06
+    },
+    {
+      "name": "Stealth Sidepod Top Deck R",
+      "area": 318.134,
+      "size": [
+        10.004,
+        35.833
+      ],
+      "weight": 5.421,
+      "materialCode": "ST-A36-HRPO",
+      "thickness": 0.06
+    },
+    {
+      "name": "Stealth Sidepod Outer Skirt R",
+      "area": 161.814,
+      "size": [
+        8.255,
+        19.68
+      ],
+      "weight": 2.757,
+      "materialCode": "ST-A36-HRPO",
+      "thickness": 0.06
+    },
+    {
+      "name": "Stealth Faceted Nose Hood",
+      "area": 107.531,
+      "size": [
+        8.777,
+        15.323
+      ],
+      "weight": 1.832,
+      "materialCode": "ST-A36-HRPO",
+      "thickness": 0.06
+    },
+    {
+      "name": "Stealth Kamm-Tail Rear Deck",
+      "area": 372.405,
+      "size": [
+        19.013,
+        20.385
+      ],
+      "weight": 6.346,
+      "materialCode": "ST-A36-HRPO",
+      "thickness": 0.06
+    },
+    {
+      "name": "Stealth Underbody Belly Skid Pan",
+      "area": 1954.113,
+      "size": [
+        21.85,
+        95.05
+      ],
+      "weight": 41.623,
+      "materialCode": "ST-A36-HRPO",
+      "thickness": 0.075
+    },
+    {
+      "name": "Stealth Canopy Roof Panel",
+      "area": 145.373,
+      "size": [
+        10.225,
+        14.28
+      ],
+      "weight": 2.477,
+      "materialCode": "ST-A36-HRPO",
+      "thickness": 0.06
+    },
+    {
+      "name": "Stealth Fastback Rear Canopy Spine",
+      "area": 284.443,
+      "size": [
+        16.436,
+        18.812
+      ],
+      "weight": 4.847,
+      "materialCode": "ST-A36-HRPO",
+      "thickness": 0.06
+    }
+  ],
+  "partCount": 121,
+  "flangeCount": 31,
+  "coverCount": 9,
+  "bomCount": 90
+}

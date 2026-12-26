@@ -9,8 +9,9 @@ import sys
 import urllib.request
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from generate_frame import FrameConfig, MATERIAL_PRESETS, build_frame
-from oshcut_mcp import call_tool
+from shared.oshcut_mcp import call_tool
 
 API_BASE = "https://app.oshcut.com"
 

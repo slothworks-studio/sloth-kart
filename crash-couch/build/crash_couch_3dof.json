@@ -1,0 +1,2538 @@
+{
+  "name": "SlothWorks 3-DOF Expanse Crash Couch (H=76in, Ingress=14deg)",
+  "joints": {
+    "base_oct_0": {
+      "position": [
+        22.173,
+        9.184,
+        3.0
+      ]
+    },
+    "base_oct_1": {
+      "position": [
+        9.184,
+        22.173,
+        3.0
+      ]
+    },
+    "base_oct_2": {
+      "position": [
+        -9.184,
+        22.173,
+        3.0
+      ]
+    },
+    "base_oct_3": {
+      "position": [
+        -22.173,
+        9.184,
+        3.0
+      ]
+    },
+    "base_oct_4": {
+      "position": [
+        -22.173,
+        -9.184,
+        3.0
+      ]
+    },
+    "base_oct_5": {
+      "position": [
+        -9.184,
+        -22.173,
+        3.0
+      ]
+    },
+    "base_oct_6": {
+      "position": [
+        9.184,
+        -22.173,
+        3.0
+      ]
+    },
+    "base_oct_7": {
+      "position": [
+        22.173,
+        -9.184,
+        3.0
+      ]
+    },
+    "foot_top_0": {
+      "cope": {
+        "hostTubeId": "base_ring_0",
+        "point": [
+          15.679,
+          15.679,
+          3.0
+        ]
+      },
+      "tabs": true
+    },
+    "foot_bot_0": {
+      "position": [
+        15.679,
+        15.679,
+        0.0
+      ],
+      "flange": {
+        "name": "Floor Anchor Foot 1",
+        "sheet": 6,
+        "bolt": "3/8"
+      },
+      "tabs": true
+    },
+    "foot_top_1": {
+      "cope": {
+        "hostTubeId": "base_ring_1",
+        "point": [
+          0.0,
+          22.173,
+          3.0
+        ]
+      },
+      "tabs": true
+    },
+    "foot_bot_1": {
+      "position": [
+        0.0,
+        22.173,
+        0.0
+      ],
+      "flange": {
+        "name": "Floor Anchor Foot 2",
+        "sheet": 6,
+        "bolt": "3/8"
+      },
+      "tabs": true
+    },
+    "foot_top_2": {
+      "cope": {
+        "hostTubeId": "base_ring_2",
+        "point": [
+          -15.679,
+          15.679,
+          3.0
+        ]
+      },
+      "tabs": true
+    },
+    "foot_bot_2": {
+      "position": [
+        -15.679,
+        15.679,
+        0.0
+      ],
+      "flange": {
+        "name": "Floor Anchor Foot 3",
+        "sheet": 6,
+        "bolt": "3/8"
+      },
+      "tabs": true
+    },
+    "foot_top_3": {
+      "cope": {
+        "hostTubeId": "base_ring_3",
+        "point": [
+          -22.173,
+          0.0,
+          3.0
+        ]
+      },
+      "tabs": true
+    },
+    "foot_bot_3": {
+      "position": [
+        -22.173,
+        0.0,
+        0.0
+      ],
+      "flange": {
+        "name": "Floor Anchor Foot 4",
+        "sheet": 6,
+        "bolt": "3/8"
+      },
+      "tabs": true
+    },
+    "foot_top_4": {
+      "cope": {
+        "hostTubeId": "base_ring_4",
+        "point": [
+          -15.679,
+          -15.679,
+          3.0
+        ]
+      },
+      "tabs": true
+    },
+    "foot_bot_4": {
+      "position": [
+        -15.679,
+        -15.679,
+        0.0
+      ],
+      "flange": {
+        "name": "Floor Anchor Foot 5",
+        "sheet": 6,
+        "bolt": "3/8"
+      },
+      "tabs": true
+    },
+    "foot_top_5": {
+      "cope": {
+        "hostTubeId": "base_ring_5",
+        "point": [
+          -0.0,
+          -22.173,
+          3.0
+        ]
+      },
+      "tabs": true
+    },
+    "foot_bot_5": {
+      "position": [
+        -0.0,
+        -22.173,
+        0.0
+      ],
+      "flange": {
+        "name": "Floor Anchor Foot 6",
+        "sheet": 6,
+        "bolt": "3/8"
+      },
+      "tabs": true
+    },
+    "foot_top_6": {
+      "cope": {
+        "hostTubeId": "base_ring_6",
+        "point": [
+          15.679,
+          -15.679,
+          3.0
+        ]
+      },
+      "tabs": true
+    },
+    "foot_bot_6": {
+      "position": [
+        15.679,
+        -15.679,
+        0.0
+      ],
+      "flange": {
+        "name": "Floor Anchor Foot 7",
+        "sheet": 6,
+        "bolt": "3/8"
+      },
+      "tabs": true
+    },
+    "foot_top_7": {
+      "cope": {
+        "hostTubeId": "base_ring_7",
+        "point": [
+          22.173,
+          -0.0,
+          3.0
+        ]
+      },
+      "tabs": true
+    },
+    "foot_bot_7": {
+      "position": [
+        22.173,
+        -0.0,
+        0.0
+      ],
+      "flange": {
+        "name": "Floor Anchor Foot 8",
+        "sheet": 6,
+        "bolt": "3/8"
+      },
+      "tabs": true
+    },
+    "base_beam_f_L": {
+      "cope": {
+        "hostTubeId": "base_ring_7",
+        "point": [
+          22.173,
+          7.5,
+          3.0
+        ]
+      },
+      "tabs": true
+    },
+    "base_beam_r_L": {
+      "cope": {
+        "hostTubeId": "base_ring_3",
+        "point": [
+          -22.173,
+          7.5,
+          3.0
+        ]
+      },
+      "tabs": true
+    },
+    "base_beam_f_R": {
+      "cope": {
+        "hostTubeId": "base_ring_7",
+        "point": [
+          22.173,
+          -7.5,
+          3.0
+        ]
+      },
+      "tabs": true
+    },
+    "base_beam_r_R": {
+      "cope": {
+        "hostTubeId": "base_ring_3",
+        "point": [
+          -22.173,
+          -7.5,
+          3.0
+        ]
+      },
+      "tabs": true
+    },
+    "yaw_x_L": {
+      "cope": {
+        "hostTubeId": "base_beam_L",
+        "point": [
+          0.0,
+          7.5,
+          3.0
+        ]
+      },
+      "tabs": true
+    },
+    "yaw_x_R": {
+      "cope": {
+        "hostTubeId": "base_beam_R",
+        "point": [
+          0.0,
+          -7.5,
+          3.0
+        ]
+      },
+      "tabs": true
+    },
+    "servo1_base": {
+      "cope": {
+        "hostTubeId": "yaw_cross",
+        "point": [
+          0.0,
+          0.0,
+          3.0
+        ]
+      },
+      "tabs": true
+    },
+    "servo1_flange": {
+      "position": [
+        0.0,
+        0.0,
+        8.5
+      ],
+      "flange": {
+        "name": "Servo #1 Yaw Slewing Drive Flange (Hollow Wiring Bore)",
+        "sheet": 6,
+        "bolt": "1/2"
+      },
+      "tabs": true
+    },
+    "base_out_in_L": {
+      "cope": {
+        "hostTubeId": "base_beam_L",
+        "point": [
+          -3.5,
+          7.5,
+          3.0
+        ]
+      },
+      "tabs": true
+    },
+    "base_out_ex_L": {
+      "cope": {
+        "hostTubeId": "base_ring_1",
+        "point": [
+          -3.5,
+          22.173,
+          3.0
+        ]
+      },
+      "tabs": true
+    },
+    "base_out_in_R": {
+      "cope": {
+        "hostTubeId": "base_beam_R",
+        "point": [
+          -3.5,
+          -7.5,
+          3.0
+        ]
+      },
+      "tabs": true
+    },
+    "base_out_ex_R": {
+      "cope": {
+        "hostTubeId": "base_ring_5",
+        "point": [
+          -3.5,
+          -22.173,
+          3.0
+        ]
+      },
+      "tabs": true
+    },
+    "yaw_post_b_r_L": {
+      "cope": {
+        "hostTubeId": "base_beam_L",
+        "point": [
+          -8.0,
+          7.5,
+          3.0
+        ]
+      },
+      "tabs": true
+    },
+    "yaw_flange_r_L": {
+      "position": [
+        -8.0,
+        7.5,
+        10.5
+      ],
+      "flange": {
+        "name": "Yaw Turntable Carrier Flange RL",
+        "sheet": 6,
+        "bolt": "3/8",
+        "plane": "yaw_post_r_L"
+      },
+      "tabs": true
+    },
+    "yaw_post_b_f_L": {
+      "cope": {
+        "hostTubeId": "base_beam_L",
+        "point": [
+          3.0,
+          7.5,
+          3.0
+        ]
+      },
+      "tabs": true
+    },
+    "yaw_flange_f_L": {
+      "position": [
+        3.0,
+        7.5,
+        10.5
+      ],
+      "flange": {
+        "name": "Yaw Turntable Carrier Flange FL",
+        "sheet": 6,
+        "bolt": "3/8",
+        "plane": "yaw_post_f_L"
+      },
+      "tabs": true
+    },
+    "yaw_post_b_r_R": {
+      "cope": {
+        "hostTubeId": "base_beam_R",
+        "point": [
+          -8.0,
+          -7.5,
+          3.0
+        ]
+      },
+      "tabs": true
+    },
+    "yaw_flange_r_R": {
+      "position": [
+        -8.0,
+        -7.5,
+        10.5
+      ],
+      "flange": {
+        "name": "Yaw Turntable Carrier Flange RR",
+        "sheet": 6,
+        "bolt": "3/8",
+        "plane": "yaw_post_r_R"
+      },
+      "tabs": true
+    },
+    "yaw_post_b_f_R": {
+      "cope": {
+        "hostTubeId": "base_beam_R",
+        "point": [
+          3.0,
+          -7.5,
+          3.0
+        ]
+      },
+      "tabs": true
+    },
+    "yaw_flange_f_R": {
+      "position": [
+        3.0,
+        -7.5,
+        10.5
+      ],
+      "flange": {
+        "name": "Yaw Turntable Carrier Flange FR",
+        "sheet": 6,
+        "bolt": "3/8",
+        "plane": "yaw_post_f_R"
+      },
+      "tabs": true
+    },
+    "step_ri_L": {
+      "position": [
+        9.5,
+        10.5,
+        6.5
+      ]
+    },
+    "step_ro_L": {
+      "position": [
+        9.5,
+        19.5,
+        6.5
+      ]
+    },
+    "step_fo_L": {
+      "position": [
+        21.0,
+        19.5,
+        6.5
+      ]
+    },
+    "step_fi_L": {
+      "position": [
+        21.0,
+        10.5,
+        6.5
+      ]
+    },
+    "step_leg1_t_L": {
+      "cope": {
+        "hostTubeId": "step_in_L",
+        "point": [
+          12.0,
+          10.5,
+          6.5
+        ]
+      },
+      "tabs": true
+    },
+    "step_leg1_b_L": {
+      "cope": {
+        "hostTubeId": "base_beam_L",
+        "point": [
+          12.0,
+          7.5,
+          3.0
+        ]
+      },
+      "tabs": true
+    },
+    "step_leg2_t_L": {
+      "cope": {
+        "hostTubeId": "step_in_L",
+        "point": [
+          19.0,
+          10.5,
+          6.5
+        ]
+      },
+      "tabs": true
+    },
+    "step_leg2_b_L": {
+      "cope": {
+        "hostTubeId": "base_beam_L",
+        "point": [
+          19.0,
+          7.5,
+          3.0
+        ]
+      },
+      "tabs": true
+    },
+    "step_oleg_t_r_L": {
+      "cope": {
+        "hostTubeId": "step_out_L",
+        "point": [
+          11.0,
+          19.5,
+          6.5
+        ]
+      },
+      "tabs": true
+    },
+    "step_oleg_b_r_L": {
+      "cope": {
+        "hostTubeId": "base_ring_0",
+        "point": [
+          11.5,
+          19.5,
+          3.0
+        ]
+      },
+      "tabs": true
+    },
+    "step_oleg_t_f_L": {
+      "cope": {
+        "hostTubeId": "step_out_L",
+        "point": [
+          19.5,
+          19.5,
+          6.5
+        ]
+      },
+      "tabs": true
+    },
+    "step_oleg_b_f_L": {
+      "position": [
+        19.5,
+        19.5,
+        0.0
+      ],
+      "flange": {
+        "name": "Step Floor Foot FL",
+        "sheet": 41,
+        "bolt": "5/16"
+      },
+      "tabs": true
+    },
+    "step_ri_R": {
+      "position": [
+        9.5,
+        -10.5,
+        6.5
+      ]
+    },
+    "step_ro_R": {
+      "position": [
+        9.5,
+        -19.5,
+        6.5
+      ]
+    },
+    "step_fo_R": {
+      "position": [
+        21.0,
+        -19.5,
+        6.5
+      ]
+    },
+    "step_fi_R": {
+      "position": [
+        21.0,
+        -10.5,
+        6.5
+      ]
+    },
+    "step_leg1_t_R": {
+      "cope": {
+        "hostTubeId": "step_in_R",
+        "point": [
+          12.0,
+          -10.5,
+          6.5
+        ]
+      },
+      "tabs": true
+    },
+    "step_leg1_b_R": {
+      "cope": {
+        "hostTubeId": "base_beam_R",
+        "point": [
+          12.0,
+          -7.5,
+          3.0
+        ]
+      },
+      "tabs": true
+    },
+    "step_leg2_t_R": {
+      "cope": {
+        "hostTubeId": "step_in_R",
+        "point": [
+          19.0,
+          -10.5,
+          6.5
+        ]
+      },
+      "tabs": true
+    },
+    "step_leg2_b_R": {
+      "cope": {
+        "hostTubeId": "base_beam_R",
+        "point": [
+          19.0,
+          -7.5,
+          3.0
+        ]
+      },
+      "tabs": true
+    },
+    "step_oleg_t_r_R": {
+      "cope": {
+        "hostTubeId": "step_out_R",
+        "point": [
+          11.0,
+          -19.5,
+          6.5
+        ]
+      },
+      "tabs": true
+    },
+    "step_oleg_b_r_R": {
+      "cope": {
+        "hostTubeId": "base_ring_6",
+        "point": [
+          11.5,
+          -19.5,
+          3.0
+        ]
+      },
+      "tabs": true
+    },
+    "step_oleg_t_f_R": {
+      "cope": {
+        "hostTubeId": "step_out_R",
+        "point": [
+          19.5,
+          -19.5,
+          6.5
+        ]
+      },
+      "tabs": true
+    },
+    "step_oleg_b_f_R": {
+      "position": [
+        19.5,
+        -19.5,
+        0.0
+      ],
+      "flange": {
+        "name": "Step Floor Foot FR",
+        "sheet": 41,
+        "bolt": "5/16"
+      },
+      "tabs": true
+    },
+    "carm_base_r_L": {
+      "position": [
+        -11.0,
+        7.5,
+        13.0
+      ]
+    },
+    "carm_base_f_L": {
+      "position": [
+        9.0,
+        7.5,
+        13.0
+      ]
+    },
+    "carm_yaw_up_r_L": {
+      "cope": {
+        "hostTubeId": "carm_base_L",
+        "point": [
+          -8.0,
+          7.5,
+          13.0
+        ]
+      },
+      "tabs": true
+    },
+    "carm_yaw_up_f_L": {
+      "cope": {
+        "hostTubeId": "carm_base_L",
+        "point": [
+          3.0,
+          7.5,
+          13.0
+        ]
+      },
+      "tabs": true
+    },
+    "carm_arc_L_j1": {
+      "position": [
+        -26.0,
+        7.5,
+        22.0
+      ],
+      "mode": "bend",
+      "bendRadius": 4.5
+    },
+    "carm_arc_L_j2": {
+      "position": [
+        -34.0,
+        7.5,
+        45.0
+      ],
+      "mode": "bend",
+      "bendRadius": 4.5
+    },
+    "carm_arc_L_j3": {
+      "position": [
+        -25.0,
+        7.5,
+        71.0
+      ],
+      "mode": "bend",
+      "bendRadius": 4.5
+    },
+    "carm_arc_L_j4": {
+      "position": [
+        -8.21,
+        7.5,
+        74.0
+      ]
+    },
+    "carm_in_s_L": {
+      "cope": {
+        "hostTubeId": "carm_base_L",
+        "point": [
+          -5.0,
+          7.5,
+          13.0
+        ]
+      }
+    },
+    "carm_in_e_L": {
+      "cope": {
+        "hostTubeId": "carm_arc_L_s3",
+        "point": [
+          -16.605,
+          7.5,
+          72.5
+        ]
+      }
+    },
+    "carm_inner_L_j1": {
+      "position": [
+        -19.5,
+        7.5,
+        24.5
+      ],
+      "mode": "bend",
+      "bendRadius": 3.0
+    },
+    "carm_inner_L_j2": {
+      "position": [
+        -26.5,
+        7.5,
+        44.5
+      ],
+      "mode": "bend",
+      "bendRadius": 3.0
+    },
+    "carm_inner_L_j3": {
+      "position": [
+        -19.0,
+        7.5,
+        68.5
+      ],
+      "mode": "bend",
+      "bendRadius": 3.0
+    },
+    "carm_base_r_R": {
+      "position": [
+        -11.0,
+        -7.5,
+        13.0
+      ]
+    },
+    "carm_base_f_R": {
+      "position": [
+        9.0,
+        -7.5,
+        13.0
+      ]
+    },
+    "carm_yaw_up_r_R": {
+      "cope": {
+        "hostTubeId": "carm_base_R",
+        "point": [
+          -8.0,
+          -7.5,
+          13.0
+        ]
+      },
+      "tabs": true
+    },
+    "carm_yaw_up_f_R": {
+      "cope": {
+        "hostTubeId": "carm_base_R",
+        "point": [
+          3.0,
+          -7.5,
+          13.0
+        ]
+      },
+      "tabs": true
+    },
+    "carm_arc_R_j1": {
+      "position": [
+        -26.0,
+        -7.5,
+        22.0
+      ],
+      "mode": "bend",
+      "bendRadius": 4.5
+    },
+    "carm_arc_R_j2": {
+      "position": [
+        -34.0,
+        -7.5,
+        45.0
+      ],
+      "mode": "bend",
+      "bendRadius": 4.5
+    },
+    "carm_arc_R_j3": {
+      "position": [
+        -25.0,
+        -7.5,
+        71.0
+      ],
+      "mode": "bend",
+      "bendRadius": 4.5
+    },
+    "carm_arc_R_j4": {
+      "position": [
+        -8.21,
+        -7.5,
+        74.0
+      ]
+    },
+    "carm_in_s_R": {
+      "cope": {
+        "hostTubeId": "carm_base_R",
+        "point": [
+          -5.0,
+          -7.5,
+          13.0
+        ]
+      }
+    },
+    "carm_in_e_R": {
+      "cope": {
+        "hostTubeId": "carm_arc_R_s3",
+        "point": [
+          -16.605,
+          -7.5,
+          72.5
+        ]
+      }
+    },
+    "carm_inner_R_j1": {
+      "position": [
+        -19.5,
+        -7.5,
+        24.5
+      ],
+      "mode": "bend",
+      "bendRadius": 3.0
+    },
+    "carm_inner_R_j2": {
+      "position": [
+        -26.5,
+        -7.5,
+        44.5
+      ],
+      "mode": "bend",
+      "bendRadius": 3.0
+    },
+    "carm_inner_R_j3": {
+      "position": [
+        -19.0,
+        -7.5,
+        68.5
+      ],
+      "mode": "bend",
+      "bendRadius": 3.0
+    },
+    "carm_lo_trun_L": {
+      "cope": {
+        "hostTubeId": "carm_base_L",
+        "point": [
+          6.5,
+          7.5,
+          13.0
+        ]
+      },
+      "tabs": true
+    },
+    "carm_lo_trun_R": {
+      "cope": {
+        "hostTubeId": "carm_base_R",
+        "point": [
+          6.5,
+          -7.5,
+          13.0
+        ]
+      },
+      "tabs": true
+    },
+    "carm_tie_lo_L": {
+      "cope": {
+        "hostTubeId": "carm_arc_L_s1",
+        "u": 0.35
+      },
+      "tabs": true
+    },
+    "carm_tie_lo_R": {
+      "cope": {
+        "hostTubeId": "carm_arc_R_s1",
+        "u": 0.35
+      },
+      "tabs": true
+    },
+    "carm_tie_mid_L": {
+      "cope": {
+        "hostTubeId": "carm_arc_L_s1",
+        "u": 0.72
+      },
+      "tabs": true
+    },
+    "carm_tie_mid_R": {
+      "cope": {
+        "hostTubeId": "carm_arc_R_s1",
+        "u": 0.72
+      },
+      "tabs": true
+    },
+    "carm_tie_up_L": {
+      "cope": {
+        "hostTubeId": "carm_arc_L_s2",
+        "u": 0.35
+      },
+      "tabs": true
+    },
+    "carm_tie_up_R": {
+      "cope": {
+        "hostTubeId": "carm_arc_R_s2",
+        "u": 0.35
+      },
+      "tabs": true
+    },
+    "carm_tie_top_L": {
+      "cope": {
+        "hostTubeId": "carm_arc_L_s2",
+        "u": 0.72
+      },
+      "tabs": true
+    },
+    "carm_tie_top_R": {
+      "cope": {
+        "hostTubeId": "carm_arc_R_s2",
+        "u": 0.72
+      },
+      "tabs": true
+    },
+    "servo2_x_L": {
+      "cope": {
+        "hostTubeId": "carm_arc_L_s0",
+        "u": 0.5
+      },
+      "tabs": true
+    },
+    "servo2_x_R": {
+      "cope": {
+        "hostTubeId": "carm_arc_R_s0",
+        "u": 0.5
+      },
+      "tabs": true
+    },
+    "servo2_stub_b": {
+      "cope": {
+        "hostTubeId": "servo2_cross",
+        "u": 0.5
+      },
+      "tabs": true
+    },
+    "servo2_flange": {
+      "position": [
+        -15.0,
+        0.0,
+        19.0
+      ],
+      "flange": {
+        "name": "Servo #2 Pitch Gearbox Mount Flange",
+        "sheet": 6,
+        "bolt": "1/2"
+      },
+      "tabs": true
+    },
+    "carm_body_b_L": {
+      "cope": {
+        "hostTubeId": "carm_arc_L_s1",
+        "u": 0.55
+      },
+      "tabs": true
+    },
+    "carm_body_fl_L": {
+      "position": [
+        -30.4,
+        10.5,
+        34.65
+      ],
+      "flange": {
+        "name": "C-Arm Body Shell Mount Flange L",
+        "sheet": 41,
+        "bolt": "5/16"
+      },
+      "tabs": true
+    },
+    "carm_body_b_R": {
+      "cope": {
+        "hostTubeId": "carm_arc_R_s1",
+        "u": 0.55
+      },
+      "tabs": true
+    },
+    "carm_body_fl_R": {
+      "position": [
+        -30.4,
+        -10.5,
+        34.65
+      ],
+      "flange": {
+        "name": "C-Arm Body Shell Mount Flange R",
+        "sheet": 41,
+        "bolt": "5/16"
+      },
+      "tabs": true
+    },
+    "gimb_lo_host": {
+      "cope": {
+        "hostTubeId": "carm_lo_trunnion",
+        "point": [
+          6.5,
+          0.0,
+          13.0
+        ]
+      },
+      "tabs": true
+    },
+    "gimb_lo_flange": {
+      "position": [
+        5.68,
+        0.0,
+        16.402
+      ],
+      "flange": {
+        "name": "Axis 3 Lower Roll Bearing Flange",
+        "sheet": 6,
+        "bolt": "3/8",
+        "plane": "gimb_lo_carm_stub"
+      },
+      "tabs": true
+    },
+    "gimb_hi_host": {
+      "cope": {
+        "hostTubeId": "carm_hi_crown",
+        "point": [
+          -8.21,
+          0.0,
+          74.0
+        ]
+      },
+      "tabs": true
+    },
+    "servo3_roll_flange": {
+      "position": [
+        -7.272,
+        0.0,
+        70.111
+      ],
+      "flange": {
+        "name": "Servo #3 Upper Roll Drive Flange (Hollow Wiring Bore)",
+        "sheet": 6,
+        "bolt": "3/8",
+        "plane": "gimb_hi_carm_stub"
+      },
+      "tabs": true
+    },
+    "seat_sp_lo": {
+      "cope": {
+        "hostTubeId": "gimbal_spine",
+        "point": [
+          3.335,
+          0.0,
+          26.124
+        ]
+      },
+      "tabs": true
+    },
+    "seat_hub_lo": {
+      "position": [
+        8.682,
+        0.0,
+        27.413
+      ]
+    },
+    "seat_bar_L_lo": {
+      "position": [
+        8.682,
+        6.0,
+        27.413
+      ]
+    },
+    "seat_bar_R_lo": {
+      "position": [
+        8.682,
+        -6.0,
+        27.413
+      ]
+    },
+    "seat_sp_hi": {
+      "cope": {
+        "hostTubeId": "gimbal_spine",
+        "point": [
+          -0.884,
+          0.0,
+          43.622
+        ]
+      },
+      "tabs": true
+    },
+    "seat_hub_hi": {
+      "position": [
+        4.462,
+        0.0,
+        44.912
+      ]
+    },
+    "seat_bar_L_hi": {
+      "position": [
+        4.462,
+        6.0,
+        44.912
+      ]
+    },
+    "seat_bar_R_hi": {
+      "position": [
+        4.462,
+        -6.0,
+        44.912
+      ]
+    },
+    "qseat_b_lo_L": {
+      "cope": {
+        "hostTubeId": "seat_rail_L",
+        "point": [
+          8.096,
+          6.0,
+          29.843
+        ]
+      },
+      "tabs": true
+    },
+    "qseat_fl_lo_L": {
+      "position": [
+        10.769,
+        6.0,
+        30.488
+      ],
+      "flange": {
+        "name": "Quick-Swap Universal Seat Flange LOL",
+        "sheet": 41,
+        "bolt": "3/8"
+      },
+      "tabs": true
+    },
+    "qseat_b_hi_L": {
+      "cope": {
+        "hostTubeId": "seat_rail_L",
+        "point": [
+          5.048,
+          6.0,
+          42.481
+        ]
+      },
+      "tabs": true
+    },
+    "qseat_fl_hi_L": {
+      "position": [
+        7.722,
+        6.0,
+        43.126
+      ],
+      "flange": {
+        "name": "Quick-Swap Universal Seat Flange HIL",
+        "sheet": 41,
+        "bolt": "3/8"
+      },
+      "tabs": true
+    },
+    "qseat_b_lo_R": {
+      "cope": {
+        "hostTubeId": "seat_rail_R",
+        "point": [
+          8.096,
+          -6.0,
+          29.843
+        ]
+      },
+      "tabs": true
+    },
+    "qseat_fl_lo_R": {
+      "position": [
+        10.769,
+        -6.0,
+        30.488
+      ],
+      "flange": {
+        "name": "Quick-Swap Universal Seat Flange LOR",
+        "sheet": 41,
+        "bolt": "3/8"
+      },
+      "tabs": true
+    },
+    "qseat_b_hi_R": {
+      "cope": {
+        "hostTubeId": "seat_rail_R",
+        "point": [
+          5.048,
+          -6.0,
+          42.481
+        ]
+      },
+      "tabs": true
+    },
+    "qseat_fl_hi_R": {
+      "position": [
+        7.722,
+        -6.0,
+        43.126
+      ],
+      "flange": {
+        "name": "Quick-Swap Universal Seat Flange HIR",
+        "sheet": 41,
+        "bolt": "3/8"
+      },
+      "tabs": true
+    },
+    "head_sp": {
+      "cope": {
+        "hostTubeId": "gimbal_spine",
+        "point": [
+          -3.815,
+          0.0,
+          55.774
+        ]
+      },
+      "tabs": true
+    },
+    "head_hub": {
+      "position": [
+        0.56,
+        0.0,
+        56.829
+      ]
+    },
+    "shell_up_fl_L": {
+      "position": [
+        0.56,
+        9.5,
+        56.829
+      ],
+      "flange": {
+        "name": "Upper Pod Shell / Fiberglass Mount Flange L",
+        "sheet": 41,
+        "bolt": "5/16"
+      },
+      "tabs": true
+    },
+    "shell_up_fl_R": {
+      "position": [
+        0.56,
+        -9.5,
+        56.829
+      ],
+      "flange": {
+        "name": "Upper Pod Shell / Fiberglass Mount Flange R",
+        "sheet": 41,
+        "bolt": "5/16"
+      },
+      "tabs": true
+    },
+    "arm_root_L": {
+      "cope": {
+        "hostTubeId": "seat_rail_L",
+        "point": [
+          6.455,
+          6.0,
+          36.648
+        ]
+      },
+      "tabs": true
+    },
+    "arm_boom_L_j1": {
+      "position": [
+        8.399,
+        13.5,
+        37.117
+      ],
+      "mode": "bend",
+      "bendRadius": 3.0
+    },
+    "arm_boom_L_j2": {
+      "position": [
+        23.602,
+        13.5,
+        42.326
+      ]
+    },
+    "uhk_stub_b_L": {
+      "cope": {
+        "hostTubeId": "arm_boom_L_s1",
+        "u": 0.92
+      },
+      "tabs": true
+    },
+    "uhk_flange_L": {
+      "position": [
+        22.386,
+        13.5,
+        44.409
+      ],
+      "flange": {
+        "name": "UHK60 + HOTAS Throttle Mount Flange L",
+        "sheet": 41,
+        "bolt": "5/16"
+      },
+      "tabs": true
+    },
+    "arm_brace_lo_L": {
+      "cope": {
+        "hostTubeId": "seat_rail_L",
+        "point": [
+          7.158,
+          6.0,
+          33.732
+        ]
+      },
+      "tabs": true
+    },
+    "arm_brace_hi_L": {
+      "cope": {
+        "hostTubeId": "arm_boom_L_s1",
+        "u": 0.42
+      }
+    },
+    "pod_side_b_L": {
+      "cope": {
+        "hostTubeId": "arm_boom_L_s1",
+        "u": 0.2
+      },
+      "tabs": true
+    },
+    "pod_side_fl_L": {
+      "position": [
+        11.44,
+        16.5,
+        38.159
+      ],
+      "flange": {
+        "name": "Lower Pod Shell / Fiberglass Mount Flange L",
+        "sheet": 41,
+        "bolt": "5/16"
+      },
+      "tabs": true
+    },
+    "whl_stub_b_L": {
+      "cope": {
+        "hostTubeId": "arm_boom_L_s1",
+        "u": 0.65
+      },
+      "tabs": true
+    },
+    "whl_flange_L": {
+      "position": [
+        18.281,
+        13.5,
+        43.253
+      ],
+      "flange": {
+        "name": "FFB Wheel Bridge Mount Flange L",
+        "sheet": 41,
+        "bolt": "5/16",
+        "plane": "whl_stub_L"
+      },
+      "tabs": true
+    },
+    "arm_root_R": {
+      "cope": {
+        "hostTubeId": "seat_rail_R",
+        "point": [
+          6.455,
+          -6.0,
+          36.648
+        ]
+      },
+      "tabs": true
+    },
+    "arm_boom_R_j1": {
+      "position": [
+        8.399,
+        -13.5,
+        37.117
+      ],
+      "mode": "bend",
+      "bendRadius": 3.0
+    },
+    "arm_boom_R_j2": {
+      "position": [
+        23.602,
+        -13.5,
+        42.326
+      ]
+    },
+    "uhk_stub_b_R": {
+      "cope": {
+        "hostTubeId": "arm_boom_R_s1",
+        "u": 0.92
+      },
+      "tabs": true
+    },
+    "uhk_flange_R": {
+      "position": [
+        22.386,
+        -13.5,
+        44.409
+      ],
+      "flange": {
+        "name": "UHK60 + HOTAS Joystick Mount Flange R",
+        "sheet": 41,
+        "bolt": "5/16"
+      },
+      "tabs": true
+    },
+    "arm_brace_lo_R": {
+      "cope": {
+        "hostTubeId": "seat_rail_R",
+        "point": [
+          7.158,
+          -6.0,
+          33.732
+        ]
+      },
+      "tabs": true
+    },
+    "arm_brace_hi_R": {
+      "cope": {
+        "hostTubeId": "arm_boom_R_s1",
+        "u": 0.42
+      }
+    },
+    "pod_side_b_R": {
+      "cope": {
+        "hostTubeId": "arm_boom_R_s1",
+        "u": 0.2
+      },
+      "tabs": true
+    },
+    "pod_side_fl_R": {
+      "position": [
+        11.44,
+        -16.5,
+        38.159
+      ],
+      "flange": {
+        "name": "Lower Pod Shell / Fiberglass Mount Flange R",
+        "sheet": 41,
+        "bolt": "5/16"
+      },
+      "tabs": true
+    },
+    "whl_stub_b_R": {
+      "cope": {
+        "hostTubeId": "arm_boom_R_s1",
+        "u": 0.65
+      },
+      "tabs": true
+    },
+    "whl_flange_R": {
+      "position": [
+        18.281,
+        -13.5,
+        43.253
+      ],
+      "flange": {
+        "name": "FFB Wheel Bridge Mount Flange R",
+        "sheet": 41,
+        "bolt": "5/16",
+        "plane": "whl_stub_R"
+      },
+      "tabs": true
+    },
+    "ped_sp": {
+      "cope": {
+        "hostTubeId": "gimbal_spine",
+        "point": [
+          4.625,
+          0.0,
+          20.777
+        ]
+      },
+      "tabs": true
+    },
+    "ped_hub": {
+      "position": [
+        21.637,
+        0.0,
+        24.88
+      ]
+    },
+    "ped_bar_end_L": {
+      "position": [
+        21.637,
+        9.0,
+        24.88
+      ]
+    },
+    "ped_bar_end_R": {
+      "position": [
+        21.637,
+        -9.0,
+        24.88
+      ]
+    },
+    "ped_stub_b_L": {
+      "cope": {
+        "hostTubeId": "ped_bar_L",
+        "point": [
+          21.637,
+          6.5,
+          24.88
+        ]
+      },
+      "tabs": true
+    },
+    "ped_fl_L": {
+      "position": [
+        21.637,
+        6.5,
+        27.38
+      ],
+      "flange": {
+        "name": "Pedal / Rudder / Footpeg Mount Flange L",
+        "sheet": 41,
+        "bolt": "5/16"
+      },
+      "tabs": true
+    },
+    "ped_stub_b_R": {
+      "cope": {
+        "hostTubeId": "ped_bar_R",
+        "point": [
+          21.637,
+          -6.5,
+          24.88
+        ]
+      },
+      "tabs": true
+    },
+    "ped_fl_R": {
+      "position": [
+        21.637,
+        -6.5,
+        27.38
+      ],
+      "flange": {
+        "name": "Pedal / Rudder / Footpeg Mount Flange R",
+        "sheet": 41,
+        "bolt": "5/16"
+      },
+      "tabs": true
+    },
+    "ffb_bridge_j1": {
+      "position": [
+        19.781,
+        12.0,
+        52.253
+      ],
+      "mode": "bend",
+      "bendRadius": 3.0
+    },
+    "ffb_bridge_j2": {
+      "position": [
+        19.781,
+        -12.0,
+        52.253
+      ],
+      "mode": "bend",
+      "bendRadius": 3.0
+    },
+    "ffb_dd_base": {
+      "cope": {
+        "hostTubeId": "ffb_bridge_s1",
+        "point": [
+          19.781,
+          0.0,
+          52.253
+        ]
+      },
+      "tabs": true
+    },
+    "ffb_dd_flange": {
+      "position": [
+        16.781,
+        0.0,
+        51.453
+      ],
+      "flange": {
+        "name": "Direct-Drive FFB Steering Wheelbase Flange",
+        "sheet": 41,
+        "bolt": "3/8"
+      },
+      "tabs": true
+    }
+  },
+  "tubes": {
+    "base_ring_0": {
+      "name": "Base Ring Seg 1",
+      "start": "base_oct_0",
+      "end": "base_oct_1",
+      "profile": 222,
+      "weldment": "Yaw Turntable Base"
+    },
+    "base_ring_1": {
+      "name": "Base Ring Seg 2",
+      "start": "base_oct_1",
+      "end": "base_oct_2",
+      "profile": 222,
+      "weldment": "Yaw Turntable Base"
+    },
+    "base_ring_2": {
+      "name": "Base Ring Seg 3",
+      "start": "base_oct_2",
+      "end": "base_oct_3",
+      "profile": 222,
+      "weldment": "Yaw Turntable Base"
+    },
+    "base_ring_3": {
+      "name": "Base Ring Seg 4",
+      "start": "base_oct_3",
+      "end": "base_oct_4",
+      "profile": 222,
+      "weldment": "Yaw Turntable Base"
+    },
+    "base_ring_4": {
+      "name": "Base Ring Seg 5",
+      "start": "base_oct_4",
+      "end": "base_oct_5",
+      "profile": 222,
+      "weldment": "Yaw Turntable Base"
+    },
+    "base_ring_5": {
+      "name": "Base Ring Seg 6",
+      "start": "base_oct_5",
+      "end": "base_oct_6",
+      "profile": 222,
+      "weldment": "Yaw Turntable Base"
+    },
+    "base_ring_6": {
+      "name": "Base Ring Seg 7",
+      "start": "base_oct_6",
+      "end": "base_oct_7",
+      "profile": 222,
+      "weldment": "Yaw Turntable Base"
+    },
+    "base_ring_7": {
+      "name": "Base Ring Seg 8",
+      "start": "base_oct_7",
+      "end": "base_oct_0",
+      "profile": 222,
+      "weldment": "Yaw Turntable Base"
+    },
+    "foot_stub_0": {
+      "name": "Base Anchor Foot Stub 1",
+      "start": "foot_top_0",
+      "end": "foot_bot_0",
+      "profile": 228,
+      "weldment": "Yaw Turntable Base"
+    },
+    "foot_stub_1": {
+      "name": "Base Anchor Foot Stub 2",
+      "start": "foot_top_1",
+      "end": "foot_bot_1",
+      "profile": 228,
+      "weldment": "Yaw Turntable Base"
+    },
+    "foot_stub_2": {
+      "name": "Base Anchor Foot Stub 3",
+      "start": "foot_top_2",
+      "end": "foot_bot_2",
+      "profile": 228,
+      "weldment": "Yaw Turntable Base"
+    },
+    "foot_stub_3": {
+      "name": "Base Anchor Foot Stub 4",
+      "start": "foot_top_3",
+      "end": "foot_bot_3",
+      "profile": 228,
+      "weldment": "Yaw Turntable Base"
+    },
+    "foot_stub_4": {
+      "name": "Base Anchor Foot Stub 5",
+      "start": "foot_top_4",
+      "end": "foot_bot_4",
+      "profile": 228,
+      "weldment": "Yaw Turntable Base"
+    },
+    "foot_stub_5": {
+      "name": "Base Anchor Foot Stub 6",
+      "start": "foot_top_5",
+      "end": "foot_bot_5",
+      "profile": 228,
+      "weldment": "Yaw Turntable Base"
+    },
+    "foot_stub_6": {
+      "name": "Base Anchor Foot Stub 7",
+      "start": "foot_top_6",
+      "end": "foot_bot_6",
+      "profile": 228,
+      "weldment": "Yaw Turntable Base"
+    },
+    "foot_stub_7": {
+      "name": "Base Anchor Foot Stub 8",
+      "start": "foot_top_7",
+      "end": "foot_bot_7",
+      "profile": 228,
+      "weldment": "Yaw Turntable Base"
+    },
+    "base_beam_L": {
+      "name": "Base Main Beam L",
+      "start": "base_beam_r_L",
+      "end": "base_beam_f_L",
+      "profile": 222,
+      "weldment": "Yaw Turntable Base"
+    },
+    "base_beam_R": {
+      "name": "Base Main Beam R",
+      "start": "base_beam_r_R",
+      "end": "base_beam_f_R",
+      "profile": 222,
+      "weldment": "Yaw Turntable Base"
+    },
+    "yaw_cross": {
+      "name": "Yaw Center Crossbeam",
+      "start": "yaw_x_L",
+      "end": "yaw_x_R",
+      "profile": 222,
+      "weldment": "Yaw Turntable Base"
+    },
+    "servo1_pedestal": {
+      "name": "Servo #1 Yaw Drive Pedestal",
+      "start": "servo1_base",
+      "end": "servo1_flange",
+      "profile": 222,
+      "weldment": "Yaw Turntable Base"
+    },
+    "base_outrigger_L": {
+      "name": "Base Lateral Outrigger L",
+      "start": "base_out_in_L",
+      "end": "base_out_ex_L",
+      "profile": 228,
+      "weldment": "Yaw Turntable Base"
+    },
+    "base_outrigger_R": {
+      "name": "Base Lateral Outrigger R",
+      "start": "base_out_in_R",
+      "end": "base_out_ex_R",
+      "profile": 228,
+      "weldment": "Yaw Turntable Base"
+    },
+    "yaw_post_r_L": {
+      "name": "Yaw Turntable Post RL",
+      "start": "yaw_post_b_r_L",
+      "end": "yaw_flange_r_L",
+      "profile": 222,
+      "weldment": "Yaw Turntable Base"
+    },
+    "yaw_post_f_L": {
+      "name": "Yaw Turntable Post FL",
+      "start": "yaw_post_b_f_L",
+      "end": "yaw_flange_f_L",
+      "profile": 222,
+      "weldment": "Yaw Turntable Base"
+    },
+    "yaw_post_r_R": {
+      "name": "Yaw Turntable Post RR",
+      "start": "yaw_post_b_r_R",
+      "end": "yaw_flange_r_R",
+      "profile": 222,
+      "weldment": "Yaw Turntable Base"
+    },
+    "yaw_post_f_R": {
+      "name": "Yaw Turntable Post FR",
+      "start": "yaw_post_b_f_R",
+      "end": "yaw_flange_f_R",
+      "profile": 222,
+      "weldment": "Yaw Turntable Base"
+    },
+    "step_in_L": {
+      "name": "Ingress Step Inner Rail L",
+      "start": "step_ri_L",
+      "end": "step_fi_L",
+      "profile": 228,
+      "weldment": "Yaw Turntable Base"
+    },
+    "step_f_L": {
+      "name": "Ingress Step Front Rail L",
+      "start": "step_fi_L",
+      "end": "step_fo_L",
+      "profile": 228,
+      "weldment": "Yaw Turntable Base"
+    },
+    "step_out_L": {
+      "name": "Ingress Step Outer Rail L",
+      "start": "step_fo_L",
+      "end": "step_ro_L",
+      "profile": 228,
+      "weldment": "Yaw Turntable Base"
+    },
+    "step_r_L": {
+      "name": "Ingress Step Rear Rail L",
+      "start": "step_ro_L",
+      "end": "step_ri_L",
+      "profile": 228,
+      "weldment": "Yaw Turntable Base"
+    },
+    "step_leg1_L": {
+      "name": "Step Inner Strut R L",
+      "start": "step_leg1_b_L",
+      "end": "step_leg1_t_L",
+      "profile": 228,
+      "weldment": "Yaw Turntable Base"
+    },
+    "step_leg2_L": {
+      "name": "Step Inner Strut F L",
+      "start": "step_leg2_b_L",
+      "end": "step_leg2_t_L",
+      "profile": 228,
+      "weldment": "Yaw Turntable Base"
+    },
+    "step_oleg_r_L": {
+      "name": "Step Ring Support Strut RL",
+      "start": "step_oleg_t_r_L",
+      "end": "step_oleg_b_r_L",
+      "profile": 228,
+      "weldment": "Yaw Turntable Base"
+    },
+    "step_oleg_f_L": {
+      "name": "Step Floor Leg FL",
+      "start": "step_oleg_t_f_L",
+      "end": "step_oleg_b_f_L",
+      "profile": 228,
+      "weldment": "Yaw Turntable Base"
+    },
+    "step_in_R": {
+      "name": "Ingress Step Inner Rail R",
+      "start": "step_ri_R",
+      "end": "step_fi_R",
+      "profile": 228,
+      "weldment": "Yaw Turntable Base"
+    },
+    "step_f_R": {
+      "name": "Ingress Step Front Rail R",
+      "start": "step_fi_R",
+      "end": "step_fo_R",
+      "profile": 228,
+      "weldment": "Yaw Turntable Base"
+    },
+    "step_out_R": {
+      "name": "Ingress Step Outer Rail R",
+      "start": "step_fo_R",
+      "end": "step_ro_R",
+      "profile": 228,
+      "weldment": "Yaw Turntable Base"
+    },
+    "step_r_R": {
+      "name": "Ingress Step Rear Rail R",
+      "start": "step_ro_R",
+      "end": "step_ri_R",
+      "profile": 228,
+      "weldment": "Yaw Turntable Base"
+    },
+    "step_leg1_R": {
+      "name": "Step Inner Strut R R",
+      "start": "step_leg1_b_R",
+      "end": "step_leg1_t_R",
+      "profile": 228,
+      "weldment": "Yaw Turntable Base"
+    },
+    "step_leg2_R": {
+      "name": "Step Inner Strut F R",
+      "start": "step_leg2_b_R",
+      "end": "step_leg2_t_R",
+      "profile": 228,
+      "weldment": "Yaw Turntable Base"
+    },
+    "step_oleg_r_R": {
+      "name": "Step Ring Support Strut RR",
+      "start": "step_oleg_t_r_R",
+      "end": "step_oleg_b_r_R",
+      "profile": 228,
+      "weldment": "Yaw Turntable Base"
+    },
+    "step_oleg_f_R": {
+      "name": "Step Floor Leg FR",
+      "start": "step_oleg_t_f_R",
+      "end": "step_oleg_b_f_R",
+      "profile": 228,
+      "weldment": "Yaw Turntable Base"
+    },
+    "carm_base_L": {
+      "name": "C-Arm Base Carrier Rail L",
+      "start": "carm_base_r_L",
+      "end": "carm_base_f_L",
+      "profile": 222,
+      "weldment": "Extended C-Arm Pitch Spine"
+    },
+    "carm_yaw_stub_r_L": {
+      "name": "C-Arm Yaw Mating Stub RL",
+      "start": "yaw_flange_r_L",
+      "end": "carm_yaw_up_r_L",
+      "profile": 222,
+      "weldment": "Extended C-Arm Pitch Spine"
+    },
+    "carm_yaw_stub_f_L": {
+      "name": "C-Arm Yaw Mating Stub FL",
+      "start": "yaw_flange_f_L",
+      "end": "carm_yaw_up_f_L",
+      "profile": 222,
+      "weldment": "Extended C-Arm Pitch Spine"
+    },
+    "carm_arc_L_s0": {
+      "name": "Extended C-Arm Backbone L seg 1",
+      "start": "carm_base_r_L",
+      "end": "carm_arc_L_j1",
+      "profile": 222,
+      "weldment": "Extended C-Arm Pitch Spine"
+    },
+    "carm_arc_L_s1": {
+      "name": "Extended C-Arm Backbone L seg 2",
+      "start": "carm_arc_L_j1",
+      "end": "carm_arc_L_j2",
+      "profile": 222,
+      "weldment": "Extended C-Arm Pitch Spine"
+    },
+    "carm_arc_L_s2": {
+      "name": "Extended C-Arm Backbone L seg 3",
+      "start": "carm_arc_L_j2",
+      "end": "carm_arc_L_j3",
+      "profile": 222,
+      "weldment": "Extended C-Arm Pitch Spine"
+    },
+    "carm_arc_L_s3": {
+      "name": "Extended C-Arm Backbone L seg 4",
+      "start": "carm_arc_L_j3",
+      "end": "carm_arc_L_j4",
+      "profile": 222,
+      "weldment": "Extended C-Arm Pitch Spine"
+    },
+    "carm_inner_L_s0": {
+      "name": "C-Arm Inner Truss Chord L seg 1",
+      "start": "carm_in_s_L",
+      "end": "carm_inner_L_j1",
+      "profile": 228,
+      "weldment": "Extended C-Arm Pitch Spine"
+    },
+    "carm_inner_L_s1": {
+      "name": "C-Arm Inner Truss Chord L seg 2",
+      "start": "carm_inner_L_j1",
+      "end": "carm_inner_L_j2",
+      "profile": 228,
+      "weldment": "Extended C-Arm Pitch Spine"
+    },
+    "carm_inner_L_s2": {
+      "name": "C-Arm Inner Truss Chord L seg 3",
+      "start": "carm_inner_L_j2",
+      "end": "carm_inner_L_j3",
+      "profile": 228,
+      "weldment": "Extended C-Arm Pitch Spine"
+    },
+    "carm_inner_L_s3": {
+      "name": "C-Arm Inner Truss Chord L seg 4",
+      "start": "carm_inner_L_j3",
+      "end": "carm_in_e_L",
+      "profile": 228,
+      "weldment": "Extended C-Arm Pitch Spine"
+    },
+    "carm_base_R": {
+      "name": "C-Arm Base Carrier Rail R",
+      "start": "carm_base_r_R",
+      "end": "carm_base_f_R",
+      "profile": 222,
+      "weldment": "Extended C-Arm Pitch Spine"
+    },
+    "carm_yaw_stub_r_R": {
+      "name": "C-Arm Yaw Mating Stub RR",
+      "start": "yaw_flange_r_R",
+      "end": "carm_yaw_up_r_R",
+      "profile": 222,
+      "weldment": "Extended C-Arm Pitch Spine"
+    },
+    "carm_yaw_stub_f_R": {
+      "name": "C-Arm Yaw Mating Stub FR",
+      "start": "yaw_flange_f_R",
+      "end": "carm_yaw_up_f_R",
+      "profile": 222,
+      "weldment": "Extended C-Arm Pitch Spine"
+    },
+    "carm_arc_R_s0": {
+      "name": "Extended C-Arm Backbone R seg 1",
+      "start": "carm_base_r_R",
+      "end": "carm_arc_R_j1",
+      "profile": 222,
+      "weldment": "Extended C-Arm Pitch Spine"
+    },
+    "carm_arc_R_s1": {
+      "name": "Extended C-Arm Backbone R seg 2",
+      "start": "carm_arc_R_j1",
+      "end": "carm_arc_R_j2",
+      "profile": 222,
+      "weldment": "Extended C-Arm Pitch Spine"
+    },
+    "carm_arc_R_s2": {
+      "name": "Extended C-Arm Backbone R seg 3",
+      "start": "carm_arc_R_j2",
+      "end": "carm_arc_R_j3",
+      "profile": 222,
+      "weldment": "Extended C-Arm Pitch Spine"
+    },
+    "carm_arc_R_s3": {
+      "name": "Extended C-Arm Backbone R seg 4",
+      "start": "carm_arc_R_j3",
+      "end": "carm_arc_R_j4",
+      "profile": 222,
+      "weldment": "Extended C-Arm Pitch Spine"
+    },
+    "carm_inner_R_s0": {
+      "name": "C-Arm Inner Truss Chord R seg 1",
+      "start": "carm_in_s_R",
+      "end": "carm_inner_R_j1",
+      "profile": 228,
+      "weldment": "Extended C-Arm Pitch Spine"
+    },
+    "carm_inner_R_s1": {
+      "name": "C-Arm Inner Truss Chord R seg 2",
+      "start": "carm_inner_R_j1",
+      "end": "carm_inner_R_j2",
+      "profile": 228,
+      "weldment": "Extended C-Arm Pitch Spine"
+    },
+    "carm_inner_R_s2": {
+      "name": "C-Arm Inner Truss Chord R seg 3",
+      "start": "carm_inner_R_j2",
+      "end": "carm_inner_R_j3",
+      "profile": 228,
+      "weldment": "Extended C-Arm Pitch Spine"
+    },
+    "carm_inner_R_s3": {
+      "name": "C-Arm Inner Truss Chord R seg 4",
+      "start": "carm_inner_R_j3",
+      "end": "carm_in_e_R",
+      "profile": 228,
+      "weldment": "Extended C-Arm Pitch Spine"
+    },
+    "carm_lo_trunnion": {
+      "name": "Lower Gimbal Trunnion Crossbeam",
+      "start": "carm_lo_trun_L",
+      "end": "carm_lo_trun_R",
+      "profile": 222,
+      "weldment": "Extended C-Arm Pitch Spine"
+    },
+    "carm_hi_crown": {
+      "name": "Upper Gimbal Crown Crossbeam",
+      "start": "carm_arc_L_j4",
+      "end": "carm_arc_R_j4",
+      "profile": 222,
+      "weldment": "Extended C-Arm Pitch Spine"
+    },
+    "carm_tie_lo": {
+      "name": "C-Arm Rear Cross-Tie carm_tie_lo",
+      "start": "carm_tie_lo_L",
+      "end": "carm_tie_lo_R",
+      "profile": 222,
+      "weldment": "Extended C-Arm Pitch Spine"
+    },
+    "carm_tie_mid": {
+      "name": "C-Arm Rear Cross-Tie carm_tie_mid",
+      "start": "carm_tie_mid_L",
+      "end": "carm_tie_mid_R",
+      "profile": 222,
+      "weldment": "Extended C-Arm Pitch Spine"
+    },
+    "carm_tie_up": {
+      "name": "C-Arm Rear Cross-Tie carm_tie_up",
+      "start": "carm_tie_up_L",
+      "end": "carm_tie_up_R",
+      "profile": 222,
+      "weldment": "Extended C-Arm Pitch Spine"
+    },
+    "carm_tie_top": {
+      "name": "C-Arm Rear Cross-Tie carm_tie_top",
+      "start": "carm_tie_top_L",
+      "end": "carm_tie_top_R",
+      "profile": 222,
+      "weldment": "Extended C-Arm Pitch Spine"
+    },
+    "servo2_cross": {
+      "name": "Servo #2 Pitch Drive Crossbeam",
+      "start": "servo2_x_L",
+      "end": "servo2_x_R",
+      "profile": 222,
+      "weldment": "Extended C-Arm Pitch Spine"
+    },
+    "servo2_stub": {
+      "name": "Servo #2 Pitch Drive Mount Stub",
+      "start": "servo2_stub_b",
+      "end": "servo2_flange",
+      "profile": 222,
+      "weldment": "Extended C-Arm Pitch Spine"
+    },
+    "carm_body_stub_L": {
+      "name": "C-Arm Body Shell Stub L",
+      "start": "carm_body_b_L",
+      "end": "carm_body_fl_L",
+      "profile": 228,
+      "weldment": "Extended C-Arm Pitch Spine"
+    },
+    "carm_body_stub_R": {
+      "name": "C-Arm Body Shell Stub R",
+      "start": "carm_body_b_R",
+      "end": "carm_body_fl_R",
+      "profile": 228,
+      "weldment": "Extended C-Arm Pitch Spine"
+    },
+    "gimb_lo_carm_stub": {
+      "name": "Lower Gimbal Bearing Stub (C-Arm)",
+      "start": "gimb_lo_host",
+      "end": "gimb_lo_flange",
+      "profile": 221,
+      "weldment": "Extended C-Arm Pitch Spine"
+    },
+    "gimb_hi_carm_stub": {
+      "name": "Servo #3 Roll Drive Stub (C-Arm)",
+      "start": "gimb_hi_host",
+      "end": "servo3_roll_flange",
+      "profile": 221,
+      "weldment": "Extended C-Arm Pitch Spine"
+    },
+    "gimbal_spine": {
+      "name": "Central Hollow Roll Gimbal Spine",
+      "start": "gimb_lo_flange",
+      "end": "servo3_roll_flange",
+      "profile": 221,
+      "weldment": "Roll Gimbal & Seat Carriage"
+    },
+    "seat_standoff_lo": {
+      "name": "Seat Carriage Standoff LO",
+      "start": "seat_sp_lo",
+      "end": "seat_hub_lo",
+      "profile": 228,
+      "weldment": "Roll Gimbal & Seat Carriage"
+    },
+    "seat_xbar_L_lo": {
+      "name": "Seat Crossbar LO L",
+      "start": "seat_hub_lo",
+      "end": "seat_bar_L_lo",
+      "profile": 228,
+      "weldment": "Roll Gimbal & Seat Carriage"
+    },
+    "seat_xbar_R_lo": {
+      "name": "Seat Crossbar LO R",
+      "start": "seat_hub_lo",
+      "end": "seat_bar_R_lo",
+      "profile": 228,
+      "weldment": "Roll Gimbal & Seat Carriage"
+    },
+    "seat_standoff_hi": {
+      "name": "Seat Carriage Standoff HI",
+      "start": "seat_sp_hi",
+      "end": "seat_hub_hi",
+      "profile": 228,
+      "weldment": "Roll Gimbal & Seat Carriage"
+    },
+    "seat_xbar_L_hi": {
+      "name": "Seat Crossbar HI L",
+      "start": "seat_hub_hi",
+      "end": "seat_bar_L_hi",
+      "profile": 228,
+      "weldment": "Roll Gimbal & Seat Carriage"
+    },
+    "seat_xbar_R_hi": {
+      "name": "Seat Crossbar HI R",
+      "start": "seat_hub_hi",
+      "end": "seat_bar_R_hi",
+      "profile": 228,
+      "weldment": "Roll Gimbal & Seat Carriage"
+    },
+    "seat_rail_L": {
+      "name": "Quick-Swap Seat Rail L",
+      "start": "seat_bar_L_lo",
+      "end": "seat_bar_L_hi",
+      "profile": 228,
+      "weldment": "Roll Gimbal & Seat Carriage"
+    },
+    "qseat_stub_lo_L": {
+      "name": "Quick-Swap Seat Stub LOL",
+      "start": "qseat_b_lo_L",
+      "end": "qseat_fl_lo_L",
+      "profile": 228,
+      "weldment": "Roll Gimbal & Seat Carriage"
+    },
+    "qseat_stub_hi_L": {
+      "name": "Quick-Swap Seat Stub HIL",
+      "start": "qseat_b_hi_L",
+      "end": "qseat_fl_hi_L",
+      "profile": 228,
+      "weldment": "Roll Gimbal & Seat Carriage"
+    },
+    "seat_rail_R": {
+      "name": "Quick-Swap Seat Rail R",
+      "start": "seat_bar_R_lo",
+      "end": "seat_bar_R_hi",
+      "profile": 228,
+      "weldment": "Roll Gimbal & Seat Carriage"
+    },
+    "qseat_stub_lo_R": {
+      "name": "Quick-Swap Seat Stub LOR",
+      "start": "qseat_b_lo_R",
+      "end": "qseat_fl_lo_R",
+      "profile": 228,
+      "weldment": "Roll Gimbal & Seat Carriage"
+    },
+    "qseat_stub_hi_R": {
+      "name": "Quick-Swap Seat Stub HIR",
+      "start": "qseat_b_hi_R",
+      "end": "qseat_fl_hi_R",
+      "profile": 228,
+      "weldment": "Roll Gimbal & Seat Carriage"
+    },
+    "head_standoff": {
+      "name": "Upper Shell/Headrest Standoff",
+      "start": "head_sp",
+      "end": "head_hub",
+      "profile": 228,
+      "weldment": "Roll Gimbal & Seat Carriage"
+    },
+    "shell_up_arm_L": {
+      "name": "Upper Pod Shell Mount Arm L",
+      "start": "head_hub",
+      "end": "shell_up_fl_L",
+      "profile": 228,
+      "weldment": "Roll Gimbal & Seat Carriage"
+    },
+    "shell_up_arm_R": {
+      "name": "Upper Pod Shell Mount Arm R",
+      "start": "head_hub",
+      "end": "shell_up_fl_R",
+      "profile": 228,
+      "weldment": "Roll Gimbal & Seat Carriage"
+    },
+    "arm_boom_L_s0": {
+      "name": "Control Armrest Boom L seg 1",
+      "start": "arm_root_L",
+      "end": "arm_boom_L_j1",
+      "profile": 228,
+      "weldment": "Roll Gimbal & Seat Carriage"
+    },
+    "arm_boom_L_s1": {
+      "name": "Control Armrest Boom L seg 2",
+      "start": "arm_boom_L_j1",
+      "end": "arm_boom_L_j2",
+      "profile": 228,
+      "weldment": "Roll Gimbal & Seat Carriage"
+    },
+    "uhk_stub_L": {
+      "name": "UHK60 + HOTAS Riser Stub L",
+      "start": "uhk_stub_b_L",
+      "end": "uhk_flange_L",
+      "profile": 228,
+      "weldment": "Roll Gimbal & Seat Carriage"
+    },
+    "arm_brace_L": {
+      "name": "Armrest Gusset Brace L",
+      "start": "arm_brace_lo_L",
+      "end": "arm_brace_hi_L",
+      "profile": 228,
+      "weldment": "Roll Gimbal & Seat Carriage"
+    },
+    "pod_side_stub_L": {
+      "name": "Lower Pod Shell Stub L",
+      "start": "pod_side_b_L",
+      "end": "pod_side_fl_L",
+      "profile": 228,
+      "weldment": "Roll Gimbal & Seat Carriage"
+    },
+    "whl_stub_L": {
+      "name": "FFB Wheel Mount Stub L",
+      "start": "whl_stub_b_L",
+      "end": "whl_flange_L",
+      "profile": 228,
+      "weldment": "Roll Gimbal & Seat Carriage"
+    },
+    "arm_boom_R_s0": {
+      "name": "Control Armrest Boom R seg 1",
+      "start": "arm_root_R",
+      "end": "arm_boom_R_j1",
+      "profile": 228,
+      "weldment": "Roll Gimbal & Seat Carriage"
+    },
+    "arm_boom_R_s1": {
+      "name": "Control Armrest Boom R seg 2",
+      "start": "arm_boom_R_j1",
+      "end": "arm_boom_R_j2",
+      "profile": 228,
+      "weldment": "Roll Gimbal & Seat Carriage"
+    },
+    "uhk_stub_R": {
+      "name": "UHK60 + HOTAS Riser Stub R",
+      "start": "uhk_stub_b_R",
+      "end": "uhk_flange_R",
+      "profile": 228,
+      "weldment": "Roll Gimbal & Seat Carriage"
+    },
+    "arm_brace_R": {
+      "name": "Armrest Gusset Brace R",
+      "start": "arm_brace_lo_R",
+      "end": "arm_brace_hi_R",
+      "profile": 228,
+      "weldment": "Roll Gimbal & Seat Carriage"
+    },
+    "pod_side_stub_R": {
+      "name": "Lower Pod Shell Stub R",
+      "start": "pod_side_b_R",
+      "end": "pod_side_fl_R",
+      "profile": 228,
+      "weldment": "Roll Gimbal & Seat Carriage"
+    },
+    "whl_stub_R": {
+      "name": "FFB Wheel Mount Stub R",
+      "start": "whl_stub_b_R",
+      "end": "whl_flange_R",
+      "profile": 228,
+      "weldment": "Roll Gimbal & Seat Carriage"
+    },
+    "ped_boom": {
+      "name": "Pedal / Footrest Main Boom",
+      "start": "ped_sp",
+      "end": "ped_hub",
+      "profile": 228,
+      "weldment": "Roll Gimbal & Seat Carriage"
+    },
+    "ped_bar_L": {
+      "name": "Pedal / Footrest Crossbar L",
+      "start": "ped_hub",
+      "end": "ped_bar_end_L",
+      "profile": 228,
+      "weldment": "Roll Gimbal & Seat Carriage"
+    },
+    "ped_bar_R": {
+      "name": "Pedal / Footrest Crossbar R",
+      "start": "ped_hub",
+      "end": "ped_bar_end_R",
+      "profile": 228,
+      "weldment": "Roll Gimbal & Seat Carriage"
+    },
+    "ped_stub_L": {
+      "name": "Pedal Deck Riser Stub L",
+      "start": "ped_stub_b_L",
+      "end": "ped_fl_L",
+      "profile": 228,
+      "weldment": "Roll Gimbal & Seat Carriage"
+    },
+    "ped_stub_R": {
+      "name": "Pedal Deck Riser Stub R",
+      "start": "ped_stub_b_R",
+      "end": "ped_fl_R",
+      "profile": 228,
+      "weldment": "Roll Gimbal & Seat Carriage"
+    },
+    "ffb_bridge_s0": {
+      "name": "Removable FFB Wheel Bridge seg 1",
+      "start": "whl_flange_L",
+      "end": "ffb_bridge_j1",
+      "profile": 228,
+      "weldment": "Removable FFB Wheel Bridge"
+    },
+    "ffb_bridge_s1": {
+      "name": "Removable FFB Wheel Bridge seg 2",
+      "start": "ffb_bridge_j1",
+      "end": "ffb_bridge_j2",
+      "profile": 228,
+      "weldment": "Removable FFB Wheel Bridge"
+    },
+    "ffb_bridge_s2": {
+      "name": "Removable FFB Wheel Bridge seg 3",
+      "start": "ffb_bridge_j2",
+      "end": "whl_flange_R",
+      "profile": 228,
+      "weldment": "Removable FFB Wheel Bridge"
+    },
+    "ffb_dd_stub": {
+      "name": "Direct-Drive FFB Wheel Stub",
+      "start": "ffb_dd_base",
+      "end": "ffb_dd_flange",
+      "profile": 228,
+      "weldment": "Removable FFB Wheel Bridge"
+    }
+  },
+  "covers": {
+    "step_tread_L": {
+      "name": "Ingress Step Tread Plate L",
+      "tubeIds": [
+        "step_in_L",
+        "step_f_L",
+        "step_out_L",
+        "step_r_L"
+      ],
+      "sheet": 4,
+      "side": "positive",
+      "jointMargin": 0.125
+    },
+    "step_tread_R": {
+      "name": "Ingress Step Tread Plate R",
+      "tubeIds": [
+        "step_in_R",
+        "step_f_R",
+        "step_out_R",
+        "step_r_R"
+      ],
+      "sheet": 4,
+      "side": "positive",
+      "jointMargin": 0.125
+    },
+    "carm_stealth_mid_panel": {
+      "name": "C-Arm Mid Faceted Stealth Shroud",
+      "tubeIds": [
+        "carm_arc_L_s1",
+        "carm_tie_lo",
+        "carm_arc_R_s1",
+        "carm_tie_mid"
+      ],
+      "sheet": 39,
+      "side": "positive",
+      "jointMargin": 0.125
+    },
+    "carm_stealth_up_panel": {
+      "name": "C-Arm Upper Faceted Stealth Shroud",
+      "tubeIds": [
+        "carm_arc_L_s2",
+        "carm_tie_up",
+        "carm_arc_R_s2",
+        "carm_tie_top"
+      ],
+      "sheet": 39,
+      "side": "positive",
+      "jointMargin": 0.125
+    }
+  }
+}
