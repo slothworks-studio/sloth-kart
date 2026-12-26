@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="920" viewBox="0 0 1400 920">
+<rect width="100%" height="100%" fill="#0b1120"/>
+<style>text { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; fill: #e2e8f0; }.hdr { font-size: 18px; font-weight: 700; fill: #38bdf8; }.sub { font-size: 12px; fill: #94a3b8; }.pttl { font-size: 13px; font-weight: 700; fill: #f8fafc; }.pnote { font-size: 10.5px; fill: #94a3b8; }.dim { font-size: 10px; fill: #facc15; }</style>
+<text x="35" y="30" class="hdr">SHEET 1 — 3-DOF CURVED C-TRACK KINEMATICS &amp; MOTION ENVELOPE (SIDE ELEVATION X-Z)</text>
+<text x="35" y="49" class="sub">Single Circular-Arc I-Beam (R_in=38.5", R_out=44.5", 157 deg Arc) · Virtual Pitch Center (X=14.0", Z=51.0") · Trunnion Span=62.8" (6ft Fit)</text>
+<rect x="35" y="65" width="650" height="390" rx="6" fill="#1e293b" stroke="#334155"/>
+<text x="49" y="87" class="pttl">POSE 1: WALK-IN INGRESS (Pitch = 12 deg)</text>
+<text x="49" y="103" class="pnote">Nearly vertical walk-in right off twin steps · Head Z=79.6&quot; (&lt; 8ft ceiling)</text>
+<line x1="189.3" y1="429.0" x2="523.6" y2="429.0" stroke="#64748b" stroke-width="1.5"/>
+<line x1="189.3" y1="126.2" x2="523.6" y2="126.2" stroke="#334155" stroke-dasharray="6,4"/>
+<text x="428.6" y="138.2" class="pnote">8ft Ceiling (96")</text>
+<rect x="271.3" y="425.1" width="151.4" height="3.9" fill="#334155" stroke="#94a3b8"/>
+<rect x="299.7" y="417.2" width="94.6" height="7.9" fill="#475569" stroke="#94a3b8"/>
+<rect x="283.9" y="414.0" width="129.3" height="3.2" fill="#64748b" stroke="#cbd5e1"/>
+<rect x="359.6" y="396.7" width="45.7" height="17.3" fill="#475569" fill-opacity="0.4" stroke="#94a3b8" stroke-dasharray="3,2"/>
+<circle cx="391.2" cy="268.2" r="4" fill="none" stroke="#facc15" stroke-width="1.2"/>
+<line x1="382.2" y1="268.2" x2="400.2" y2="268.2" stroke="#facc15" stroke-width="0.9"/>
+<line x1="391.2" y1="259.2" x2="391.2" y2="277.2" stroke="#facc15" stroke-width="0.9"/>
+<text x="398.2" y="263.2" class="dim">VC</text>
+<path d="M 335.2 139.4 L 327.9 142.9 L 320.9 146.7 L 314.1 150.9 L 307.5 155.5 L 301.2 160.4 L 295.2 165.7 L 289.5 171.4 L 284.2 177.3 L 279.2 183.6 L 274.5 190.1 L 270.3 196.9 L 266.4 203.9 L 262.9 211.1 L 259.9 218.5 L 257.3 226.1 L 255.1 233.8 L 253.3 241.6 L 252.0 249.5 L 251.2 257.5 L 250.8 265.5 L 250.9 273.5 L 251.4 281.5 L 252.4 289.5 L 253.9 297.3 L 255.8 305.1 L 258.1 312.8 L 260.9 320.3 L 264.0 327.7 L 267.6 334.8 L 271.6 341.7 L 276.0 348.4 L 280.8 354.9 L 285.9 361.0 L 291.4 366.9 L 297.2 372.4 L 303.3 377.6 L 309.7 382.4 L 316.3 386.9 L 323.2 391.0 L 330.4 394.7 L 337.7 397.9 L 345.2 400.8 L 352.8 403.2 L 360.6 405.1 L 368.4 406.7 L 376.4 407.7 L 384.4 408.3 L 392.4 408.5 L 392.2 389.6 L 385.3 389.4 L 378.4 388.9 L 371.5 388.0 L 364.7 386.7 L 358.0 385.0 L 351.4 382.9 L 344.9 380.4 L 338.6 377.6 L 332.4 374.4 L 326.4 370.9 L 320.7 367.0 L 315.2 362.8 L 309.9 358.4 L 304.9 353.6 L 300.1 348.5 L 295.7 343.2 L 291.6 337.6 L 287.8 331.8 L 284.3 325.8 L 281.2 319.6 L 278.4 313.3 L 276.0 306.8 L 274.0 300.1 L 272.4 293.4 L 271.1 286.6 L 270.3 279.7 L 269.8 272.8 L 269.8 265.9 L 270.1 258.9 L 270.8 252.0 L 271.9 245.2 L 273.4 238.4 L 275.3 231.8 L 277.6 225.2 L 280.2 218.8 L 283.2 212.6 L 286.6 206.5 L 290.2 200.6 L 294.3 195.0 L 298.6 189.6 L 303.2 184.4 L 308.1 179.5 L 313.3 174.9 L 318.8 170.7 L 324.5 166.7 L 330.4 163.0 L 336.5 159.7 L 342.7 156.8 Z" fill="#0ea5e9" fill-opacity="0.35" stroke="#38bdf8" stroke-width="2"/>
+<circle cx="321.7" cy="362.0" r="4.7" fill="#f59e0b" stroke="#0f172a" stroke-width="1"/>
+<circle cx="352.2" cy="378.2" r="4.7" fill="#f59e0b" stroke="#0f172a" stroke-width="1"/>
+<circle cx="304.9" cy="384.8" r="4.7" fill="#f59e0b" stroke="#0f172a" stroke-width="1"/>
+<circle cx="342.7" cy="404.9" r="4.7" fill="#f59e0b" stroke="#0f172a" stroke-width="1"/>
+<line x1="330.4" y1="163.0" x2="339.1" y2="178.0" stroke="#38bdf8" stroke-width="4.5" stroke-linecap="round"/>
+<line x1="378.5" y1="388.9" x2="380.3" y2="371.7" stroke="#38bdf8" stroke-width="4.5" stroke-linecap="round"/>
+<line x1="380.3" y1="371.7" x2="339.1" y2="178.0" stroke="#10b981" stroke-width="2" stroke-dasharray="5,3"/>
+<circle cx="339.1" cy="178.0" r="4.5" fill="#f59e0b" stroke="#0f172a"/>
+<circle cx="380.3" cy="371.7" r="4.5" fill="#f59e0b" stroke="#0f172a"/>
+<polygon points="405.4,345.7 390.0,349.0 396.3,310.6 367.3,287.7 360.8,264.9 351.8,207.2 363.3,200.6 361.8,193.8 347.3,198.5 345.3,207.0 355.3,266.1 362.1,292.1 392.3,314.7 387.5,352.8 406.1,348.8" fill="#94a3b8" fill-opacity="0.35" stroke="#e2e8f0" stroke-width="1.8"/>
+<circle cx="406.8" cy="231.0" r="4.5" fill="#f97316"/>
+<text x="347.1" y="174.0" class="dim">Head Z=79.6"</text>
+<text x="388.3" y="383.7" class="dim">Foot Z=18.2"</text>
+<rect x="715" y="65" width="650" height="390" rx="6" fill="#1e293b" stroke="#334155"/>
+<text x="729" y="87" class="pttl">POSE 2: ZERO-G FLIGHT / SIM (Pitch = 50 deg)</text>
+<text x="729" y="103" class="pnote">Balanced CG near Virtual Pitch Center · Full 0-180 deg Trunnion Roll</text>
+<line x1="869.3" y1="429.0" x2="1203.6" y2="429.0" stroke="#64748b" stroke-width="1.5"/>
+<line x1="869.3" y1="126.2" x2="1203.6" y2="126.2" stroke="#334155" stroke-dasharray="6,4"/>
+<text x="1108.6" y="138.2" class="pnote">8ft Ceiling (96")</text>
+<rect x="951.3" y="425.1" width="151.4" height="3.9" fill="#334155" stroke="#94a3b8"/>
+<rect x="979.7" y="417.2" width="94.6" height="7.9" fill="#475569" stroke="#94a3b8"/>
+<rect x="963.9" y="414.0" width="129.3" height="3.2" fill="#64748b" stroke="#cbd5e1"/>
+<rect x="1039.6" y="396.7" width="45.7" height="17.3" fill="#475569" fill-opacity="0.4" stroke="#94a3b8" stroke-dasharray="3,2"/>
+<circle cx="1071.2" cy="268.2" r="4" fill="none" stroke="#facc15" stroke-width="1.2"/>
+<line x1="1062.2" y1="268.2" x2="1080.2" y2="268.2" stroke="#facc15" stroke-width="0.9"/>
+<line x1="1071.2" y1="259.2" x2="1071.2" y2="277.2" stroke="#facc15" stroke-width="0.9"/>
+<text x="1078.2" y="263.2" class="dim">VC</text>
+<path d="M 947.8 201.2 L 944.2 208.3 L 941.0 215.7 L 938.2 223.2 L 935.9 230.8 L 933.9 238.6 L 932.5 246.5 L 931.5 254.4 L 930.9 262.4 L 930.8 270.5 L 931.2 278.5 L 932.0 286.4 L 933.3 294.3 L 935.0 302.2 L 937.2 309.9 L 939.7 317.4 L 942.8 324.9 L 946.2 332.1 L 950.1 339.1 L 954.3 345.9 L 958.9 352.5 L 963.9 358.7 L 969.3 364.7 L 975.0 370.3 L 980.9 375.7 L 987.2 380.6 L 993.8 385.2 L 1000.6 389.5 L 1007.6 393.3 L 1014.9 396.7 L 1022.3 399.7 L 1029.9 402.3 L 1037.6 404.4 L 1045.4 406.1 L 1053.3 407.4 L 1061.3 408.2 L 1069.3 408.5 L 1077.3 408.4 L 1085.3 407.8 L 1093.3 406.7 L 1101.1 405.3 L 1108.9 403.3 L 1116.6 401.0 L 1124.1 398.1 L 1131.4 394.9 L 1138.5 391.3 L 1145.4 387.2 L 1152.1 382.8 L 1158.5 378.0 L 1146.7 363.2 L 1141.2 367.3 L 1135.4 371.2 L 1129.4 374.7 L 1123.3 377.8 L 1116.9 380.6 L 1110.4 383.0 L 1103.8 385.1 L 1097.1 386.8 L 1090.3 388.1 L 1083.4 389.0 L 1076.5 389.5 L 1069.6 389.6 L 1062.6 389.3 L 1055.7 388.6 L 1048.9 387.5 L 1042.1 386.1 L 1035.4 384.2 L 1028.9 382.0 L 1022.5 379.4 L 1016.2 376.4 L 1010.1 373.1 L 1004.2 369.5 L 998.5 365.5 L 993.1 361.2 L 987.9 356.6 L 983.0 351.7 L 978.4 346.5 L 974.1 341.1 L 970.1 335.4 L 966.4 329.6 L 963.1 323.5 L 960.1 317.2 L 957.5 310.8 L 955.2 304.2 L 953.3 297.6 L 951.9 290.8 L 950.8 284.0 L 950.1 277.1 L 949.7 270.1 L 949.8 263.2 L 950.3 256.3 L 951.2 249.4 L 952.4 242.6 L 954.1 235.9 L 956.1 229.2 L 958.5 222.7 L 961.3 216.4 L 964.4 210.2 Z" fill="#0ea5e9" fill-opacity="0.35" stroke="#38bdf8" stroke-width="2"/>
+<circle cx="1001.7" cy="362.0" r="4.7" fill="#f59e0b" stroke="#0f172a" stroke-width="1"/>
+<circle cx="1032.2" cy="378.2" r="4.7" fill="#f59e0b" stroke="#0f172a" stroke-width="1"/>
+<circle cx="984.9" cy="384.8" r="4.7" fill="#f59e0b" stroke="#0f172a" stroke-width="1"/>
+<circle cx="1022.7" cy="404.9" r="4.7" fill="#f59e0b" stroke="#0f172a" stroke-width="1"/>
+<line x1="958.6" y1="222.7" x2="974.7" y2="229.2" stroke="#38bdf8" stroke-width="4.5" stroke-linecap="round"/>
+<line x1="1135.5" y1="371.1" x2="1126.3" y2="356.4" stroke="#38bdf8" stroke-width="4.5" stroke-linecap="round"/>
+<line x1="1126.3" y1="356.4" x2="974.7" y2="229.2" stroke="#10b981" stroke-width="2" stroke-dasharray="5,3"/>
+<circle cx="974.7" cy="229.2" r="4.5" fill="#f59e0b" stroke="#0f172a"/>
+<circle cx="1126.3" cy="356.4" r="4.5" fill="#f59e0b" stroke="#0f172a"/>
+<polygon points="1130.1,320.5 1120.0,332.6 1101.3,298.4 1064.4,298.3 1045.3,284.3 1002.6,244.4 1007.6,232.1 1002.2,227.6 993.7,240.2 997.3,248.2 1041.6,288.6 1063.0,304.9 1100.7,304.1 1120.4,337.0 1132.6,322.5" fill="#94a3b8" fill-opacity="0.35" stroke="#e2e8f0" stroke-width="1.8"/>
+<circle cx="1060.6" cy="229.2" r="4.5" fill="#f97316"/>
+<text x="982.7" y="225.2" class="dim">Head Z=63.4"</text>
+<text x="1134.3" y="368.4" class="dim">Foot Z=23.0"</text>
+<rect x="35" y="480" width="650" height="390" rx="6" fill="#1e293b" stroke="#334155"/>
+<text x="49" y="502" class="pttl">POSE 3: FLAT HORIZONTAL (Pitch = 90 deg)</text>
+<text x="49" y="518" class="pnote">Trunnion axis dead level at Z=40.8&quot; · Roller cradle dead center on C-track</text>
+<line x1="189.3" y1="844.0" x2="523.6" y2="844.0" stroke="#64748b" stroke-width="1.5"/>
+<line x1="189.3" y1="541.2" x2="523.6" y2="541.2" stroke="#334155" stroke-dasharray="6,4"/>
+<text x="428.6" y="553.2" class="pnote">8ft Ceiling (96")</text>
+<rect x="271.3" y="840.1" width="151.4" height="3.9" fill="#334155" stroke="#94a3b8"/>
+<rect x="299.7" y="832.2" width="94.6" height="7.9" fill="#475569" stroke="#94a3b8"/>
+<rect x="283.9" y="829.0" width="129.3" height="3.2" fill="#64748b" stroke="#cbd5e1"/>
+<rect x="359.6" y="811.7" width="45.7" height="17.3" fill="#475569" fill-opacity="0.4" stroke="#94a3b8" stroke-dasharray="3,2"/>
+<circle cx="391.2" cy="683.2" r="4" fill="none" stroke="#facc15" stroke-width="1.2"/>
+<line x1="382.2" y1="683.2" x2="400.2" y2="683.2" stroke="#facc15" stroke-width="0.9"/>
+<line x1="391.2" y1="674.2" x2="391.2" y2="692.2" stroke="#facc15" stroke-width="0.9"/>
+<text x="398.2" y="678.2" class="dim">VC</text>
+<path d="M 253.6 711.1 L 255.4 718.9 L 257.7 726.6 L 260.4 734.2 L 263.5 741.5 L 267.1 748.7 L 271.0 755.7 L 275.3 762.4 L 280.1 768.9 L 285.1 775.1 L 290.6 781.0 L 296.3 786.6 L 302.4 791.8 L 308.7 796.7 L 315.3 801.2 L 322.2 805.4 L 329.3 809.1 L 336.6 812.4 L 344.0 815.3 L 351.6 817.8 L 359.4 819.9 L 367.2 821.4 L 375.2 822.6 L 383.1 823.3 L 391.2 823.5 L 399.2 823.3 L 407.1 822.6 L 415.1 821.4 L 422.9 819.9 L 430.7 817.8 L 438.3 815.3 L 445.8 812.4 L 453.0 809.1 L 460.1 805.4 L 467.0 801.2 L 473.6 796.7 L 480.0 791.8 L 486.0 786.6 L 491.8 781.0 L 497.2 775.1 L 502.2 768.9 L 507.0 762.4 L 511.3 755.7 L 515.2 748.7 L 518.8 741.5 L 521.9 734.2 L 524.6 726.6 L 526.9 718.9 L 528.7 711.1 L 510.1 707.4 L 508.6 714.1 L 506.6 720.8 L 504.3 727.3 L 501.6 733.7 L 498.5 739.9 L 495.1 745.9 L 491.3 751.7 L 487.3 757.4 L 482.9 762.7 L 478.2 767.8 L 473.2 772.6 L 468.0 777.2 L 462.5 781.4 L 456.8 785.3 L 450.8 788.9 L 444.7 792.1 L 438.4 795.0 L 431.9 797.5 L 425.3 799.7 L 418.6 801.4 L 411.8 802.8 L 405.0 803.8 L 398.1 804.4 L 391.2 804.6 L 384.2 804.4 L 377.3 803.8 L 370.5 802.8 L 363.7 801.4 L 357.0 799.7 L 350.4 797.5 L 343.9 795.0 L 337.6 792.1 L 331.5 788.9 L 325.5 785.3 L 319.8 781.4 L 314.3 777.2 L 309.1 772.6 L 304.1 767.8 L 299.4 762.7 L 295.0 757.4 L 291.0 751.7 L 287.2 745.9 L 283.8 739.9 L 280.7 733.7 L 278.0 727.3 L 275.7 720.8 L 273.7 714.1 L 272.2 707.4 Z" fill="#0ea5e9" fill-opacity="0.35" stroke="#38bdf8" stroke-width="2"/>
+<circle cx="321.7" cy="777.0" r="4.7" fill="#f59e0b" stroke="#0f172a" stroke-width="1"/>
+<circle cx="352.2" cy="793.2" r="4.7" fill="#f59e0b" stroke="#0f172a" stroke-width="1"/>
+<circle cx="304.9" cy="799.8" r="4.7" fill="#f59e0b" stroke="#0f172a" stroke-width="1"/>
+<circle cx="342.7" cy="819.9" r="4.7" fill="#f59e0b" stroke="#0f172a" stroke-width="1"/>
+<line x1="275.7" y1="720.7" x2="292.2" y2="715.3" stroke="#38bdf8" stroke-width="4.5" stroke-linecap="round"/>
+<line x1="506.6" y1="720.7" x2="490.1" y2="715.3" stroke="#38bdf8" stroke-width="4.5" stroke-linecap="round"/>
+<line x1="490.1" y1="715.3" x2="292.2" y2="715.3" stroke="#10b981" stroke-width="2" stroke-dasharray="5,3"/>
+<circle cx="292.2" cy="715.3" r="4.5" fill="#f59e0b" stroke="#0f172a"/>
+<circle cx="490.1" cy="715.3" r="4.5" fill="#f59e0b" stroke="#0f172a"/>
+<polygon points="470.0,685.4 470.0,701.1 433.7,686.9 405.3,710.6 381.7,712.2 323.3,709.0 319.2,696.4 312.3,696.4 313.9,711.5 321.8,715.3 381.7,717.8 408.5,716.6 436.9,691.7 473.2,704.3 473.2,685.4" fill="#94a3b8" fill-opacity="0.35" stroke="#e2e8f0" stroke-width="1.8"/>
+<circle cx="358.0" cy="660.1" r="4.5" fill="#f97316"/>
+<text x="300.2" y="711.3" class="dim">Head Z=40.8"</text>
+<text x="498.1" y="727.3" class="dim">Foot Z=40.8"</text>
+<rect x="715" y="480" width="650" height="390" rx="6" fill="#1e293b" stroke="#334155"/>
+<text x="729" y="502" class="pttl">POSE 4: NEGATIVE HEAD-DOWN (Pitch = 115 deg / -25 deg)</text>
+<text x="729" y="518" class="pnote">Inverted dive -25 deg below horizontal · Head Z=28.5&quot; clear of floor</text>
+<line x1="869.3" y1="844.0" x2="1203.6" y2="844.0" stroke="#64748b" stroke-width="1.5"/>
+<line x1="869.3" y1="541.2" x2="1203.6" y2="541.2" stroke="#334155" stroke-dasharray="6,4"/>
+<text x="1108.6" y="553.2" class="pnote">8ft Ceiling (96")</text>
+<rect x="951.3" y="840.1" width="151.4" height="3.9" fill="#334155" stroke="#94a3b8"/>
+<rect x="979.7" y="832.2" width="94.6" height="7.9" fill="#475569" stroke="#94a3b8"/>
+<rect x="963.9" y="829.0" width="129.3" height="3.2" fill="#64748b" stroke="#cbd5e1"/>
+<rect x="1039.6" y="811.7" width="45.7" height="17.3" fill="#475569" fill-opacity="0.4" stroke="#94a3b8" stroke-dasharray="3,2"/>
+<circle cx="1071.2" cy="683.2" r="4" fill="none" stroke="#facc15" stroke-width="1.2"/>
+<line x1="1062.2" y1="683.2" x2="1080.2" y2="683.2" stroke="#facc15" stroke-width="0.9"/>
+<line x1="1071.2" y1="674.2" x2="1071.2" y2="692.2" stroke="#facc15" stroke-width="0.9"/>
+<text x="1078.2" y="678.2" class="dim">VC</text>
+<path d="M 958.3 766.6 L 963.3 772.9 L 968.6 778.9 L 974.2 784.6 L 980.2 790.0 L 986.4 795.0 L 992.9 799.7 L 999.7 804.0 L 1006.7 807.8 L 1013.9 811.3 L 1021.3 814.4 L 1028.9 817.0 L 1036.6 819.2 L 1044.4 820.9 L 1052.3 822.2 L 1060.3 823.1 L 1068.3 823.5 L 1076.3 823.4 L 1084.3 822.9 L 1092.3 821.9 L 1100.1 820.5 L 1107.9 818.6 L 1115.6 816.3 L 1123.1 813.5 L 1130.5 810.4 L 1137.6 806.8 L 1144.6 802.8 L 1151.3 798.4 L 1157.7 793.6 L 1163.9 788.5 L 1169.7 783.0 L 1175.3 777.3 L 1180.5 771.2 L 1185.3 764.8 L 1189.8 758.1 L 1193.9 751.2 L 1197.6 744.1 L 1200.8 736.8 L 1203.7 729.3 L 1206.1 721.7 L 1208.1 713.9 L 1209.6 706.1 L 1210.7 698.1 L 1211.3 690.1 L 1211.5 682.1 L 1211.2 674.1 L 1210.5 666.2 L 1209.3 658.2 L 1207.6 650.4 L 1189.2 654.8 L 1190.6 661.6 L 1191.7 668.4 L 1192.3 675.3 L 1192.6 682.3 L 1192.4 689.2 L 1191.9 696.1 L 1190.9 703.0 L 1189.6 709.8 L 1187.9 716.5 L 1185.8 723.1 L 1183.4 729.6 L 1180.5 735.9 L 1177.3 742.1 L 1173.8 748.0 L 1169.9 753.8 L 1165.7 759.3 L 1161.2 764.6 L 1156.4 769.6 L 1151.4 774.3 L 1146.0 778.7 L 1140.5 782.8 L 1134.7 786.6 L 1128.7 790.1 L 1122.5 793.2 L 1116.1 795.9 L 1109.6 798.3 L 1103.0 800.3 L 1096.2 802.0 L 1089.4 803.2 L 1082.5 804.0 L 1075.6 804.5 L 1068.7 804.6 L 1061.8 804.2 L 1054.9 803.5 L 1048.0 802.4 L 1041.3 800.8 L 1034.6 798.9 L 1028.1 796.7 L 1021.6 794.0 L 1015.4 791.0 L 1009.3 787.7 L 1003.5 784.0 L 997.8 779.9 L 992.4 775.6 L 987.3 771.0 L 982.4 766.0 L 977.8 760.8 L 973.5 755.4 Z" fill="#0ea5e9" fill-opacity="0.35" stroke="#38bdf8" stroke-width="2"/>
+<circle cx="1001.7" cy="777.0" r="4.7" fill="#f59e0b" stroke="#0f172a" stroke-width="1"/>
+<circle cx="1032.2" cy="793.2" r="4.7" fill="#f59e0b" stroke="#0f172a" stroke-width="1"/>
+<circle cx="984.9" cy="799.8" r="4.7" fill="#f59e0b" stroke="#0f172a" stroke-width="1"/>
+<circle cx="1022.7" cy="819.9" r="4.7" fill="#f59e0b" stroke="#0f172a" stroke-width="1"/>
+<line x1="982.4" y1="766.0" x2="995.0" y2="754.1" stroke="#38bdf8" stroke-width="4.5" stroke-linecap="round"/>
+<line x1="1191.7" y1="668.4" x2="1174.5" y2="670.5" stroke="#38bdf8" stroke-width="4.5" stroke-linecap="round"/>
+<line x1="1174.5" y1="670.5" x2="995.0" y2="754.1" stroke="#10b981" stroke-width="2" stroke-dasharray="5,3"/>
+<circle cx="995.0" cy="754.1" r="4.5" fill="#f59e0b" stroke="#0f172a"/>
+<circle cx="1174.5" cy="670.5" r="4.5" fill="#f59e0b" stroke="#0f172a"/>
+<polygon points="1143.5,651.8 1150.2,666.1 1111.3,668.6 1095.6,702.0 1074.8,713.4 1020.6,735.2 1011.6,725.5 1005.3,728.5 1013.1,741.5 1021.9,741.6 1077.2,718.6 1101.0,706.1 1116.2,671.5 1154.4,667.6 1146.4,650.5" fill="#94a3b8" fill-opacity="0.35" stroke="#e2e8f0" stroke-width="1.8"/>
+<circle cx="1031.4" cy="676.3" r="4.5" fill="#f97316"/>
+<text x="1003.0" y="750.1" class="dim">Head Z=28.5"</text>
+<text x="1182.5" y="682.5" class="dim">Foot Z=55.0"</text>
+</svg>

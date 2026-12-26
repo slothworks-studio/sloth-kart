@@ -1,0 +1,348 @@
+{
+  "kinematics": {
+    "vc_mm": [
+      355.6,
+      0.0,
+      1295.4
+    ],
+    "trunnion_x_local_mm": -259.018,
+    "r_center_in": 41.5,
+    "r_inner_in": 38.5,
+    "r_outer_in": 44.5,
+    "trunnion_span_in": 62.77,
+    "back_clearance_in": 28.3,
+    "pitch_range_deg": [
+      12.0,
+      115.0
+    ],
+    "roll_range_deg": [
+      0.0,
+      180.0
+    ],
+    "roll_normal_deg": 90.0
+  },
+  "parts": [
+    {
+      "id": "01_base_floor_ring",
+      "label": "Floor Anchor Base Ring (48\" OD Stealth)",
+      "group": "base_fixed",
+      "material": "A36 Steel Plate",
+      "color": "#2b303a",
+      "step": "step/01_base_floor_ring.step",
+      "stl": "stl/01_base_floor_ring.stl",
+      "bbox_in": [
+        47.08,
+        47.08,
+        1.6
+      ],
+      "est_weight_lb": 654.0
+    },
+    {
+      "id": "02_slewing_ring_bearing",
+      "label": "360-Deg Slewing Ring Bearing (30\" OD)",
+      "group": "base_fixed",
+      "material": "42CrMo4 Bearing Steel",
+      "color": "#64748b",
+      "step": "step/02_slewing_ring_bearing.step",
+      "stl": "stl/02_slewing_ring_bearing.stl",
+      "bbox_in": [
+        30.0,
+        30.0,
+        2.5
+      ],
+      "est_weight_lb": 229.3
+    },
+    {
+      "id": "03_turntable_deck_plate",
+      "label": "Rotating Turntable Deck Plate",
+      "group": "turntable_yaw",
+      "material": "A36 Steel Plate",
+      "color": "#334155",
+      "step": "step/03_turntable_deck_plate.step",
+      "stl": "stl/03_turntable_deck_plate.stl",
+      "bbox_in": [
+        41.0,
+        26.0,
+        1.0
+      ],
+      "est_weight_lb": 270.1
+    },
+    {
+      "id": "04_ingress_step_L",
+      "label": "Stealth Ingress Step Pod Left",
+      "group": "turntable_yaw",
+      "material": "6061-T6 Aluminum / Sheet",
+      "color": "#475569",
+      "step": "step/04_ingress_step_L.step",
+      "stl": "stl/04_ingress_step_L.stl",
+      "bbox_in": [
+        14.5,
+        14.1,
+        6.25
+      ],
+      "est_weight_lb": 39.4
+    },
+    {
+      "id": "05_ingress_step_R",
+      "label": "Stealth Ingress Step Pod Right",
+      "group": "turntable_yaw",
+      "material": "6061-T6 Aluminum / Sheet",
+      "color": "#475569",
+      "step": "step/05_ingress_step_R.step",
+      "stl": "stl/05_ingress_step_R.stl",
+      "bbox_in": [
+        14.5,
+        14.1,
+        6.25
+      ],
+      "est_weight_lb": 39.4
+    },
+    {
+      "id": "06_roller_cradle_housing",
+      "label": "Curved C-Track Roller Cradle Housing",
+      "group": "turntable_yaw",
+      "material": "A36 / 1018 Machined Steel",
+      "color": "#1e293b",
+      "step": "step/06_roller_cradle_housing.step",
+      "stl": "stl/06_roller_cradle_housing.stl",
+      "bbox_in": [
+        21.97,
+        14.5,
+        19.46
+      ],
+      "est_weight_lb": 218.4
+    },
+    {
+      "id": "07_track_rollers_and_pinion",
+      "label": "Cam-Follower Track Rollers & Pitch Pinion",
+      "group": "turntable_yaw",
+      "material": "4140 Hardened Steel",
+      "color": "#f59e0b",
+      "step": "step/07_track_rollers_and_pinion.step",
+      "stl": "stl/07_track_rollers_and_pinion.stl",
+      "bbox_in": [
+        18.01,
+        12.0,
+        16.62
+      ],
+      "est_weight_lb": 57.3
+    },
+    {
+      "id": "08_servo1_yaw_drive",
+      "label": "Servo #1: 360-Deg Base Yaw AC Servo",
+      "group": "turntable_yaw",
+      "material": "130mm AC Servo + Gearbox",
+      "color": "#ef4444",
+      "step": "step/08_servo1_yaw_drive.step",
+      "stl": "stl/08_servo1_yaw_drive.stl",
+      "bbox_in": [
+        5.12,
+        5.24,
+        13.82
+      ],
+      "est_weight_lb": 25.1
+    },
+    {
+      "id": "09_servo2_pitch_drive",
+      "label": "Servo #2: C-Track Pitch AC Servo",
+      "group": "turntable_yaw",
+      "material": "130mm AC Servo + Gearbox",
+      "color": "#ef4444",
+      "step": "step/09_servo2_pitch_drive.step",
+      "stl": "stl/09_servo2_pitch_drive.stl",
+      "bbox_in": [
+        5.12,
+        13.82,
+        5.24
+      ],
+      "est_weight_lb": 24.0
+    },
+    {
+      "id": "10_curved_c_track_ibeam",
+      "label": "Single Curved C-Track I-Beam (R=41.5\", 178d)",
+      "group": "ctrack_pitch",
+      "material": "A36 / 4140 Curved I-Beam",
+      "color": "#0ea5e9",
+      "step": "step/10_curved_c_track_ibeam.step",
+      "stl": "stl/10_curved_c_track_ibeam.stl",
+      "bbox_in": [
+        37.27,
+        7.5,
+        87.21
+      ],
+      "est_weight_lb": 350.4
+    },
+    {
+      "id": "11_foot_trunnion_yoke",
+      "label": "Foot Trunnion Radial Yoke & Bearing Block",
+      "group": "ctrack_pitch",
+      "material": "6061-T6 / 1018 Machined",
+      "color": "#38bdf8",
+      "step": "step/11_foot_trunnion_yoke.step",
+      "stl": "stl/11_foot_trunnion_yoke.stl",
+      "bbox_in": [
+        7.77,
+        7.2,
+        7.86
+      ],
+      "est_weight_lb": 14.7
+    },
+    {
+      "id": "12_head_trunnion_yoke",
+      "label": "Head Trunnion Yoke & Servo #3 Belt Mount",
+      "group": "ctrack_pitch",
+      "material": "6061-T6 / 1018 Machined",
+      "color": "#38bdf8",
+      "step": "step/12_head_trunnion_yoke.step",
+      "stl": "stl/12_head_trunnion_yoke.stl",
+      "bbox_in": [
+        10.6,
+        7.2,
+        7.86
+      ],
+      "est_weight_lb": 17.6
+    },
+    {
+      "id": "13_servo3_roll_drive",
+      "label": "Servo #3: Belt-Driven 180-Deg Roll AC Servo",
+      "group": "ctrack_pitch",
+      "material": "130mm AC Servo + HTD Belt",
+      "color": "#ef4444",
+      "step": "step/13_servo3_roll_drive.step",
+      "stl": "stl/13_servo3_roll_drive.stl",
+      "bbox_in": [
+        14.71,
+        9.3,
+        13.82
+      ],
+      "est_weight_lb": 25.7
+    },
+    {
+      "id": "14_trunnion_shafts_pulley",
+      "label": "Hollow Trunnion Shafts & 9\" Timing Pulley",
+      "group": "trunnion_roll",
+      "material": "4140 Hollow Shaft + Al Pulley",
+      "color": "#f59e0b",
+      "step": "step/14_trunnion_shafts_pulley.step",
+      "stl": "stl/14_trunnion_shafts_pulley.stl",
+      "bbox_in": [
+        9.7,
+        9.7,
+        68.77
+      ],
+      "est_weight_lb": 51.0
+    },
+    {
+      "id": "15_quick_swap_cradle_spine",
+      "label": "Quick-Swap Universal Seat Cradle Spine",
+      "group": "trunnion_roll",
+      "material": "6061-T6 / 4130 Box Spine",
+      "color": "#10b981",
+      "step": "step/15_quick_swap_cradle_spine.step",
+      "stl": "stl/15_quick_swap_cradle_spine.stl",
+      "bbox_in": [
+        6.5,
+        14.2,
+        51.62
+      ],
+      "est_weight_lb": 54.5
+    },
+    {
+      "id": "16_stealth_zerog_bucket",
+      "label": "Stealth F-117 Zero-G Bucket Shell (6'0\" Fit)",
+      "group": "trunnion_roll",
+      "material": "Fiberglass / Sheet Shell",
+      "color": "#3f4654",
+      "step": "step/16_stealth_zerog_bucket.step",
+      "stl": "stl/16_stealth_zerog_bucket.stl",
+      "bbox_in": [
+        13.3,
+        24.3,
+        49.7
+      ],
+      "est_weight_lb": 94.2
+    },
+    {
+      "id": "17_adjustable_neck_support",
+      "label": "Adjustable Winged Stealth Neck/Headrest",
+      "group": "trunnion_roll",
+      "material": "Al Rail + Molded Foam",
+      "color": "#94a3b8",
+      "step": "step/17_adjustable_neck_support.step",
+      "stl": "stl/17_adjustable_neck_support.stl",
+      "bbox_in": [
+        8.99,
+        13.71,
+        9.9
+      ],
+      "est_weight_lb": 7.2
+    },
+    {
+      "id": "18_armrest_control_pods",
+      "label": "UHK60 + HOTAS Stealth Armrest Control Pods",
+      "group": "trunnion_roll",
+      "material": "6061-T6 Machined / Sheet",
+      "color": "#6366f1",
+      "step": "step/18_armrest_control_pods.step",
+      "stl": "stl/18_armrest_control_pods.stl",
+      "bbox_in": [
+        14.5,
+        38.0,
+        4.25
+      ],
+      "est_weight_lb": 22.3
+    },
+    {
+      "id": "19_ffb_wheel_bridge",
+      "label": "Removable Force-Feedback Steering Wheel Arch",
+      "group": "trunnion_roll",
+      "material": "6061-T6 / Steel Arch",
+      "color": "#f97316",
+      "step": "step/19_ffb_wheel_bridge.step",
+      "stl": "stl/19_ffb_wheel_bridge.stl",
+      "bbox_in": [
+        5.44,
+        29.6,
+        9.15
+      ],
+      "est_weight_lb": 20.6
+    }
+  ],
+  "assemblies": [
+    {
+      "name": "assembly_ingress_12deg",
+      "yaw": 0.0,
+      "pitch": 12.0,
+      "roll": 90.0,
+      "step": "step/assembly_ingress_12deg.step"
+    },
+    {
+      "name": "assembly_zerog_50deg",
+      "yaw": 0.0,
+      "pitch": 50.0,
+      "roll": 90.0,
+      "step": "step/assembly_zerog_50deg.step"
+    },
+    {
+      "name": "assembly_horizontal_90deg",
+      "yaw": 0.0,
+      "pitch": 90.0,
+      "roll": 90.0,
+      "step": "step/assembly_horizontal_90deg.step"
+    },
+    {
+      "name": "assembly_negative_115deg",
+      "yaw": 0.0,
+      "pitch": 115.0,
+      "roll": 90.0,
+      "step": "step/assembly_negative_115deg.step"
+    },
+    {
+      "name": "assembly_banked_roll_135deg",
+      "yaw": 25.0,
+      "pitch": 50.0,
+      "roll": 135.0,
+      "step": "step/assembly_banked_roll_135deg.step"
+    }
+  ]
+}
