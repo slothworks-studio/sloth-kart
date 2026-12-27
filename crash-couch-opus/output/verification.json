@@ -1,0 +1,1877 @@
+{
+ "summary": {
+  "margin_in": 0.25,
+  "min_pitch_vs_base": {
+   "pitch": 35.0,
+   "clearance_in": 0.3214163483582283,
+   "parts": [
+    "CC-303",
+    "CC-211"
+   ]
+  },
+  "min_roll_vs_base_at_roll90": {
+   "pitch": 15.0,
+   "roll": 90.0,
+   "clearance_in": Infinity,
+   "parts": [
+    null,
+    null
+   ]
+  },
+  "min_roll_vs_pitch_at_roll90": {
+   "pitch": 15.0,
+   "roll": 90.0,
+   "clearance_in": 0.3017445060521814,
+   "parts": [
+    "CC-421",
+    "CC-310"
+   ]
+  },
+  "max_height_in": 91.50809491534193,
+  "max_height_pitch": 20.0,
+  "roll_limits": {
+   "15.0": [
+    0.0,
+    180.0
+   ],
+   "17.5": [
+    0.0,
+    180.0
+   ],
+   "20.0": [
+    0.0,
+    180.0
+   ],
+   "22.5": [
+    0.0,
+    180.0
+   ],
+   "25.0": [
+    0.0,
+    180.0
+   ],
+   "27.5": [
+    0.0,
+    180.0
+   ],
+   "30.0": [
+    0.0,
+    180.0
+   ],
+   "32.5": [
+    0.0,
+    180.0
+   ],
+   "35.0": [
+    0.0,
+    180.0
+   ],
+   "37.5": [
+    0.0,
+    180.0
+   ],
+   "40.0": [
+    0.0,
+    180.0
+   ],
+   "42.5": [
+    0.0,
+    180.0
+   ],
+   "45.0": [
+    0.0,
+    180.0
+   ],
+   "47.5": [
+    0.0,
+    180.0
+   ],
+   "50.0": [
+    0.0,
+    180.0
+   ],
+   "52.5": [
+    0.0,
+    180.0
+   ],
+   "55.0": [
+    0.0,
+    180.0
+   ],
+   "57.5": [
+    0.0,
+    180.0
+   ],
+   "60.0": [
+    0.0,
+    180.0
+   ],
+   "62.5": [
+    0.0,
+    180.0
+   ],
+   "65.0": [
+    0.0,
+    180.0
+   ],
+   "67.5": [
+    0.0,
+    180.0
+   ],
+   "70.0": [
+    0.0,
+    180.0
+   ],
+   "72.5": [
+    0.0,
+    180.0
+   ],
+   "75.0": [
+    0.0,
+    180.0
+   ],
+   "77.5": [
+    0.0,
+    180.0
+   ],
+   "80.0": [
+    0.0,
+    180.0
+   ],
+   "82.5": [
+    0.0,
+    180.0
+   ],
+   "85.0": [
+    0.0,
+    180.0
+   ],
+   "87.5": [
+    0.0,
+    180.0
+   ],
+   "90.0": [
+    0.0,
+    180.0
+   ],
+   "92.5": [
+    0.0,
+    180.0
+   ],
+   "95.0": [
+    0.0,
+    180.0
+   ],
+   "97.5": [
+    0.0,
+    180.0
+   ],
+   "100.0": [
+    0.0,
+    180.0
+   ],
+   "102.5": [
+    0.0,
+    180.0
+   ],
+   "105.0": [
+    0.0,
+    180.0
+   ],
+   "107.5": [
+    0.0,
+    180.0
+   ],
+   "110.0": [
+    0.0,
+    180.0
+   ],
+   "112.5": [
+    0.0,
+    180.0
+   ],
+   "115.0": [
+    0.0,
+    180.0
+   ]
+  },
+  "occupant_nearest": [
+   [
+    "CC-410",
+    1.3665347468193991
+   ],
+   [
+    "CC-420",
+    2.453577499215346
+   ],
+   [
+    "CC-460",
+    4.29186080631533
+   ],
+   [
+    "CC-402",
+    4.936717042629617
+   ],
+   [
+    "CC-401",
+    5.184463492320937
+   ]
+  ],
+  "loads": {
+   "moving_mass_lb": 711.2,
+   "pitch_group_lb": 353.5,
+   "seat_group_lb": 107.7,
+   "occupant_lb": 250.0,
+   "cg_moving_P_in": [
+    -2.37,
+    0.0,
+    3.37
+   ],
+   "cg_seat_R_in": [
+    -0.32,
+    0.0,
+    5.82
+   ],
+   "pitch_gravity_torque_max_lbin": 2929,
+   "pitch_dynamic_torque_lbin": 2533,
+   "chain_pull_lbf": 135,
+   "sprocket_torque_Nm": 36.8,
+   "pitch_servo_Nm": 1.33,
+   "roll_cg_offset_in": 0.32,
+   "roll_torque_lbin": 288,
+   "roll_servo_Nm": 0.91,
+   "yaw_turning_mass_lb": 1326.0,
+   "yaw_servo_Nm": 3.16,
+   "total_machine_lb": 1508.2,
+   "pitch_torque_curve": [
+    [
+     15.0,
+     -2247.168348786355
+    ],
+    [
+     20.0,
+     -2402.331636305325
+    ],
+    [
+     25.0,
+     -2539.2117295045095
+    ],
+    [
+     30.0,
+     -2656.766888224203
+    ],
+    [
+     35.0,
+     -2754.102446724802
+    ],
+    [
+     40.0,
+     -2830.477622633301
+    ],
+    [
+     45.0,
+     -2885.311154744444
+    ],
+    [
+     50.0,
+     -2918.1857267694727
+    ],
+    [
+     55.0,
+     -2928.8511433650688
+    ],
+    [
+     60.0,
+     -2917.2262342709832
+    ],
+    [
+     65.0,
+     -2883.3994720647356
+    ],
+    [
+     70.0,
+     -2827.6282988318712
+    ],
+    [
+     75.0,
+     -2750.3371668762493
+    ],
+    [
+     80.0,
+     -2652.114308381712
+    ],
+    [
+     85.0,
+     -2533.7072586099875
+    ],
+    [
+     90.0,
+     -2396.0171667059685
+    ],
+    [
+     95.0,
+     -2240.091937408597
+    ],
+    [
+     100.0,
+     -2067.118255863052
+    ],
+    [
+     105.0,
+     -1878.412556230261
+    ],
+    [
+     110.0,
+     -1675.4110028280454
+    ],
+    [
+     115.0,
+     -1459.658560053486
+    ]
+   ]
+  },
+  "elapsed_s": 71.0
+ },
+ "detail": {
+  "pitch_vs_base": [
+   {
+    "pitch": 15.0,
+    "clearance_in": 0.3321020959651874,
+    "parts": [
+     "CC-303",
+     "CC-211"
+    ]
+   },
+   {
+    "pitch": 17.5,
+    "clearance_in": 0.363364614708104,
+    "parts": [
+     "CC-303",
+     "CC-211"
+    ]
+   },
+   {
+    "pitch": 20.0,
+    "clearance_in": 0.40596394034614935,
+    "parts": [
+     "CC-303",
+     "CC-211"
+    ]
+   },
+   {
+    "pitch": 22.5,
+    "clearance_in": 0.35179227779652117,
+    "parts": [
+     "CC-303",
+     "CC-211"
+    ]
+   },
+   {
+    "pitch": 25.0,
+    "clearance_in": 0.33403788403312823,
+    "parts": [
+     "CC-303",
+     "CC-211"
+    ]
+   },
+   {
+    "pitch": 27.5,
+    "clearance_in": 0.40556361303678057,
+    "parts": [
+     "CC-303",
+     "CC-211"
+    ]
+   },
+   {
+    "pitch": 30.0,
+    "clearance_in": 0.43987697416024024,
+    "parts": [
+     "CC-303",
+     "CC-211"
+    ]
+   },
+   {
+    "pitch": 32.5,
+    "clearance_in": 0.33690785443704435,
+    "parts": [
+     "CC-303",
+     "CC-211"
+    ]
+   },
+   {
+    "pitch": 35.0,
+    "clearance_in": 0.3214163483582283,
+    "parts": [
+     "CC-303",
+     "CC-211"
+    ]
+   },
+   {
+    "pitch": 37.5,
+    "clearance_in": 0.34835617433321286,
+    "parts": [
+     "CC-303",
+     "CC-211"
+    ]
+   },
+   {
+    "pitch": 40.0,
+    "clearance_in": 0.4055607840479572,
+    "parts": [
+     "CC-303",
+     "CC-211"
+    ]
+   },
+   {
+    "pitch": 42.5,
+    "clearance_in": 0.3864359659382809,
+    "parts": [
+     "CC-303",
+     "CC-211"
+    ]
+   },
+   {
+    "pitch": 45.0,
+    "clearance_in": 0.3426126861309716,
+    "parts": [
+     "CC-303",
+     "CC-211"
+    ]
+   },
+   {
+    "pitch": 47.5,
+    "clearance_in": 0.35957793587860176,
+    "parts": [
+     "CC-303",
+     "CC-211"
+    ]
+   },
+   {
+    "pitch": 50.0,
+    "clearance_in": 0.40594088247125776,
+    "parts": [
+     "CC-303",
+     "CC-211"
+    ]
+   },
+   {
+    "pitch": 52.5,
+    "clearance_in": 0.3987696499608549,
+    "parts": [
+     "CC-303",
+     "CC-211"
+    ]
+   },
+   {
+    "pitch": 55.0,
+    "clearance_in": 0.34466313939061277,
+    "parts": [
+     "CC-303",
+     "CC-211"
+    ]
+   },
+   {
+    "pitch": 57.5,
+    "clearance_in": 0.37970851534158073,
+    "parts": [
+     "CC-303",
+     "CC-211"
+    ]
+   },
+   {
+    "pitch": 60.0,
+    "clearance_in": 0.41803933322545267,
+    "parts": [
+     "CC-303",
+     "CC-211"
+    ]
+   },
+   {
+    "pitch": 62.5,
+    "clearance_in": 0.35025198318545275,
+    "parts": [
+     "CC-303",
+     "CC-211"
+    ]
+   },
+   {
+    "pitch": 65.0,
+    "clearance_in": 0.3561216996766093,
+    "parts": [
+     "CC-303",
+     "CC-211"
+    ]
+   },
+   {
+    "pitch": 67.5,
+    "clearance_in": 0.39260227237337597,
+    "parts": [
+     "CC-303",
+     "CC-211"
+    ]
+   },
+   {
+    "pitch": 70.0,
+    "clearance_in": 0.43447627905950964,
+    "parts": [
+     "CC-303",
+     "CC-211"
+    ]
+   },
+   {
+    "pitch": 72.5,
+    "clearance_in": 0.3977806957409581,
+    "parts": [
+     "CC-303",
+     "CC-211"
+    ]
+   },
+   {
+    "pitch": 75.0,
+    "clearance_in": 0.4014892174696984,
+    "parts": [
+     "CC-303",
+     "CC-211"
+    ]
+   },
+   {
+    "pitch": 77.5,
+    "clearance_in": 0.38185962551986846,
+    "parts": [
+     "CC-303",
+     "CC-211"
+    ]
+   },
+   {
+    "pitch": 80.0,
+    "clearance_in": 0.4306771502901776,
+    "parts": [
+     "CC-303",
+     "CC-211"
+    ]
+   },
+   {
+    "pitch": 82.5,
+    "clearance_in": 0.4041384426992005,
+    "parts": [
+     "CC-303",
+     "CC-211"
+    ]
+   },
+   {
+    "pitch": 85.0,
+    "clearance_in": 0.34176011683531826,
+    "parts": [
+     "CC-303",
+     "CC-211"
+    ]
+   },
+   {
+    "pitch": 87.5,
+    "clearance_in": 0.3432736271919752,
+    "parts": [
+     "CC-303",
+     "CC-211"
+    ]
+   },
+   {
+    "pitch": 90.0,
+    "clearance_in": 0.4153839508128944,
+    "parts": [
+     "CC-303",
+     "CC-211"
+    ]
+   },
+   {
+    "pitch": 92.5,
+    "clearance_in": 0.3620121883428352,
+    "parts": [
+     "CC-303",
+     "CC-211"
+    ]
+   },
+   {
+    "pitch": 95.0,
+    "clearance_in": 0.3450825848005609,
+    "parts": [
+     "CC-303",
+     "CC-211"
+    ]
+   },
+   {
+    "pitch": 97.5,
+    "clearance_in": 0.40302972516401675,
+    "parts": [
+     "CC-303",
+     "CC-211"
+    ]
+   },
+   {
+    "pitch": 100.0,
+    "clearance_in": 0.4317003001633168,
+    "parts": [
+     "CC-303",
+     "CC-211"
+    ]
+   },
+   {
+    "pitch": 102.5,
+    "clearance_in": 0.35967535744495277,
+    "parts": [
+     "CC-303",
+     "CC-211"
+    ]
+   },
+   {
+    "pitch": 105.0,
+    "clearance_in": 0.40583018782921537,
+    "parts": [
+     "CC-303",
+     "CC-211"
+    ]
+   },
+   {
+    "pitch": 107.5,
+    "clearance_in": 0.3295573724731759,
+    "parts": [
+     "CC-303",
+     "CC-211"
+    ]
+   },
+   {
+    "pitch": 110.0,
+    "clearance_in": 0.45901159865887153,
+    "parts": [
+     "CC-303",
+     "CC-211"
+    ]
+   },
+   {
+    "pitch": 112.5,
+    "clearance_in": 0.43555175419656006,
+    "parts": [
+     "CC-303",
+     "CC-211"
+    ]
+   },
+   {
+    "pitch": 115.0,
+    "clearance_in": 0.34633389746608423,
+    "parts": [
+     "CC-310",
+     "CC-210"
+    ]
+   }
+  ],
+  "roll_vs_base": [
+   {
+    "pitch": 15.0,
+    "roll": 90.0,
+    "clearance_in": Infinity,
+    "parts": [
+     null,
+     null
+    ]
+   },
+   {
+    "pitch": 17.5,
+    "roll": 90.0,
+    "clearance_in": Infinity,
+    "parts": [
+     null,
+     null
+    ]
+   },
+   {
+    "pitch": 20.0,
+    "roll": 90.0,
+    "clearance_in": Infinity,
+    "parts": [
+     null,
+     null
+    ]
+   },
+   {
+    "pitch": 22.5,
+    "roll": 90.0,
+    "clearance_in": Infinity,
+    "parts": [
+     null,
+     null
+    ]
+   },
+   {
+    "pitch": 25.0,
+    "roll": 90.0,
+    "clearance_in": Infinity,
+    "parts": [
+     null,
+     null
+    ]
+   },
+   {
+    "pitch": 27.5,
+    "roll": 90.0,
+    "clearance_in": Infinity,
+    "parts": [
+     null,
+     null
+    ]
+   },
+   {
+    "pitch": 30.0,
+    "roll": 90.0,
+    "clearance_in": Infinity,
+    "parts": [
+     null,
+     null
+    ]
+   },
+   {
+    "pitch": 32.5,
+    "roll": 90.0,
+    "clearance_in": Infinity,
+    "parts": [
+     null,
+     null
+    ]
+   },
+   {
+    "pitch": 35.0,
+    "roll": 90.0,
+    "clearance_in": Infinity,
+    "parts": [
+     null,
+     null
+    ]
+   },
+   {
+    "pitch": 37.5,
+    "roll": 90.0,
+    "clearance_in": Infinity,
+    "parts": [
+     null,
+     null
+    ]
+   },
+   {
+    "pitch": 40.0,
+    "roll": 90.0,
+    "clearance_in": Infinity,
+    "parts": [
+     null,
+     null
+    ]
+   },
+   {
+    "pitch": 42.5,
+    "roll": 90.0,
+    "clearance_in": Infinity,
+    "parts": [
+     null,
+     null
+    ]
+   },
+   {
+    "pitch": 45.0,
+    "roll": 90.0,
+    "clearance_in": Infinity,
+    "parts": [
+     null,
+     null
+    ]
+   },
+   {
+    "pitch": 47.5,
+    "roll": 90.0,
+    "clearance_in": Infinity,
+    "parts": [
+     null,
+     null
+    ]
+   },
+   {
+    "pitch": 50.0,
+    "roll": 90.0,
+    "clearance_in": Infinity,
+    "parts": [
+     null,
+     null
+    ]
+   },
+   {
+    "pitch": 52.5,
+    "roll": 90.0,
+    "clearance_in": Infinity,
+    "parts": [
+     null,
+     null
+    ]
+   },
+   {
+    "pitch": 55.0,
+    "roll": 90.0,
+    "clearance_in": Infinity,
+    "parts": [
+     null,
+     null
+    ]
+   },
+   {
+    "pitch": 57.5,
+    "roll": 90.0,
+    "clearance_in": Infinity,
+    "parts": [
+     null,
+     null
+    ]
+   },
+   {
+    "pitch": 60.0,
+    "roll": 90.0,
+    "clearance_in": Infinity,
+    "parts": [
+     null,
+     null
+    ]
+   },
+   {
+    "pitch": 62.5,
+    "roll": 90.0,
+    "clearance_in": Infinity,
+    "parts": [
+     null,
+     null
+    ]
+   },
+   {
+    "pitch": 65.0,
+    "roll": 90.0,
+    "clearance_in": Infinity,
+    "parts": [
+     null,
+     null
+    ]
+   },
+   {
+    "pitch": 67.5,
+    "roll": 90.0,
+    "clearance_in": Infinity,
+    "parts": [
+     null,
+     null
+    ]
+   },
+   {
+    "pitch": 70.0,
+    "roll": 90.0,
+    "clearance_in": Infinity,
+    "parts": [
+     null,
+     null
+    ]
+   },
+   {
+    "pitch": 72.5,
+    "roll": 90.0,
+    "clearance_in": Infinity,
+    "parts": [
+     null,
+     null
+    ]
+   },
+   {
+    "pitch": 75.0,
+    "roll": 90.0,
+    "clearance_in": Infinity,
+    "parts": [
+     null,
+     null
+    ]
+   },
+   {
+    "pitch": 77.5,
+    "roll": 90.0,
+    "clearance_in": Infinity,
+    "parts": [
+     null,
+     null
+    ]
+   },
+   {
+    "pitch": 80.0,
+    "roll": 90.0,
+    "clearance_in": Infinity,
+    "parts": [
+     null,
+     null
+    ]
+   },
+   {
+    "pitch": 82.5,
+    "roll": 90.0,
+    "clearance_in": Infinity,
+    "parts": [
+     null,
+     null
+    ]
+   },
+   {
+    "pitch": 85.0,
+    "roll": 90.0,
+    "clearance_in": Infinity,
+    "parts": [
+     null,
+     null
+    ]
+   },
+   {
+    "pitch": 87.5,
+    "roll": 90.0,
+    "clearance_in": Infinity,
+    "parts": [
+     null,
+     null
+    ]
+   },
+   {
+    "pitch": 90.0,
+    "roll": 90.0,
+    "clearance_in": Infinity,
+    "parts": [
+     null,
+     null
+    ]
+   },
+   {
+    "pitch": 92.5,
+    "roll": 90.0,
+    "clearance_in": Infinity,
+    "parts": [
+     null,
+     null
+    ]
+   },
+   {
+    "pitch": 95.0,
+    "roll": 90.0,
+    "clearance_in": Infinity,
+    "parts": [
+     null,
+     null
+    ]
+   },
+   {
+    "pitch": 97.5,
+    "roll": 90.0,
+    "clearance_in": Infinity,
+    "parts": [
+     null,
+     null
+    ]
+   },
+   {
+    "pitch": 100.0,
+    "roll": 90.0,
+    "clearance_in": Infinity,
+    "parts": [
+     null,
+     null
+    ]
+   },
+   {
+    "pitch": 102.5,
+    "roll": 90.0,
+    "clearance_in": Infinity,
+    "parts": [
+     null,
+     null
+    ]
+   },
+   {
+    "pitch": 105.0,
+    "roll": 90.0,
+    "clearance_in": Infinity,
+    "parts": [
+     null,
+     null
+    ]
+   },
+   {
+    "pitch": 107.5,
+    "roll": 90.0,
+    "clearance_in": Infinity,
+    "parts": [
+     null,
+     null
+    ]
+   },
+   {
+    "pitch": 110.0,
+    "roll": 90.0,
+    "clearance_in": Infinity,
+    "parts": [
+     null,
+     null
+    ]
+   },
+   {
+    "pitch": 112.5,
+    "roll": 90.0,
+    "clearance_in": Infinity,
+    "parts": [
+     null,
+     null
+    ]
+   },
+   {
+    "pitch": 115.0,
+    "roll": 90.0,
+    "clearance_in": Infinity,
+    "parts": [
+     null,
+     null
+    ]
+   }
+  ],
+  "roll_vs_pitch": [
+   {
+    "pitch": 15.0,
+    "roll": 90.0,
+    "clearance_in": 0.3017445060521814,
+    "parts": [
+     "CC-421",
+     "CC-310"
+    ]
+   },
+   {
+    "pitch": 17.5,
+    "roll": 90.0,
+    "clearance_in": 0.30174450605219033,
+    "parts": [
+     "CC-421",
+     "CC-310"
+    ]
+   },
+   {
+    "pitch": 20.0,
+    "roll": 90.0,
+    "clearance_in": 0.30174450605219044,
+    "parts": [
+     "CC-421",
+     "CC-310"
+    ]
+   },
+   {
+    "pitch": 22.5,
+    "roll": 90.0,
+    "clearance_in": 0.3017445060521905,
+    "parts": [
+     "CC-421",
+     "CC-310"
+    ]
+   },
+   {
+    "pitch": 25.0,
+    "roll": 90.0,
+    "clearance_in": 0.30174450605218983,
+    "parts": [
+     "CC-421",
+     "CC-310"
+    ]
+   },
+   {
+    "pitch": 27.5,
+    "roll": 90.0,
+    "clearance_in": 0.30174450605220365,
+    "parts": [
+     "CC-421",
+     "CC-310"
+    ]
+   },
+   {
+    "pitch": 30.0,
+    "roll": 90.0,
+    "clearance_in": 0.30174450605219044,
+    "parts": [
+     "CC-421",
+     "CC-310"
+    ]
+   },
+   {
+    "pitch": 32.5,
+    "roll": 90.0,
+    "clearance_in": 0.30174450605219005,
+    "parts": [
+     "CC-421",
+     "CC-310"
+    ]
+   },
+   {
+    "pitch": 35.0,
+    "roll": 90.0,
+    "clearance_in": 0.30174450605219477,
+    "parts": [
+     "CC-421",
+     "CC-310"
+    ]
+   },
+   {
+    "pitch": 37.5,
+    "roll": 90.0,
+    "clearance_in": 0.301744506052186,
+    "parts": [
+     "CC-421",
+     "CC-310"
+    ]
+   },
+   {
+    "pitch": 40.0,
+    "roll": 90.0,
+    "clearance_in": 0.30174450605218556,
+    "parts": [
+     "CC-421",
+     "CC-310"
+    ]
+   },
+   {
+    "pitch": 42.5,
+    "roll": 90.0,
+    "clearance_in": 0.30174450605218606,
+    "parts": [
+     "CC-421",
+     "CC-310"
+    ]
+   },
+   {
+    "pitch": 45.0,
+    "roll": 90.0,
+    "clearance_in": 0.30174450605218583,
+    "parts": [
+     "CC-421",
+     "CC-310"
+    ]
+   },
+   {
+    "pitch": 47.5,
+    "roll": 90.0,
+    "clearance_in": 0.30174450605219033,
+    "parts": [
+     "CC-421",
+     "CC-310"
+    ]
+   },
+   {
+    "pitch": 50.0,
+    "roll": 90.0,
+    "clearance_in": 0.30174450605219477,
+    "parts": [
+     "CC-421",
+     "CC-310"
+    ]
+   },
+   {
+    "pitch": 52.5,
+    "roll": 90.0,
+    "clearance_in": 0.301744506052186,
+    "parts": [
+     "CC-421",
+     "CC-310"
+    ]
+   },
+   {
+    "pitch": 55.0,
+    "roll": 90.0,
+    "clearance_in": 0.30174450605219383,
+    "parts": [
+     "CC-421",
+     "CC-310"
+    ]
+   },
+   {
+    "pitch": 57.5,
+    "roll": 90.0,
+    "clearance_in": 0.3017445060521943,
+    "parts": [
+     "CC-421",
+     "CC-310"
+    ]
+   },
+   {
+    "pitch": 60.0,
+    "roll": 90.0,
+    "clearance_in": 0.30174450605218983,
+    "parts": [
+     "CC-421",
+     "CC-310"
+    ]
+   },
+   {
+    "pitch": 62.5,
+    "roll": 90.0,
+    "clearance_in": 0.30174450605219494,
+    "parts": [
+     "CC-421",
+     "CC-310"
+    ]
+   },
+   {
+    "pitch": 65.0,
+    "roll": 90.0,
+    "clearance_in": 0.30174450605219494,
+    "parts": [
+     "CC-421",
+     "CC-310"
+    ]
+   },
+   {
+    "pitch": 67.5,
+    "roll": 90.0,
+    "clearance_in": 0.30174450605219383,
+    "parts": [
+     "CC-421",
+     "CC-310"
+    ]
+   },
+   {
+    "pitch": 70.0,
+    "roll": 90.0,
+    "clearance_in": 0.30174450605219033,
+    "parts": [
+     "CC-421",
+     "CC-310"
+    ]
+   },
+   {
+    "pitch": 72.5,
+    "roll": 90.0,
+    "clearance_in": 0.30174450605218567,
+    "parts": [
+     "CC-421",
+     "CC-310"
+    ]
+   },
+   {
+    "pitch": 75.0,
+    "roll": 90.0,
+    "clearance_in": 0.3017445060521814,
+    "parts": [
+     "CC-421",
+     "CC-310"
+    ]
+   },
+   {
+    "pitch": 77.5,
+    "roll": 90.0,
+    "clearance_in": 0.3017445060521814,
+    "parts": [
+     "CC-421",
+     "CC-310"
+    ]
+   },
+   {
+    "pitch": 80.0,
+    "roll": 90.0,
+    "clearance_in": 0.3017445060521901,
+    "parts": [
+     "CC-421",
+     "CC-310"
+    ]
+   },
+   {
+    "pitch": 82.5,
+    "roll": 90.0,
+    "clearance_in": 0.30174450605219494,
+    "parts": [
+     "CC-421",
+     "CC-310"
+    ]
+   },
+   {
+    "pitch": 85.0,
+    "roll": 90.0,
+    "clearance_in": 0.3017445060521901,
+    "parts": [
+     "CC-421",
+     "CC-310"
+    ]
+   },
+   {
+    "pitch": 87.5,
+    "roll": 90.0,
+    "clearance_in": 0.30174450605218156,
+    "parts": [
+     "CC-421",
+     "CC-310"
+    ]
+   },
+   {
+    "pitch": 90.0,
+    "roll": 90.0,
+    "clearance_in": 0.30174450605219044,
+    "parts": [
+     "CC-421",
+     "CC-310"
+    ]
+   },
+   {
+    "pitch": 92.5,
+    "roll": 90.0,
+    "clearance_in": 0.30174450605219044,
+    "parts": [
+     "CC-421",
+     "CC-310"
+    ]
+   },
+   {
+    "pitch": 95.0,
+    "roll": 90.0,
+    "clearance_in": 0.3017445060521901,
+    "parts": [
+     "CC-421",
+     "CC-310"
+    ]
+   },
+   {
+    "pitch": 97.5,
+    "roll": 90.0,
+    "clearance_in": 0.3017445060521905,
+    "parts": [
+     "CC-421",
+     "CC-310"
+    ]
+   },
+   {
+    "pitch": 100.0,
+    "roll": 90.0,
+    "clearance_in": 0.30174450605219033,
+    "parts": [
+     "CC-421",
+     "CC-310"
+    ]
+   },
+   {
+    "pitch": 102.5,
+    "roll": 90.0,
+    "clearance_in": 0.30174450605218156,
+    "parts": [
+     "CC-421",
+     "CC-310"
+    ]
+   },
+   {
+    "pitch": 105.0,
+    "roll": 90.0,
+    "clearance_in": 0.30174450605219033,
+    "parts": [
+     "CC-421",
+     "CC-310"
+    ]
+   },
+   {
+    "pitch": 107.5,
+    "roll": 90.0,
+    "clearance_in": 0.30174450605219033,
+    "parts": [
+     "CC-421",
+     "CC-310"
+    ]
+   },
+   {
+    "pitch": 110.0,
+    "roll": 90.0,
+    "clearance_in": 0.30174450605219044,
+    "parts": [
+     "CC-421",
+     "CC-310"
+    ]
+   },
+   {
+    "pitch": 112.5,
+    "roll": 90.0,
+    "clearance_in": 0.3017445060521854,
+    "parts": [
+     "CC-421",
+     "CC-310"
+    ]
+   },
+   {
+    "pitch": 115.0,
+    "roll": 90.0,
+    "clearance_in": 0.30174450605218156,
+    "parts": [
+     "CC-421",
+     "CC-310"
+    ]
+   }
+  ],
+  "heights": [
+   {
+    "pitch": 15.0,
+    "top_in": 91.34650572951901
+   },
+   {
+    "pitch": 17.5,
+    "top_in": 91.47076877449001
+   },
+   {
+    "pitch": 20.0,
+    "top_in": 91.50809491534193
+   },
+   {
+    "pitch": 22.5,
+    "top_in": 91.45841309964422
+   },
+   {
+    "pitch": 25.0,
+    "top_in": 91.32181789955679
+   },
+   {
+    "pitch": 27.5,
+    "top_in": 91.09856933180656
+   },
+   {
+    "pitch": 30.0,
+    "top_in": 90.78909236273086
+   },
+   {
+    "pitch": 32.5,
+    "top_in": 90.39397609932986
+   },
+   {
+    "pitch": 35.0,
+    "top_in": 89.91397266786787
+   },
+   {
+    "pitch": 37.5,
+    "top_in": 89.34999578215829
+   },
+   {
+    "pitch": 40.0,
+    "top_in": 88.70311900425742
+   },
+   {
+    "pitch": 42.5,
+    "top_in": 87.97457370087807
+   },
+   {
+    "pitch": 45.0,
+    "top_in": 87.16574669941303
+   },
+   {
+    "pitch": 47.5,
+    "top_in": 86.27817764803032
+   },
+   {
+    "pitch": 50.0,
+    "top_in": 85.31355608486535
+   },
+   {
+    "pitch": 52.5,
+    "top_in": 84.27371822188914
+   },
+   {
+    "pitch": 55.0,
+    "top_in": 83.64405793433008
+   },
+   {
+    "pitch": 57.5,
+    "top_in": 84.30556215514231
+   },
+   {
+    "pitch": 60.0,
+    "top_in": 84.89376884987915
+   },
+   {
+    "pitch": 62.5,
+    "top_in": 85.40755833366566
+   },
+   {
+    "pitch": 65.0,
+    "top_in": 85.84595257901759
+   },
+   {
+    "pitch": 67.5,
+    "top_in": 86.20811707757221
+   },
+   {
+    "pitch": 70.0,
+    "top_in": 86.49336242862242
+   },
+   {
+    "pitch": 72.5,
+    "top_in": 86.70114565143025
+   },
+   {
+    "pitch": 75.0,
+    "top_in": 86.83107121882142
+   },
+   {
+    "pitch": 77.5,
+    "top_in": 86.88289181009391
+   },
+   {
+    "pitch": 80.0,
+    "top_in": 86.85650878180698
+   },
+   {
+    "pitch": 82.5,
+    "top_in": 86.75197235555446
+   },
+   {
+    "pitch": 85.0,
+    "top_in": 86.5694815223652
+   },
+   {
+    "pitch": 87.5,
+    "top_in": 86.30938366391226
+   },
+   {
+    "pitch": 90.0,
+    "top_in": 85.9721738912522
+   },
+   {
+    "pitch": 92.5,
+    "top_in": 85.55849410235305
+   },
+   {
+    "pitch": 95.0,
+    "top_in": 85.069131760205
+   },
+   {
+    "pitch": 97.5,
+    "top_in": 84.50501839383983
+   },
+   {
+    "pitch": 100.0,
+    "top_in": 83.86722782511256
+   },
+   {
+    "pitch": 102.5,
+    "top_in": 83.15697412462042
+   },
+   {
+    "pitch": 105.0,
+    "top_in": 82.37560930065042
+   },
+   {
+    "pitch": 107.5,
+    "top_in": 82.34735243211256
+   },
+   {
+    "pitch": 110.0,
+    "top_in": 83.48372554483299
+   },
+   {
+    "pitch": 112.5,
+    "top_in": 84.5483655441759
+   },
+   {
+    "pitch": 115.0,
+    "top_in": 85.53924582739235
+   }
+  ]
+ },
+ "mass": {
+  "CC-101": {
+   "lb": 304.5,
+   "cg_local_in": [
+    -0.0,
+    0.0,
+    0.37
+   ],
+   "group": "base",
+   "cls": "steel"
+  },
+  "CC-102": {
+   "lb": 120.0,
+   "cg_local_in": [
+    -0.0,
+    -0.0,
+    1.84
+   ],
+   "group": "base",
+   "cls": "purchased"
+  },
+  "CC-103": {
+   "lb": 7.7,
+   "cg_local_in": [
+    -0.0,
+    0.0,
+    1.89
+   ],
+   "group": "base",
+   "cls": "purchased"
+  },
+  "CC-201": {
+   "lb": 0.0,
+   "cg_local_in": [
+    -0.0,
+    0.0,
+    2.12
+   ],
+   "group": "yaw",
+   "cls": "purchased"
+  },
+  "CC-202": {
+   "lb": 180.6,
+   "cg_local_in": [
+    4.83,
+    0.05,
+    3.62
+   ],
+   "group": "yaw",
+   "cls": "alu"
+  },
+  "CC-210": {
+   "lb": 279.4,
+   "cg_local_in": [
+    -19.29,
+    0.0,
+    11.04
+   ],
+   "group": "yaw",
+   "cls": "steel"
+  },
+  "CC-211": {
+   "lb": 14.4,
+   "cg_local_in": [
+    -18.16,
+    -0.0,
+    14.35
+   ],
+   "group": "yaw",
+   "cls": "purchased"
+  },
+  "CC-212": {
+   "lb": 48.0,
+   "cg_local_in": [
+    -21.36,
+    10.71,
+    8.81
+   ],
+   "group": "yaw",
+   "cls": "purchased"
+  },
+  "CC-203": {
+   "lb": 48.0,
+   "cg_local_in": [
+    -8.19,
+    -12.66,
+    9.93
+   ],
+   "group": "yaw",
+   "cls": "purchased"
+  },
+  "CC-220": {
+   "lb": 22.2,
+   "cg_local_in": [
+    19.42,
+    23.28,
+    6.89
+   ],
+   "group": "yaw",
+   "cls": "alu"
+  },
+  "CC-221": {
+   "lb": 22.2,
+   "cg_local_in": [
+    19.42,
+    -23.28,
+    6.89
+   ],
+   "group": "yaw",
+   "cls": "alu"
+  },
+  "CC-301": {
+   "lb": 219.5,
+   "cg_local_in": [
+    -26.8,
+    -0.0,
+    -0.08
+   ],
+   "group": "pitch",
+   "cls": "steel"
+  },
+  "CC-302": {
+   "lb": 7.4,
+   "cg_local_in": [
+    -31.04,
+    -0.0,
+    0.0
+   ],
+   "group": "pitch",
+   "cls": "purchased"
+  },
+  "CC-303": {
+   "lb": 4.1,
+   "cg_local_in": [
+    -28.25,
+    -0.0,
+    0.0
+   ],
+   "group": "pitch",
+   "cls": "composite"
+  },
+  "CC-310": {
+   "lb": 55.9,
+   "cg_local_in": [
+    2.13,
+    0.0,
+    38.89
+   ],
+   "group": "pitch",
+   "cls": "alu"
+  },
+  "CC-312": {
+   "lb": 2.2,
+   "cg_local_in": [
+    12.0,
+    -0.0,
+    40.5
+   ],
+   "group": "pitch",
+   "cls": "purchased"
+  },
+  "CC-314": {
+   "lb": 7.4,
+   "cg_local_in": [
+    12.0,
+    0.0,
+    38.62
+   ],
+   "group": "pitch",
+   "cls": "purchased"
+  },
+  "CC-311": {
+   "lb": 55.9,
+   "cg_local_in": [
+    2.13,
+    0.0,
+    -38.89
+   ],
+   "group": "pitch",
+   "cls": "alu"
+  },
+  "CC-313": {
+   "lb": 1.1,
+   "cg_local_in": [
+    12.0,
+    -0.0,
+    -40.5
+   ],
+   "group": "pitch",
+   "cls": "purchased"
+  },
+  "CC-401": {
+   "lb": 6.4,
+   "cg_local_in": [
+    -0.0,
+    -0.0,
+    38.97
+   ],
+   "group": "roll",
+   "cls": "steel"
+  },
+  "CC-402": {
+   "lb": 5.9,
+   "cg_local_in": [
+    0.0,
+    -0.0,
+    -38.97
+   ],
+   "group": "roll",
+   "cls": "steel"
+  },
+  "CC-410": {
+   "lb": 38.6,
+   "cg_local_in": [
+    -3.89,
+    -0.0,
+    2.97
+   ],
+   "group": "roll",
+   "cls": "alu"
+  },
+  "CC-420": {
+   "lb": 16.0,
+   "cg_local_in": [
+    -7.55,
+    -0.0,
+    31.68
+   ],
+   "group": "roll",
+   "cls": "purchased"
+  },
+  "CC-421": {
+   "lb": 1.4,
+   "cg_local_in": [
+    -1.31,
+    0.0,
+    38.57
+   ],
+   "group": "roll",
+   "cls": "purchased"
+  },
+  "CC-430": {
+   "lb": 14.5,
+   "cg_local_in": [
+    -3.08,
+    0.0,
+    2.3
+   ],
+   "group": "roll",
+   "cls": "foam"
+  },
+  "CC-440": {
+   "lb": 2.6,
+   "cg_local_in": [
+    -2.05,
+    0.0,
+    27.89
+   ],
+   "group": "roll",
+   "cls": "foam"
+  },
+  "CC-450": {
+   "lb": 6.6,
+   "cg_local_in": [
+    6.5,
+    12.86,
+    4.83
+   ],
+   "group": "roll",
+   "cls": "alu"
+  },
+  "CC-451": {
+   "lb": 6.6,
+   "cg_local_in": [
+    6.5,
+    -12.86,
+    4.83
+   ],
+   "group": "roll",
+   "cls": "alu"
+  },
+  "CC-460": {
+   "lb": 3.8,
+   "cg_local_in": [
+    19.79,
+    0.0,
+    7.14
+   ],
+   "group": "roll",
+   "cls": "alu"
+  },
+  "CC-470": {
+   "lb": 5.3,
+   "cg_local_in": [
+    8.78,
+    0.0,
+    -34.2
+   ],
+   "group": "roll",
+   "cls": "alu"
+  }
+ }
+}

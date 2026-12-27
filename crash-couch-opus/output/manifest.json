@@ -1,0 +1,724 @@
+{
+ "kinematics": {
+  "units": "inches (STEP files are millimetres)",
+  "frames": {
+   "world": "floor z=0, yaw axis = world Z",
+   "yaw": "RotZ(yaw)",
+   "pitch": "yaw * T(0.0, 0, 45.800) * RotY(-pitch)   (origin = C-track arc centre)",
+   "roll": "pitch * T(12.0, 0, 0) * RotZ(roll - 90)     (origin = trunnion-axis midpoint A)"
+  },
+  "joints": {
+   "yaw": {
+    "axis_world": [
+     0,
+     0,
+     1
+    ],
+    "through": [
+     0,
+     0,
+     0
+    ],
+    "range": [
+     -180,
+     180
+    ],
+    "note": "continuous with slip ring"
+   },
+   "pitch": {
+    "axis": "world Y through C",
+    "C": [
+     0.0,
+     0,
+     45.8
+    ],
+    "range": [
+     15.0,
+     115.0
+    ],
+    "note": "angle of trunnion axis from vertical"
+   },
+   "roll": {
+    "axis": "trunnion axis (pitch-frame Z' through x'=e)",
+    "e": 12.0,
+    "range": [
+     0.0,
+     180.0
+    ],
+    "normal": 90,
+    "half_span_L": 40.5
+   }
+  },
+  "track": {
+   "r_centre": 37.0,
+   "r_inner": 34.0,
+   "r_outer": 40.0,
+   "arc_deg": 143.0,
+   "carriage_delta": 30.0
+  },
+  "assemblies": [
+   {
+    "name": "ingress",
+    "yaw": 0.0,
+    "pitch": 15.0,
+    "roll": 90.0,
+    "step": "assemblies/assembly_ingress.step"
+   },
+   {
+    "name": "zero_g",
+    "yaw": 0.0,
+    "pitch": 49.0,
+    "roll": 90.0,
+    "step": "assemblies/assembly_zero_g.step"
+   },
+   {
+    "name": "flat",
+    "yaw": 0.0,
+    "pitch": 90.0,
+    "roll": 90.0,
+    "step": "assemblies/assembly_flat.step"
+   },
+   {
+    "name": "head_down",
+    "yaw": 0.0,
+    "pitch": 115.0,
+    "roll": 90.0,
+    "step": "assemblies/assembly_head_down.step"
+   },
+   {
+    "name": "banked",
+    "yaw": 30.0,
+    "pitch": 60.0,
+    "roll": 140.0,
+    "step": "assemblies/assembly_banked.step"
+   }
+  ]
+ },
+ "parts": [
+  {
+   "pid": "CC-101",
+   "name": "Floor base plate (12-sided)",
+   "group": "base",
+   "qty": 1,
+   "material": "A36 steel plate 3/4\"",
+   "process": "Waterjet / plasma, drill",
+   "purchased": false,
+   "notes": "Anchor to slab with 12x 3/4\" wedge anchors. Outer ring of slewing bearing bolts on top.",
+   "color": "#2b3038",
+   "bbox_in": [
+    42.5,
+    42.5,
+    0.75
+   ],
+   "step": "step/cc-101.step",
+   "stl": "stl/cc-101.stl",
+   "dxf": [
+    "dxf/cc-101_1.dxf"
+   ]
+  },
+  {
+   "pid": "CC-102",
+   "name": "Slewing ring - stationary outer race w/ external gear",
+   "group": "base",
+   "qty": 1,
+   "material": "Purchased",
+   "process": "Purchased",
+   "purchased": true,
+   "notes": "4-point-contact ball slewing ring, ~26\" OD, external gear (e.g. Kaydon/Rotek/SilverThin class). Outer race bolted to CC-101; inner race (CC-201) carries the turntable.",
+   "color": "#59606c",
+   "bbox_in": [
+    27.6,
+    27.6,
+    2.25
+   ],
+   "step": "step/cc-102.step",
+   "stl": "stl/cc-102.stl",
+   "dxf": []
+  },
+  {
+   "pid": "CC-103",
+   "name": "Yaw slip ring (pancake, power + data)",
+   "group": "base",
+   "qty": 1,
+   "material": "Purchased",
+   "process": "Purchased",
+   "purchased": true,
+   "notes": "Pancake/platter slip ring under the deck for unlimited 360 deg yaw. Size circuits for 3 servo power + brake + encoder + USB/Ethernet.",
+   "color": "#e0a526",
+   "bbox_in": [
+    5.2,
+    5.2,
+    2.7
+   ],
+   "step": "step/cc-103.step",
+   "stl": "stl/cc-103.stl",
+   "dxf": []
+  },
+  {
+   "pid": "CC-201",
+   "name": "Slewing ring - rotating inner race",
+   "group": "yaw",
+   "qty": 1,
+   "material": "Purchased (part of CC-102)",
+   "process": "Purchased",
+   "purchased": true,
+   "notes": "Same bearing as CC-102. Listed separately because it rotates with the turntable.",
+   "color": "#59606c",
+   "bbox_in": [
+    22.0,
+    22.0,
+    2.25
+   ],
+   "step": "step/cc-201.step",
+   "stl": "stl/cc-201.stl",
+   "dxf": []
+  },
+  {
+   "pid": "CC-202",
+   "name": "Turntable deck (stealth faceted)",
+   "group": "yaw",
+   "qty": 1,
+   "material": "6061-T6 aluminium plate 3/4\"",
+   "process": "Waterjet / CNC router, drill & tap",
+   "purchased": false,
+   "notes": "Bolts to inner race. Perimeter M8 holes at each facet corner carry the base skirt / fibreglass or sheet-metal body panels.",
+   "color": "#3d4450",
+   "bbox_in": [
+    60.5,
+    61.0,
+    0.75
+   ],
+   "step": "step/cc-202.step",
+   "stl": "stl/cc-202.stl",
+   "dxf": [
+    "dxf/cc-202_1.dxf"
+   ]
+  },
+  {
+   "pid": "CC-210",
+   "name": "Pitch carriage weldment (twin cheeks + base)",
+   "group": "yaw",
+   "qty": 1,
+   "material": "A36 steel plate 1\" cheeks, 3/4\" base",
+   "process": "Waterjet cheeks, weld to base, line-bore axle holes after welding",
+   "purchased": false,
+   "notes": "Line-bore the 4 axle holes and sprocket bore together after welding. Inner roller axles run in eccentric bushings to preload the track.",
+   "color": "#2b3038",
+   "bbox_in": [
+    26.04,
+    10.5,
+    21.07
+   ],
+   "step": "step/cc-210.step",
+   "stl": "stl/cc-210.stl",
+   "dxf": [
+    "dxf/cc-210_1.dxf"
+   ]
+  },
+  {
+   "pid": "CC-211",
+   "name": "Track rollers: 8 support + 8 guide cam followers",
+   "group": "yaw",
+   "qty": 1,
+   "material": "Purchased cam followers + 4140 axles",
+   "process": "Purchased / lathe",
+   "purchased": true,
+   "notes": "Support: 2.5\" OD crowned yoke-type cam followers (8). Guide: 1.25\" OD stud-type (8). Axles 1.0\" 4140 ground, eccentric bushings on the inner pair.",
+   "color": "#b8743c",
+   "bbox_in": [
+    18.9,
+    10.5,
+    16.79
+   ],
+   "step": "step/cc-211.step",
+   "stl": "stl/cc-211.stl",
+   "dxf": []
+  },
+  {
+   "pid": "CC-212",
+   "name": "Pitch drive: #80 15T sprocket + 30:1 planetary + servo",
+   "group": "yaw",
+   "qty": 1,
+   "material": "Purchased",
+   "process": "Purchased",
+   "purchased": true,
+   "notes": "2 kW 130-frame AC servo with holding brake, 30:1 low-backlash planetary, #80 15T hardened sprocket (4.81\" PD) meshing the chain on the C-track.",
+   "color": "#9e2b2b",
+   "bbox_in": [
+    5.41,
+    18.35,
+    5.41
+   ],
+   "step": "step/cc-212.step",
+   "stl": "stl/cc-212.stl",
+   "dxf": []
+  },
+  {
+   "pid": "CC-203",
+   "name": "Yaw servo + 20:1 planetary + pinion",
+   "group": "yaw",
+   "qty": 1,
+   "material": "Purchased",
+   "process": "Purchased",
+   "purchased": true,
+   "notes": "2 kW 130-frame AC servo with spring-applied holding brake, 20:1 planetary, pinion meshing the stationary slewing-ring gear (servo rides the turntable).",
+   "color": "#9e2b2b",
+   "bbox_in": [
+    5.15,
+    5.1,
+    14.88
+   ],
+   "step": "step/cc-203.step",
+   "stl": "stl/cc-203.stl",
+   "dxf": []
+  },
+  {
+   "pid": "CC-220",
+   "name": "Ingress step pod left (two-tier)",
+   "group": "yaw",
+   "qty": 1,
+   "material": "5052 aluminium sheet 3/16\", perforated tread",
+   "process": "Laser/punch, press-brake (angular bends), weld",
+   "purchased": false,
+   "notes": "Two-tier walk-up: 6.5\" then 10.5\". Outboard of the foot yoke arms. Perforated anti-slip treads; amber nosing strips.",
+   "color": "#3d4450",
+   "bbox_in": [
+    16.6,
+    11.0,
+    6.5
+   ],
+   "step": "step/cc-220.step",
+   "stl": "stl/cc-220.stl",
+   "dxf": []
+  },
+  {
+   "pid": "CC-221",
+   "name": "Ingress step pod right (two-tier)",
+   "group": "yaw",
+   "qty": 1,
+   "material": "5052 aluminium sheet 3/16\", perforated tread",
+   "process": "Laser/punch, press-brake (angular bends), weld",
+   "purchased": false,
+   "notes": "Two-tier walk-up: 6.5\" then 10.5\". Outboard of the foot yoke arms. Perforated anti-slip treads; amber nosing strips.",
+   "color": "#3d4450",
+   "bbox_in": [
+    16.6,
+    11.0,
+    6.5
+   ],
+   "step": "step/cc-221.step",
+   "stl": "stl/cc-221.stl",
+   "dxf": []
+  },
+  {
+   "pid": "CC-301",
+   "name": "Curved C-track I-beam weldment (single track)",
+   "group": "pitch",
+   "qty": 1,
+   "material": "A36: 1/2\" web plate + 5\"x5/8\" flat bar flanges rolled 'easy way'",
+   "process": "Waterjet web (1 piece), roll flanges to R34.0\"/R40.0\", tack, weld, stress-relieve, skim flange faces true",
+   "purchased": false,
+   "notes": "Operating arc R37.0\" centreline, 143 deg. Flange faces are the roller races: true to +/-0.010\". Web windows double as cable-carrier pass-throughs.",
+   "color": "#4a5262",
+   "bbox_in": [
+    29.94,
+    5.5,
+    76.84
+   ],
+   "step": "step/cc-301.step",
+   "stl": "stl/cc-301.stl",
+   "dxf": [
+    "dxf/cc-301_1.dxf"
+   ]
+  },
+  {
+   "pid": "CC-302",
+   "name": "#80 roller chain 'rack' + tensioning anchors",
+   "group": "pitch",
+   "qty": 1,
+   "material": "Purchased ANSI #80 chain + machined anchors",
+   "process": "Purchased / mill",
+   "purchased": true,
+   "notes": "Chain laid in the centre lane of the outer flange, anchored & tensioned at both ends. Acts as a curved rack for the carriage sprocket (classic drum-drive).",
+   "color": "#b8743c",
+   "bbox_in": [
+    25.82,
+    1.8,
+    76.49
+   ],
+   "step": "step/cc-302.step",
+   "stl": "stl/cc-302.stl",
+   "dxf": []
+  },
+  {
+   "pid": "CC-303",
+   "name": "C-track stealth fairing panels (28 facets per side)",
+   "group": "pitch",
+   "qty": 1,
+   "material": "0.060\" aluminium or 3 mm ACM / carbon",
+   "process": "Laser + brake (single bend per facet)",
+   "purchased": false,
+   "notes": "Flat trapezoid facets - each is one sheet with one bend along the ridge. Stays inside the carriage cheeks (|y| < 3.5\"). Hides the cable carrier riding in the web.",
+   "color": "#2b3038",
+   "bbox_in": [
+    27.33,
+    6.9,
+    73.47
+   ],
+   "step": "step/cc-303.step",
+   "stl": "stl/cc-303.stl",
+   "dxf": []
+  },
+  {
+   "pid": "CC-310",
+   "name": "Head trunnion yoke (bolted: spreader, arms, crossbar, housing)",
+   "group": "pitch",
+   "qty": 1,
+   "material": "6061-T6 aluminium: 3/4\" arm plates, 1-1/4\" crossbar, 3x6.5 spreader box; 4140 steel housing",
+   "process": "Waterjet plates, BOLTED + dowelled (no aluminium welding); bore housings coaxial on assembly",
+   "purchased": false,
+   "notes": "Arms run at |y| = 17.5\", outside the seat's roll-swept radius. Housing bores of both yokes must be coaxial within 0.005\" (bore both on assembly, or shim the foot housing).",
+   "color": "#3d4450",
+   "bbox_in": [
+    27.36,
+    35.75,
+    10.79
+   ],
+   "step": "step/cc-310.step",
+   "stl": "stl/cc-310.stl",
+   "dxf": [
+    "dxf/cc-310_1.dxf",
+    "dxf/cc-310_2.dxf"
+   ]
+  },
+  {
+   "pid": "CC-312",
+   "name": "Head trunnion bearings 2x 7211 (DB pair, locating)",
+   "group": "pitch",
+   "qty": 1,
+   "material": "Purchased",
+   "process": "Purchased",
+   "purchased": true,
+   "notes": "",
+   "color": "#b8743c",
+   "bbox_in": [
+    3.94,
+    3.94,
+    1.65
+   ],
+   "step": "step/cc-312.step",
+   "stl": "stl/cc-312.stl",
+   "dxf": []
+  },
+  {
+   "pid": "CC-314",
+   "name": "Fixed roll pulley HTD-8M 72T (bolted to head housing)",
+   "group": "pitch",
+   "qty": 1,
+   "material": "Purchased taper-lock pulley, re-bored",
+   "process": "Purchased / lathe",
+   "purchased": true,
+   "notes": "Does NOT rotate. The roll servo on the seat cradle walks its 18T pulley around it (4:1). Bore clears the stub shaft.",
+   "color": "#b8743c",
+   "bbox_in": [
+    7.7,
+    7.7,
+    1.25
+   ],
+   "step": "step/cc-314.step",
+   "stl": "stl/cc-314.stl",
+   "dxf": []
+  },
+  {
+   "pid": "CC-311",
+   "name": "Foot trunnion yoke (bolted: spreader, arms, crossbar, housing)",
+   "group": "pitch",
+   "qty": 1,
+   "material": "6061-T6 aluminium: 3/4\" arm plates, 1-1/4\" crossbar, 3x6.5 spreader box; 4140 steel housing",
+   "process": "Waterjet plates, BOLTED + dowelled (no aluminium welding); bore housings coaxial on assembly",
+   "purchased": false,
+   "notes": "Arms run at |y| = 17.5\", outside the seat's roll-swept radius. Housing bores of both yokes must be coaxial within 0.005\" (bore both on assembly, or shim the foot housing).",
+   "color": "#3d4450",
+   "bbox_in": [
+    27.36,
+    35.75,
+    10.79
+   ],
+   "step": "step/cc-311.step",
+   "stl": "stl/cc-311.stl",
+   "dxf": [
+    "dxf/cc-311_1.dxf",
+    "dxf/cc-311_2.dxf"
+   ]
+  },
+  {
+   "pid": "CC-313",
+   "name": "Foot trunnion bearing 6211 (floating)",
+   "group": "pitch",
+   "qty": 1,
+   "material": "Purchased",
+   "process": "Purchased",
+   "purchased": true,
+   "notes": "",
+   "color": "#b8743c",
+   "bbox_in": [
+    3.94,
+    3.94,
+    0.83
+   ],
+   "step": "step/cc-313.step",
+   "stl": "stl/cc-313.stl",
+   "dxf": []
+  },
+  {
+   "pid": "CC-401",
+   "name": "Head trunnion stub shaft (hollow, flanged)",
+   "group": "roll",
+   "qty": 1,
+   "material": "4140 HT, 2-1/2\" bar",
+   "process": "Lathe: bearing seats 55 k5, M55 locknut thread, 6x M10 flange",
+   "purchased": false,
+   "notes": "1.375\" through-bore = seat cable path. Locknut sits in the crossbar pocket.",
+   "color": "#59606c",
+   "bbox_in": [
+    6.0,
+    6.0,
+    4.8
+   ],
+   "step": "step/cc-401.step",
+   "stl": "stl/cc-401.stl",
+   "dxf": []
+  },
+  {
+   "pid": "CC-402",
+   "name": "Foot trunnion stub shaft (hollow, flanged)",
+   "group": "roll",
+   "qty": 1,
+   "material": "4140 HT, 2-1/2\" bar",
+   "process": "Lathe",
+   "purchased": false,
+   "notes": "",
+   "color": "#59606c",
+   "bbox_in": [
+    6.0,
+    6.0,
+    4.55
+   ],
+   "step": "step/cc-402.step",
+   "stl": "stl/cc-402.stl",
+   "dxf": []
+  },
+  {
+   "pid": "CC-410",
+   "name": "Seat cradle weldment (end plates, rails, crossbars, quick-release receivers)",
+   "group": "roll",
+   "qty": 1,
+   "material": "4130 or A513 2\"x1-1/4\"x0.120 rect tube, 3/4\" 6061 end plates",
+   "process": "Cut/notch tube, jig-weld; end plates waterjet + bore",
+   "purchased": false,
+   "notes": "Universal seat interface: 4 quick-release pins (3/8\") on a 12.0\" x 13.0\" pattern. Any seat with a matching adapter drops in: zero-G bucket, racing bucket, moto saddle. Rails are the anchor points for armrests, footrest, wheel arch and shell panels.",
+   "color": "#2b3038",
+   "bbox_in": [
+    17.67,
+    16.66,
+    76.46
+   ],
+   "step": "step/cc-410.step",
+   "stl": "stl/cc-410.stl",
+   "dxf": [
+    "dxf/cc-410_1.dxf",
+    "dxf/cc-410_2.dxf"
+   ]
+  },
+  {
+   "pid": "CC-420",
+   "name": "Roll servo 750 W + 10:1 planetary + HTD-8M 18T pulley",
+   "group": "roll",
+   "qty": 1,
+   "material": "Purchased",
+   "process": "Purchased",
+   "purchased": true,
+   "notes": "Mounted on the seat cradle head plate; rides with the seat and walks around the fixed 72T pulley (CC-314): 4:1 x 10:1 = 40:1 total. Holding brake required.",
+   "color": "#9e2b2b",
+   "bbox_in": [
+    3.98,
+    3.25,
+    12.4
+   ],
+   "step": "step/cc-420.step",
+   "stl": "stl/cc-420.stl",
+   "dxf": []
+  },
+  {
+   "pid": "CC-421",
+   "name": "Roll timing belt HTD-8M 20 mm",
+   "group": "roll",
+   "qty": 1,
+   "material": "Purchased",
+   "process": "Purchased",
+   "purchased": true,
+   "notes": "",
+   "color": "#20242a",
+   "bbox_in": [
+    12.25,
+    7.46,
+    0.75
+   ],
+   "step": "step/cc-421.step",
+   "stl": "stl/cc-421.stl",
+   "dxf": []
+  },
+  {
+   "pid": "CC-430",
+   "name": "Stealth zero-G bucket shell (faceted, 6'0\" fit)",
+   "group": "roll",
+   "qty": 1,
+   "material": "Fibreglass/carbon over foam plug, or 0.090\" 5052 folded facets",
+   "process": "Facets = flat patterns with angular bends; or use as a plug for a composite layup",
+   "purchased": false,
+   "notes": "Optional - any seat with a 12x13 adapter fits the cradle. Cushions (not modelled) are 1.0\" thick. Neck support passes through the back slot.",
+   "color": "#454c58",
+   "bbox_in": [
+    18.22,
+    23.19,
+    67.58
+   ],
+   "step": "step/cc-430.step",
+   "stl": "stl/cc-430.stl",
+   "dxf": []
+  },
+  {
+   "pid": "CC-440",
+   "name": "Adjustable neck / head support (height + fore-aft + winged pad)",
+   "group": "roll",
+   "qty": 1,
+   "material": "6061 slide bar + clamp, foam pad on ABS/composite backer",
+   "process": "Mill slide + clamp block; pad sourced or moulded",
+   "purchased": false,
+   "notes": "Slides on a bar hung from the cradle head plate: 5\" height travel, 1.5\" fore-aft (slotted clamp), wings hold the head during roll. Works with any swapped-in seat.",
+   "color": "#20242a",
+   "bbox_in": [
+    7.23,
+    10.87,
+    14.73
+   ],
+   "step": "step/cc-440.step",
+   "stl": "stl/cc-440.stl",
+   "dxf": []
+  },
+  {
+   "pid": "CC-450",
+   "name": "Armrest left: forearm pad + UHK60 half deck + throttle shelf",
+   "group": "roll",
+   "qty": 1,
+   "material": "6061 1-1/2\"x1-1/4\" tube + 1/4\" plate decks",
+   "process": "Weld; decks waterjet with slotted universal patterns",
+   "purchased": false,
+   "notes": "UHK60 left half on the hand deck; HOTAS throttle on the outboard shelf. Slotted pattern - drill/tap an adapter for your exact device. Pivot-up for ingress (add pin hinge at the rail).",
+   "color": "#3d4450",
+   "bbox_in": [
+    26.97,
+    14.04,
+    12.7
+   ],
+   "step": "step/cc-450.step",
+   "stl": "stl/cc-450.stl",
+   "dxf": []
+  },
+  {
+   "pid": "CC-451",
+   "name": "Armrest right: forearm pad + UHK60 half deck + joystick shelf",
+   "group": "roll",
+   "qty": 1,
+   "material": "6061 1-1/2\"x1-1/4\" tube + 1/4\" plate decks",
+   "process": "Weld; decks waterjet with slotted universal patterns",
+   "purchased": false,
+   "notes": "UHK60 right half on the hand deck; joystick on the outboard shelf. Slotted pattern - drill/tap an adapter for your exact device. Pivot-up for ingress (add pin hinge at the rail).",
+   "color": "#3d4450",
+   "bbox_in": [
+    26.97,
+    14.04,
+    12.7
+   ],
+   "step": "step/cc-451.step",
+   "stl": "stl/cc-451.stl",
+   "dxf": []
+  },
+  {
+   "pid": "CC-460",
+   "name": "Removable direct-drive wheel arch + deck",
+   "group": "roll",
+   "qty": 1,
+   "material": "4130 1-1/4\" sq tube + 3/8\" 6061 deck",
+   "process": "Weld; quick-release pins at armrests",
+   "purchased": false,
+   "notes": "Pins off the armrest ends for ingress or flight/moto use. Deck slotted for common direct-drive bases (bottom or front mount via adapter).",
+   "color": "#e0a526",
+   "bbox_in": [
+    10.43,
+    24.95,
+    14.26
+   ],
+   "step": "step/cc-460.step",
+   "stl": "stl/cc-460.stl",
+   "dxf": []
+  },
+  {
+   "pid": "CC-470",
+   "name": "Adjustable footrest / pedal plate",
+   "group": "roll",
+   "qty": 1,
+   "material": "3/8\" 6061 plate, 1\" sq tube posts",
+   "process": "Waterjet, slotted for +/-1.5\" travel",
+   "purchased": false,
+   "notes": "Slotted for occupant height and for bolting sim pedals or moto pegs.",
+   "color": "#3d4450",
+   "bbox_in": [
+    10.71,
+    13.0,
+    5.76
+   ],
+   "step": "step/cc-470.step",
+   "stl": "stl/cc-470.stl",
+   "dxf": []
+  },
+  {
+   "pid": "REF-901",
+   "name": "Reference occupant 6'0\" zero-G (not manufactured)",
+   "group": "ref",
+   "qty": 1,
+   "material": "-",
+   "process": "-",
+   "purchased": false,
+   "notes": "",
+   "color": "#c9b08f",
+   "bbox_in": [
+    24.68,
+    23.4,
+    68.91
+   ],
+   "step": "step/ref-901.step",
+   "stl": "stl/ref-901.stl",
+   "dxf": []
+  },
+  {
+   "pid": "REF-902",
+   "name": "Reference controls: UHK60 halves, joystick, throttle, DD wheel",
+   "group": "ref",
+   "qty": 1,
+   "material": "-",
+   "process": "-",
+   "purchased": false,
+   "notes": "",
+   "color": "#7fb3c8",
+   "bbox_in": [
+    17.9,
+    40.9,
+    19.55
+   ],
+   "step": "step/ref-902.step",
+   "stl": "stl/ref-902.stl",
+   "dxf": []
+  }
+ ]
+}
